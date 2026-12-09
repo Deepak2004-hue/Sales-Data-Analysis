@@ -1,0 +1,106 @@
+Order_ID,Customer_Name,Gender,City,Region,Product,Category,Quantity,Unit_Price,Discount_Pct,Payment_Mode,Order_Date
+1001,,Female,Chennai,South,Office Chair,Furniture,2,8500,5,UPI,2026-10-11
+1002,  Rahul Sharma ,Male,Bangalore,South,Monitor,Electronics,,12000,,Debit Card,2026-10-10
+1003,Rahul Sharma,Male,Mumbai,West,Webcam,Accessories,2,3000,5,Credit Card,2026-10-12
+1004,Priya Patel,Female,Pune,West,Laptop,Electronics,5,55000,0,upi,2026-10-20
+1005,Rohit Das,Male,Pune,West,Keyboard,Accessories,,1500,,Debit Card,2026-10-18
+1006,  Rahul Sharma ,Male,Mumbai,West,Webcam,Accessories,3,3000,10,Cash,2026-10-14
+1007,Amit Verma,Male,Kolkata,East,Office Chair,Furniture,3,8500,10,Cash,2026-10-13
+1008,Vikram Singh,Male,Pune,West,Office Chair,Furniture,1,8500,10,upi,2026-10-23
+1009,Vikram Singh,Male,mumbai,West,Desk Lamp,Furniture,2,1200,20,UPI,2026-10-28
+1010,,Female,Mumbai,West,Webcam,Accessories,1,3000,20,Credit Card,2026-10-23
+1011,Anjali Nair,Female,Kolkata,East,Desk Lamp,Furniture,5,1200,0,,2026-10-26
+1012,Rohit Das,Male,Hyderabad,South,Desk Lamp,Furniture,4,1200,0,,2026-10-20
+1013,  Rahul Sharma ,Male, Delhi ,North,Keyboard,Accessories,4,1500,0,UPI,
+1014,Karan Mehta,Male,mumbai,West,Office Chair,Furniture,3,8500,0,,2026-10-07
+1015,Priya Patel,Female,Mumbai,West,Monitor,Electronics,,12000,,,2026-10-11
+1016,Amit Verma,Male,Chennai,South,Desk Lamp,Furniture,2,1200,5,upi,2026-10-28
+1017,Anjali Nair,Female, Delhi ,North,Laptop,Electronics,,55000,10,upi,
+1018,Rahul Sharma,Male, Delhi ,North,Desk Lamp,Furniture,2,1200,10,Cash,2026-10-07
+1019,Sneha Gupta,Female, Delhi ,North,Headphones,Audio,,2000,,Debit Card,2026-10-10
+1020,Rahul Sharma,Male, Delhi ,North,Headphones,Audio,,2000,5,Credit Card,2026-10-11
+1021,Amit Verma,Male,Kolkata,East,Keyboard,Accessories,2,1500,10,Credit Card,2026-10-22
+1022,Vikram Singh,Male,mumbai,West,Monitor,Electronics,4,12000,20,UPI,
+1023,Vikram Singh,Male,mumbai,West,Webcam,Accessories,3,3000,,UPI,
+1024,Priya Patel,Female,Hyderabad,South,Webcam,Accessories,5,3000,,Credit Card,
+1025,Karan Mehta,Male,Mumbai,West,Keyboard,Accessories,,1500,15,Credit Card,2026-10-14
+1026,Rahul Sharma,Male,Pune,West,Desk Lamp,Furniture,1,1200,,Cash,2026-10-14
+1027,Rahul Sharma,Male, Delhi ,North,Monitor,Electronics,4,12000,15,Credit Card,2026-10-14
+1028,Amit Verma,Male,Pune,West,Webcam,Accessories,1,3000,20,Credit Card,2026-10-18
+1029,,Female,Kolkata,East,Mouse,Accessories,,500,20,Cash,2026-10-05
+1030,,Female,mumbai,West,Keyboard,Accessories,5,1500,10,Debit Card,2026-10-17
+1031,Rohit Das,Male, Delhi ,North,Headphones,Audio,,2000,0,,2026-10-11
+1032,Karan Mehta,Male,Mumbai,West,Keyboard,Accessories,3,1500,15,UPI,2026-10-19
+1033,Neha Kulkarni,Female,mumbai,West,Office Chair,Furniture,1,8500,5,,2026-10-19
+1034,Priya Patel,Female,Pune,West,Monitor,Electronics,5,12000,0,Cash,
+1035,Rahul Sharma,Male,Pune,West,Desk Lamp,Furniture,3,1200,0,UPI,2026-10-11
+1036,  Rahul Sharma ,Male,Chennai,South,Office Chair,Furniture,1,8500,5,Cash,
+1037,Rahul Sharma,Male,Kolkata,East,Office Chair,Furniture,5,8500,15,upi,2026-10-15
+1038,Anjali Nair,Female,Hyderabad,South,Webcam,Accessories,,3000,10,Debit Card,2026-10-11
+1039,Rohit Das,Male,Bangalore,South,Laptop,Electronics,2,55000,,upi,2026-10-07
+1040,Neha Kulkarni,Female, Delhi ,North,Office Chair,Furniture,,8500,20,,2026-10-25
+1041,Vikram Singh,Male,DELHI,North,Keyboard,Accessories,2,1500,20,UPI,
+1042,Priya Patel,Female,Hyderabad,South,Desk Lamp,Furniture,1,1200,15,upi,2026-10-06
+1043,Anjali Nair,Female,Bangalore,South,Laptop,Electronics,4,55000,5,Debit Card,2026-10-23
+1044,Amit Verma,Male,Mumbai,West,Headphones,Audio,3,2000,,Cash,2026-10-22
+1045,Rahul Sharma,Male,Bangalore,South,Desk Lamp,Furniture,,1200,15,Credit Card,2026-10-13
+1046,Neha Kulkarni,Female,Chennai,South,Office Chair,Furniture,2,8500,0,,
+1047,Amit Verma,Male,Kolkata,East,Laptop,Electronics,1,55000,0,,2026-10-23
+1048,Amit Verma,Male,Bangalore,South,Webcam,Accessories,1,3000,10,upi,2026-10-19
+1049,Karan Mehta,Male,Pune,West,Monitor,Electronics,3,12000,20,upi,2026-10-24
+1050,Karan Mehta,Male,Mumbai,West,Laptop,Electronics,,55000,0,upi,2026-10-04
+1051,Rohit Das,Male,Hyderabad,South,Webcam,Accessories,4,3000,,Debit Card,
+1052,,Female,Kolkata,East,Webcam,Accessories,3,3000,0,Credit Card,2026-10-25
+1053,Karan Mehta,Male,Chennai,South,Webcam,Accessories,,3000,5,upi,2026-10-06
+1054,Karan Mehta,Male,Mumbai,West,Headphones,Audio,2,2000,15,Cash,2026-10-23
+1055,Amit Verma,Male,Chennai,South,Webcam,Accessories,4,3000,10,UPI,2026-10-13
+1056,Rohit Das,Male,Chennai,South,Keyboard,Accessories,2,1500,15,upi,2026-10-14
+1057,Rahul Sharma,Male,DELHI,North,Desk Lamp,Furniture,2,1200,5,,2026-10-06
+1058,Sneha Gupta,Female,mumbai,West,Headphones,Audio,,2000,20,Debit Card,
+1059,,Female,mumbai,West,Laptop,Electronics,5,55000,,upi,2026-10-10
+1060,  Rahul Sharma ,Male,Chennai,South,Headphones,Audio,4,2000,,UPI,2026-10-24
+1061,Anjali Nair,Female,Chennai,South,Monitor,Electronics,1,12000,5,UPI,2026-10-24
+1062,Karan Mehta,Male, Delhi ,North,Desk Lamp,Furniture,3,1200,5,Debit Card,2026-10-06
+1063,Vikram Singh,Male,Chennai,South,Keyboard,Accessories,5,1500,10,,2026-10-20
+1064,Rahul Sharma,Male,Kolkata,East,Mouse,Accessories,4,500,,Credit Card,2026-10-06
+1065,Rahul Sharma,Male,Mumbai,West,Office Chair,Furniture,3,8500,0,,2026-10-11
+1066,,Female,Hyderabad,South,Laptop,Electronics,1,55000,20,upi,2026-10-18
+1067,Priya Patel,Female,DELHI,North,Webcam,Accessories,3,3000,0,,2026-10-01
+1068,Neha Kulkarni,Female, Delhi ,North,Office Chair,Furniture,2,8500,,Debit Card,2026-10-17
+1069,Rohit Das,Male,mumbai,West,Monitor,Electronics,3,12000,5,,
+1070,,Female,Pune,West,Mouse,Accessories,,500,20,UPI,2026-10-17
+1071,Rohit Das,Male,Pune,West,Mouse,Accessories,2,500,,,2026-10-07
+1072,Pooja Reddy,Female, Delhi ,North,Laptop,Electronics,5,55000,15,Credit Card,2026-10-17
+1073,Rohit Das,Male, Delhi ,North,Headphones,Audio,,2000,0,Cash,
+1074,Karan Mehta,Male,Mumbai,West,Mouse,Accessories,3,500,10,upi,
+1075,Pooja Reddy,Female,Hyderabad,South,Monitor,Electronics,,12000,,upi,2026-10-25
+1076,Neha Kulkarni,Female,mumbai,West,Keyboard,Accessories,2,1500,20,upi,2026-10-08
+1077,  Rahul Sharma ,Male,Mumbai,West,Desk Lamp,Furniture,1,1200,,Debit Card,2026-10-24
+1078,Rohit Das,Male,Kolkata,East,Monitor,Electronics,3,12000,20,Debit Card,2026-10-26
+1079,Vikram Singh,Male,mumbai,West,Keyboard,Accessories,,1500,15,Cash,2026-10-26
+1080,Amit Verma,Male,Kolkata,East,Laptop,Electronics,,55000,,Credit Card,2026-10-10
+1081,Karan Mehta,Male,Hyderabad,South,Laptop,Electronics,4,55000,5,upi,
+1082,Anjali Nair,Female,DELHI,North,Monitor,Electronics,4,12000,10,Credit Card,2026-10-11
+1083,Pooja Reddy,Female,Bangalore,South,Keyboard,Accessories,5,1500,20,Cash,2026-10-13
+1084,Vikram Singh,Male,Chennai,South,Monitor,Electronics,1,12000,15,Cash,2026-10-18
+1085,,Female,Pune,West,Monitor,Electronics,,12000,5,upi,2026-10-26
+1086,Rahul Sharma,Male,Hyderabad,South,Keyboard,Accessories,1,1500,5,Credit Card,2026-10-14
+1087,Amit Verma,Male,DELHI,North,Monitor,Electronics,1,12000,5,,2026-10-10
+1088,Rohit Das,Male,Chennai,South,Desk Lamp,Furniture,2,1200,5,upi,2026-10-12
+1089,Rohit Das,Male,Hyderabad,South,Mouse,Accessories,4,500,0,Credit Card,2026-10-10
+1090,Priya Patel,Female,Hyderabad,South,Laptop,Electronics,5,55000,0,Credit Card,2026-10-14
+1091,Anjali Nair,Female,Mumbai,West,Mouse,Accessories,5,500,,UPI,2026-10-22
+1092,Rahul Sharma,Male,Mumbai,West,Desk Lamp,Furniture,4,1200,20,Debit Card,2026-10-21
+1093,  Rahul Sharma ,Male,mumbai,West,Office Chair,Furniture,3,8500,,Credit Card,2026-10-28
+1094,Anjali Nair,Female,Hyderabad,South,Keyboard,Accessories,,1500,0,upi,2026-10-06
+1095,Anjali Nair,Female,Hyderabad,South,Keyboard,Accessories,5,1500,0,Credit Card,2026-10-16
+1096,Rahul Sharma,Male,Mumbai,West,Desk Lamp,Furniture,,1200,10,Credit Card,2026-10-09
+1097,Neha Kulkarni,Female, Delhi ,North,Keyboard,Accessories,1,1500,15,upi,2026-10-20
+1098,Priya Patel,Female,Kolkata,East,Desk Lamp,Furniture,4,1200,5,Cash,2026-10-25
+1099,  Rahul Sharma ,Male,mumbai,West,Headphones,Audio,,2000,10,upi,2026-10-04
+1100,Amit Verma,Male, Delhi ,North,Keyboard,Accessories,5,1500,10,,2026-10-08
+1061,Anjali Nair,Female,Chennai,South,Monitor,Electronics,1,12000,5,UPI,2026-10-24
+1042,Priya Patel,Female,Hyderabad,South,Desk Lamp,Furniture,1,1200,15,upi,2026-10-06
+1031,Rohit Das,Male, Delhi ,North,Headphones,Audio,,2000,0,,2026-10-11
+1033,Neha Kulkarni,Female,mumbai,West,Office Chair,Furniture,1,8500,5,,2026-10-19
+1097,Neha Kulkarni,Female, Delhi ,North,Keyboard,Accessories,1,1500,15,upi,2026-10-20

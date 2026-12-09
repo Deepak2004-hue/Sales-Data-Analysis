@@ -1,0 +1,2001 @@
+OrderDate,State,Region,Gender,OrderChannel,Category,Brand,PaymentMethod,Sales,DeliveryDays,Rating,Month
+2026-02-01,Uttar Pradesh,North,Male,Website,Accessories,HP,Net Banking,36203,4.75,1.7,Feb
+2026-02-09,Delhi,South,Female,Website,Fashion,Nike,Cash on Delivery,38518,2.73,3.9,Feb
+2025-11-14,Maharashtra,South,Male,Mobile App,Electronics,Dell,Net Banking,39354,6.89,3.9,Nov
+2026-01-28,Delhi,West,Female,Website,Accessories,Samsung,Card,29086,4.61,2.7,Jan
+2026-03-11,Uttar Pradesh,East,Female,Mobile App,Accessories,Sony,Card,9922,3.79,4.0,Mar
+2026-03-22,Uttar Pradesh,North,Male,Mobile App,Fashion,Boat,UPI,6434,4.48,4.0,Mar
+2025-12-29,Delhi,North,Female,Website,Accessories,Sony,UPI,24330,7.64,2.7,Dec
+2025-11-27,Uttar Pradesh,North,Male,Mobile App,Accessories,Dell,Net Banking,7232,5.38,1.8,Nov
+2025-12-01,Karnataka,North,Female,Website,Fashion,HP,Cash on Delivery,33907,5.87,3.3,Dec
+2026-03-27,Gujarat,North,Female,Website,Electronics,HP,Net Banking,4361,7.25,4.0,Mar
+2026-01-13,Delhi,North,Male,Website,Electronics,Boat,UPI,10220,5.72,1.8,Jan
+2025-10-31,Tamil Nadu,South,Male,Mobile App,Accessories,Lenovo,Cash on Delivery,38231,6.41,4.6,Oct
+2025-10-17,Uttar Pradesh,South,Female,Mobile App,Electronics,Sony,Card,36804,7.92,3.3,Oct
+2026-03-02,Delhi,West,Female,Mobile App,Fashion,Apple,Card,6337,3.24,1.6,Mar
+2026-02-16,Karnataka,East,Female,Mobile App,Fashion,Nike,Cash on Delivery,36089,7.35,3.6,Feb
+2026-03-05,Gujarat,South,Male,Mobile App,Electronics,HP,Card,8781,5.9,4.1,Mar
+2025-12-11,Delhi,South,Female,Website,Fashion,Dell,Cash on Delivery,30632,2.8,3.8,Dec
+2026-03-09,Delhi,South,Male,Website,Accessories,Apple,UPI,4983,6.36,4.4,Mar
+2025-10-03,West Bengal,East,Male,Website,Accessories,Apple,Cash on Delivery,17014,6.24,4.0,Oct
+2026-01-20,West Bengal,East,Male,Website,Fashion,Sony,Cash on Delivery,49161,7.52,1.7,Jan
+2025-12-22,Uttar Pradesh,North,Female,Website,Electronics,Nike,Cash on Delivery,31060,4.48,2.7,Dec
+2026-02-08,Tamil Nadu,East,Female,Mobile App,Fashion,Apple,Card,17817,6.46,4.3,Feb
+2025-11-21,West Bengal,East,Male,Website,Accessories,Apple,UPI,13059,5.17,4.0,Nov
+2025-10-03,Maharashtra,South,Female,Website,Fashion,Samsung,Card,4617,7.76,2.2,Oct
+2025-11-06,Delhi,South,Female,Website,Accessories,Samsung,UPI,30463,7.38,2.2,Nov
+2025-10-12,Tamil Nadu,North,Male,Website,Accessories,Dell,UPI,32004,6.31,1.9,Oct
+2026-03-08,Delhi,North,Female,Website,Electronics,Apple,Cash on Delivery,15880,6.28,4.1,Mar
+2025-11-21,Tamil Nadu,South,Female,Mobile App,Fashion,Nike,Net Banking,45207,5.92,3.1,Nov
+2026-01-03,Tamil Nadu,West,Male,Website,Accessories,Samsung,UPI,38744,4.78,2.6,Jan
+2025-12-28,West Bengal,West,Male,Website,Electronics,Boat,Card,17370,7.27,4.0,Dec
+2025-12-23,Karnataka,North,Female,Mobile App,Electronics,Nike,Card,11751,6.14,2.7,Dec
+2026-02-02,Maharashtra,North,Male,Mobile App,Fashion,Lenovo,Card,24113,4.75,2.2,Feb
+2026-03-03,Gujarat,South,Female,Mobile App,Fashion,Dell,Cash on Delivery,30725,2.48,3.9,Mar
+2026-03-07,Maharashtra,South,Male,Mobile App,Accessories,Boat,UPI,30384,3.67,4.3,Mar
+2026-03-28,West Bengal,North,Male,Website,Electronics,Nike,Net Banking,9674,7.59,4.1,Mar
+2025-11-15,Delhi,East,Male,Website,Accessories,Apple,UPI,563,4.72,2.4,Nov
+2026-02-23,Tamil Nadu,East,Female,Mobile App,Fashion,Sony,Cash on Delivery,32537,6.31,1.9,Feb
+2025-11-15,West Bengal,North,Female,Website,Electronics,Nike,Card,34758,6.3,4.5,Nov
+2026-02-07,Delhi,East,Female,Mobile App,Accessories,Nike,Card,35429,5.01,2.5,Feb
+2025-12-20,Gujarat,North,Female,Mobile App,Electronics,Lenovo,UPI,26081,7.31,4.4,Dec
+2025-11-29,Tamil Nadu,South,Female,Website,Fashion,Apple,Net Banking,32108,4.34,3.2,Nov
+2025-12-17,Tamil Nadu,North,Male,Website,Electronics,Samsung,UPI,17130,4.8,3.3,Dec
+2025-11-05,Delhi,South,Female,Mobile App,Accessories,Dell,UPI,9469,4.05,2.7,Nov
+2025-10-15,Uttar Pradesh,North,Male,Mobile App,Accessories,HP,Net Banking,8144,3.1,1.6,Oct
+2025-10-15,Delhi,South,Female,Mobile App,Electronics,Sony,Net Banking,21333,2.5,2.7,Oct
+2026-02-22,Maharashtra,South,Male,Mobile App,Fashion,Samsung,Net Banking,34837,7.08,1.5,Feb
+2026-02-09,Delhi,North,Female,Website,Electronics,Apple,Card,8747,6.66,2.7,Feb
+2026-01-07,Karnataka,East,Female,Website,Electronics,HP,UPI,41299,3.29,3.0,Jan
+2025-10-24,Gujarat,West,Male,Website,Fashion,Sony,UPI,38267,2.14,1.9,Oct
+2026-03-02,Maharashtra,East,Female,Website,Fashion,HP,Card,17024,3.15,4.8,Mar
+2026-03-06,Uttar Pradesh,East,Male,Mobile App,Accessories,Lenovo,Cash on Delivery,13060,5.24,5.0,Mar
+2025-12-03,Karnataka,South,Male,Website,Electronics,HP,Net Banking,40837,7.08,3.7,Dec
+2026-02-09,Tamil Nadu,North,Female,Mobile App,Fashion,Nike,Card,12472,3.2,3.0,Feb
+2025-10-31,Tamil Nadu,East,Female,Website,Accessories,Apple,Cash on Delivery,20573,2.68,1.7,Oct
+2025-11-23,Tamil Nadu,East,Female,Mobile App,Fashion,HP,UPI,10592,3.76,1.3,Nov
+2025-10-27,West Bengal,East,Male,Mobile App,Accessories,Nike,Net Banking,24257,6.47,4.1,Oct
+2025-12-22,Gujarat,East,Female,Website,Electronics,Samsung,Card,8062,6.07,3.5,Dec
+2026-02-25,Delhi,East,Female,Website,Accessories,Nike,Cash on Delivery,10184,6.07,2.1,Feb
+2025-10-19,Delhi,East,Male,Website,Fashion,Apple,UPI,33344,6.63,3.8,Oct
+2025-11-22,Karnataka,East,Male,Website,Electronics,Apple,Card,32766,5.57,2.1,Nov
+2025-10-05,Delhi,North,Male,Mobile App,Accessories,Apple,Net Banking,36097,4.73,1.9,Oct
+2026-02-23,Tamil Nadu,North,Female,Mobile App,Fashion,Lenovo,Cash on Delivery,8153,7.81,2.5,Feb
+2026-02-08,Delhi,South,Female,Mobile App,Electronics,Lenovo,UPI,14048,6.93,3.0,Feb
+2026-01-22,Uttar Pradesh,East,Male,Mobile App,Fashion,Dell,Card,12903,5.53,4.3,Jan
+2026-01-12,Karnataka,North,Male,Mobile App,Electronics,Apple,Card,31281,5.84,3.3,Jan
+2025-10-09,West Bengal,West,Female,Website,Electronics,Samsung,Card,4150,4.67,4.4,Oct
+2025-10-29,Tamil Nadu,North,Male,Mobile App,Electronics,HP,Net Banking,31296,4.01,3.6,Oct
+2026-02-12,Maharashtra,South,Male,Mobile App,Electronics,Boat,UPI,48715,3.4,2.5,Feb
+2026-03-07,West Bengal,North,Male,Website,Fashion,Apple,Net Banking,10181,4.32,3.3,Mar
+2025-10-02,West Bengal,North,Female,Website,Accessories,Lenovo,Net Banking,47617,6.97,3.2,Oct
+2025-12-29,Maharashtra,East,Female,Website,Fashion,HP,Card,34733,6.49,4.3,Dec
+2025-10-13,West Bengal,West,Female,Mobile App,Fashion,Apple,Net Banking,13086,3.43,1.9,Oct
+2025-12-21,Gujarat,North,Female,Website,Electronics,Samsung,Card,17806,4.45,2.4,Dec
+2025-12-15,Gujarat,East,Female,Website,Accessories,Boat,Cash on Delivery,3407,7.87,4.6,Dec
+2025-12-21,Gujarat,South,Male,Mobile App,Accessories,Dell,Card,14100,6.1,2.8,Dec
+2025-11-01,Gujarat,South,Male,Mobile App,Accessories,Lenovo,Card,13843,4.61,2.2,Nov
+2025-12-01,Delhi,East,Male,Mobile App,Fashion,Samsung,Cash on Delivery,46305,7.93,1.7,Dec
+2026-01-30,Uttar Pradesh,East,Male,Mobile App,Electronics,Nike,Net Banking,32842,5.19,2.4,Jan
+2025-11-26,Gujarat,East,Female,Mobile App,Fashion,Nike,Cash on Delivery,9883,3.54,1.8,Nov
+2026-01-13,Delhi,North,Male,Mobile App,Accessories,Dell,Card,19868,6.21,4.0,Jan
+2026-03-21,Tamil Nadu,South,Male,Mobile App,Accessories,Lenovo,Card,19388,3.07,4.6,Mar
+2026-02-18,Delhi,North,Female,Mobile App,Fashion,Samsung,Cash on Delivery,24880,3.0,1.1,Feb
+2026-01-27,West Bengal,South,Male,Mobile App,Accessories,Nike,Net Banking,829,2.55,1.5,Jan
+2025-12-23,Karnataka,South,Female,Mobile App,Fashion,Apple,UPI,48599,4.89,4.5,Dec
+2025-12-28,Gujarat,East,Male,Website,Accessories,Lenovo,Net Banking,3778,3.34,4.2,Dec
+2026-01-12,Maharashtra,North,Male,Mobile App,Fashion,Samsung,Net Banking,42861,7.53,3.7,Jan
+2026-01-26,Delhi,North,Male,Mobile App,Fashion,Dell,Net Banking,8765,5.24,4.1,Jan
+2026-03-06,Tamil Nadu,South,Male,Website,Electronics,Sony,Cash on Delivery,14202,6.24,3.6,Mar
+2025-12-06,Delhi,East,Male,Website,Electronics,Lenovo,Net Banking,33166,4.16,2.8,Dec
+2026-03-15,Delhi,North,Male,Mobile App,Electronics,Dell,Cash on Delivery,20943,7.55,1.4,Mar
+2025-11-28,West Bengal,East,Male,Website,Electronics,Nike,Net Banking,14793,4.12,4.6,Nov
+2025-10-06,Karnataka,East,Female,Mobile App,Electronics,Sony,Net Banking,33161,5.49,2.3,Oct
+2025-10-30,Karnataka,North,Female,Mobile App,Accessories,Dell,UPI,18394,7.78,3.8,Oct
+2026-02-18,Maharashtra,South,Male,Website,Electronics,Samsung,Card,48633,4.28,1.1,Feb
+2026-01-05,Gujarat,North,Female,Website,Electronics,HP,Cash on Delivery,1236,7.44,1.9,Jan
+2026-01-25,Tamil Nadu,East,Male,Website,Fashion,Dell,UPI,41923,5.71,1.0,Jan
+2026-02-26,West Bengal,North,Male,Mobile App,Electronics,Lenovo,UPI,4200,6.15,2.6,Feb
+2025-12-04,Maharashtra,West,Female,Website,Accessories,Lenovo,UPI,36513,5.24,4.7,Dec
+2025-10-29,Tamil Nadu,East,Male,Website,Accessories,Boat,UPI,41581,6.23,1.4,Oct
+2026-03-04,Uttar Pradesh,North,Female,Website,Electronics,Samsung,Cash on Delivery,18670,2.87,3.2,Mar
+2026-01-23,Gujarat,South,Male,Mobile App,Accessories,Boat,Net Banking,44376,7.13,4.3,Jan
+2026-02-17,Maharashtra,South,Female,Mobile App,Fashion,Dell,Net Banking,5622,6.97,2.3,Feb
+2026-02-24,Maharashtra,East,Female,Website,Fashion,HP,Net Banking,30726,6.37,3.9,Feb
+2025-12-15,Maharashtra,South,Female,Website,Electronics,Boat,UPI,27888,7.64,3.3,Dec
+2026-03-02,Uttar Pradesh,North,Female,Website,Fashion,HP,UPI,11162,3.92,4.1,Mar
+2025-12-19,Delhi,North,Female,Website,Electronics,HP,Net Banking,46782,3.51,4.4,Dec
+2026-01-18,Tamil Nadu,West,Female,Mobile App,Fashion,Boat,Card,44914,7.29,3.7,Jan
+2025-11-30,West Bengal,East,Male,Mobile App,Accessories,Apple,UPI,9648,6.02,1.5,Nov
+2025-10-05,Gujarat,North,Male,Website,Fashion,Sony,Cash on Delivery,14078,6.01,2.7,Oct
+2026-01-10,Tamil Nadu,North,Female,Mobile App,Accessories,Sony,UPI,12833,3.22,4.2,Jan
+2025-11-30,Delhi,East,Female,Website,Fashion,Boat,Card,23451,4.74,1.1,Nov
+2025-10-15,Tamil Nadu,South,Male,Mobile App,Fashion,HP,Net Banking,32509,4.91,3.6,Oct
+2026-01-03,Delhi,North,Male,Website,Electronics,Apple,Net Banking,15519,7.07,2.3,Jan
+2026-02-21,Tamil Nadu,East,Female,Mobile App,Electronics,Boat,Net Banking,29148,2.84,3.7,Feb
+2025-10-12,Maharashtra,South,Female,Mobile App,Electronics,Sony,UPI,4237,2.52,3.1,Oct
+2025-12-29,Tamil Nadu,West,Female,Mobile App,Accessories,Dell,Cash on Delivery,30339,5.85,3.6,Dec
+2025-10-29,Tamil Nadu,South,Female,Mobile App,Electronics,Apple,Cash on Delivery,7236,2.71,2.5,Oct
+2026-03-12,West Bengal,South,Male,Mobile App,Electronics,Samsung,Net Banking,20933,2.92,4.9,Mar
+2026-01-16,Karnataka,North,Female,Mobile App,Fashion,Sony,UPI,3199,6.97,4.7,Jan
+2025-11-11,Karnataka,East,Female,Mobile App,Fashion,Boat,Card,47528,3.14,2.7,Nov
+2025-11-25,Gujarat,North,Female,Mobile App,Fashion,Apple,UPI,47423,4.77,2.6,Nov
+2026-01-14,Maharashtra,East,Male,Mobile App,Accessories,Nike,Net Banking,2361,2.87,3.3,Jan
+2026-03-14,Uttar Pradesh,North,Male,Mobile App,Accessories,HP,Net Banking,16765,6.28,1.7,Mar
+2025-12-01,Gujarat,West,Male,Mobile App,Fashion,Boat,Cash on Delivery,45156,6.72,2.6,Dec
+2025-12-09,Gujarat,West,Male,Mobile App,Electronics,Dell,Card,8401,7.03,4.5,Dec
+2026-03-13,Maharashtra,South,Female,Mobile App,Electronics,Boat,Net Banking,15037,5.8,4.9,Mar
+2025-12-31,Gujarat,East,Male,Mobile App,Fashion,Samsung,Net Banking,3244,5.49,3.4,Dec
+2025-12-01,Tamil Nadu,North,Male,Website,Electronics,Samsung,Card,26584,2.39,1.7,Dec
+2026-02-02,Uttar Pradesh,East,Female,Website,Accessories,Samsung,UPI,31380,7.11,4.1,Feb
+2026-03-05,Gujarat,North,Male,Website,Accessories,Boat,Card,15534,5.39,3.8,Mar
+2025-10-19,West Bengal,South,Male,Mobile App,Accessories,Samsung,Card,28122,5.75,2.2,Oct
+2026-02-13,Tamil Nadu,West,Female,Mobile App,Fashion,Apple,Net Banking,15669,7.56,2.1,Feb
+2026-01-24,Tamil Nadu,South,Male,Mobile App,Fashion,Samsung,Net Banking,39157,4.3,2.2,Jan
+2025-10-25,Karnataka,North,Female,Mobile App,Electronics,Samsung,Cash on Delivery,38918,5.67,3.0,Oct
+2026-03-24,Karnataka,East,Female,Mobile App,Electronics,Boat,Cash on Delivery,45141,5.75,1.7,Mar
+2025-11-15,West Bengal,West,Male,Website,Fashion,HP,UPI,40033,7.41,3.2,Nov
+2026-03-27,Uttar Pradesh,West,Female,Mobile App,Fashion,Boat,Net Banking,20828,6.17,1.9,Mar
+2026-01-01,Gujarat,East,Female,Mobile App,Fashion,Apple,Card,22660,4.35,1.5,Jan
+2025-11-24,Karnataka,South,Female,Mobile App,Fashion,Boat,Card,24466,5.27,3.8,Nov
+2025-11-21,Karnataka,North,Female,Website,Electronics,Dell,Cash on Delivery,6163,6.4,4.1,Nov
+2026-01-20,Delhi,South,Female,Mobile App,Accessories,Lenovo,Cash on Delivery,3106,2.64,4.6,Jan
+2025-12-24,Delhi,East,Male,Website,Accessories,Apple,UPI,20559,7.2,4.2,Dec
+2025-12-18,Karnataka,North,Female,Mobile App,Accessories,Nike,UPI,45724,3.05,1.6,Dec
+2025-11-16,Tamil Nadu,East,Male,Website,Fashion,Boat,Card,28345,4.49,2.1,Nov
+2025-12-04,West Bengal,East,Female,Mobile App,Electronics,Apple,Net Banking,16762,3.72,2.3,Dec
+2025-12-01,West Bengal,East,Female,Website,Electronics,Samsung,Net Banking,24888,3.48,3.2,Dec
+2025-10-01,Delhi,North,Male,Mobile App,Electronics,Samsung,UPI,48271,3.24,4.5,Oct
+2026-01-19,Maharashtra,South,Female,Mobile App,Fashion,Lenovo,Net Banking,5299,2.52,2.9,Jan
+2026-01-05,Delhi,South,Male,Mobile App,Fashion,Boat,Cash on Delivery,6754,4.22,2.3,Jan
+2026-01-15,Karnataka,East,Male,Website,Fashion,Lenovo,Net Banking,6825,4.56,3.5,Jan
+2025-10-20,Tamil Nadu,North,Female,Mobile App,Fashion,Dell,Net Banking,15905,4.11,5.0,Oct
+2026-03-06,Karnataka,North,Female,Mobile App,Accessories,Nike,Card,18788,6.13,2.6,Mar
+2026-01-17,Karnataka,South,Female,Website,Accessories,Nike,Net Banking,22164,2.71,4.9,Jan
+2026-03-10,Gujarat,North,Female,Mobile App,Accessories,HP,Card,10046,3.61,1.8,Mar
+2026-02-16,Tamil Nadu,West,Female,Website,Electronics,HP,Card,35200,2.02,4.5,Feb
+2025-12-09,West Bengal,South,Male,Website,Electronics,Boat,UPI,16389,2.23,2.8,Dec
+2025-12-19,Karnataka,South,Male,Mobile App,Accessories,Nike,Cash on Delivery,10852,2.89,2.5,Dec
+2026-03-13,Tamil Nadu,South,Female,Website,Fashion,Dell,UPI,41225,2.42,3.7,Mar
+2025-12-02,Maharashtra,North,Male,Website,Fashion,Dell,Card,29468,4.25,3.2,Dec
+2025-11-30,Uttar Pradesh,East,Female,Mobile App,Electronics,Samsung,Cash on Delivery,4321,6.32,2.2,Nov
+2025-12-13,Uttar Pradesh,North,Female,Website,Accessories,Lenovo,UPI,15041,5.77,2.0,Dec
+2026-02-19,Gujarat,North,Male,Mobile App,Accessories,Samsung,UPI,10390,5.63,3.2,Feb
+2026-02-12,West Bengal,East,Male,Mobile App,Fashion,Apple,Card,1694,2.39,1.8,Feb
+2025-12-07,Uttar Pradesh,South,Female,Mobile App,Fashion,Apple,Card,38963,5.78,2.6,Dec
+2025-12-14,Uttar Pradesh,South,Female,Website,Fashion,Boat,UPI,17853,4.69,2.5,Dec
+2025-10-16,West Bengal,East,Female,Website,Electronics,Lenovo,UPI,49318,7.23,3.9,Oct
+2025-11-08,Gujarat,North,Female,Mobile App,Accessories,Boat,Cash on Delivery,12104,5.45,2.3,Nov
+2025-11-13,Karnataka,North,Male,Mobile App,Electronics,Apple,Card,23462,8.0,4.5,Nov
+2026-01-05,Uttar Pradesh,North,Male,Mobile App,Electronics,Sony,UPI,8190,5.63,1.5,Jan
+2026-01-10,Delhi,East,Female,Website,Fashion,Dell,Net Banking,24644,5.92,2.8,Jan
+2025-10-14,West Bengal,North,Male,Mobile App,Electronics,Sony,Cash on Delivery,42946,6.64,1.3,Oct
+2026-01-07,Maharashtra,South,Male,Mobile App,Fashion,Lenovo,UPI,44696,2.07,4.5,Jan
+2026-03-22,Gujarat,East,Male,Website,Accessories,Apple,Card,47593,2.89,4.1,Mar
+2025-12-28,Delhi,West,Male,Website,Fashion,Lenovo,Cash on Delivery,23904,7.38,2.3,Dec
+2025-11-11,Karnataka,East,Male,Website,Accessories,Boat,Cash on Delivery,40433,6.62,4.2,Nov
+2026-03-27,Tamil Nadu,West,Female,Mobile App,Accessories,Apple,Net Banking,29346,3.64,2.5,Mar
+2026-03-27,Karnataka,South,Male,Mobile App,Electronics,Apple,UPI,42048,6.34,4.1,Mar
+2026-03-26,Uttar Pradesh,South,Female,Mobile App,Electronics,Sony,Cash on Delivery,1157,5.37,4.6,Mar
+2025-10-17,Uttar Pradesh,East,Male,Website,Accessories,HP,UPI,34994,3.82,1.8,Oct
+2025-11-28,Tamil Nadu,North,Female,Mobile App,Electronics,Lenovo,Net Banking,5010,6.94,4.6,Nov
+2026-02-18,Karnataka,North,Female,Mobile App,Accessories,HP,Net Banking,46764,5.99,4.0,Feb
+2026-01-29,Karnataka,South,Female,Website,Electronics,Boat,Cash on Delivery,5510,3.99,4.3,Jan
+2026-01-10,Gujarat,East,Male,Website,Fashion,Dell,UPI,30446,5.31,4.7,Jan
+2025-12-23,Uttar Pradesh,East,Male,Website,Electronics,HP,Net Banking,22099,3.7,4.1,Dec
+2026-01-31,Maharashtra,South,Female,Website,Accessories,Boat,Card,5984,3.34,1.1,Jan
+2026-03-23,Delhi,North,Female,Website,Fashion,Dell,Cash on Delivery,23608,6.4,2.1,Mar
+2025-10-27,Maharashtra,North,Female,Mobile App,Accessories,Apple,UPI,28203,4.71,1.6,Oct
+2026-03-22,Maharashtra,East,Female,Website,Fashion,Nike,Card,15262,5.71,1.0,Mar
+2026-02-15,West Bengal,South,Male,Mobile App,Accessories,Samsung,Card,15323,6.5,1.5,Feb
+2026-01-25,Delhi,East,Male,Website,Accessories,Dell,Cash on Delivery,16601,3.58,2.5,Jan
+2026-01-29,Karnataka,South,Male,Website,Electronics,Boat,UPI,19949,3.69,3.7,Jan
+2025-11-12,Uttar Pradesh,North,Female,Website,Fashion,HP,Cash on Delivery,26128,5.1,3.1,Nov
+2026-03-01,Karnataka,West,Female,Mobile App,Fashion,HP,UPI,38417,5.89,3.8,Mar
+2026-03-06,Delhi,North,Female,Mobile App,Fashion,Apple,Card,19182,7.07,2.2,Mar
+2025-10-04,Uttar Pradesh,West,Female,Mobile App,Accessories,Nike,Cash on Delivery,13355,2.55,4.1,Oct
+2025-10-27,Maharashtra,East,Male,Website,Accessories,Boat,Net Banking,25279,4.9,4.4,Oct
+2025-12-19,Karnataka,East,Male,Mobile App,Fashion,Sony,UPI,3549,4.0,4.7,Dec
+2025-10-09,Uttar Pradesh,East,Female,Website,Accessories,Sony,UPI,44600,5.46,2.3,Oct
+2025-11-22,Maharashtra,East,Female,Website,Electronics,Samsung,UPI,35276,4.13,3.3,Nov
+2025-11-30,Uttar Pradesh,West,Male,Website,Electronics,Lenovo,Cash on Delivery,36735,4.8,3.4,Nov
+2025-10-21,Uttar Pradesh,East,Male,Mobile App,Accessories,Apple,UPI,21871,6.14,2.9,Oct
+2025-12-10,Maharashtra,West,Female,Mobile App,Fashion,Sony,UPI,43381,7.93,4.7,Dec
+2025-10-31,Maharashtra,East,Male,Website,Electronics,Nike,Card,5017,4.11,4.2,Oct
+2025-12-20,Karnataka,East,Male,Website,Accessories,Lenovo,Net Banking,20179,6.75,4.0,Dec
+2026-01-16,Karnataka,West,Male,Website,Accessories,HP,Net Banking,28020,5.12,1.0,Jan
+2025-11-15,Karnataka,East,Female,Website,Electronics,Lenovo,Cash on Delivery,27278,6.52,3.4,Nov
+2026-03-08,Uttar Pradesh,East,Female,Website,Electronics,Boat,Net Banking,30447,5.4,4.9,Mar
+2025-12-27,Karnataka,North,Female,Mobile App,Fashion,Apple,Card,36920,4.36,1.1,Dec
+2025-10-12,Maharashtra,West,Female,Website,Electronics,Apple,Cash on Delivery,14805,2.28,2.7,Oct
+2026-01-23,West Bengal,West,Male,Website,Electronics,Dell,Net Banking,30758,2.36,3.8,Jan
+2026-03-21,Maharashtra,West,Female,Website,Fashion,Nike,UPI,43835,4.57,5.0,Mar
+2025-10-25,Gujarat,South,Male,Mobile App,Electronics,Nike,Card,48890,5.14,4.2,Oct
+2025-11-18,Maharashtra,West,Female,Mobile App,Electronics,Dell,UPI,36618,2.13,2.4,Nov
+2025-10-31,Uttar Pradesh,West,Female,Website,Electronics,Sony,Net Banking,6780,4.61,3.3,Oct
+2026-03-04,Uttar Pradesh,North,Male,Mobile App,Accessories,Sony,UPI,12018,2.78,3.1,Mar
+2025-12-28,Karnataka,North,Female,Website,Fashion,Sony,Card,19295,3.67,4.6,Dec
+2026-01-02,Gujarat,South,Male,Website,Fashion,Dell,UPI,43923,3.92,4.2,Jan
+2025-12-23,Delhi,South,Female,Mobile App,Accessories,HP,UPI,30874,3.58,4.5,Dec
+2026-01-22,Uttar Pradesh,South,Female,Website,Electronics,Samsung,Cash on Delivery,41775,5.15,1.0,Jan
+2025-12-13,Tamil Nadu,South,Male,Mobile App,Fashion,Nike,UPI,15307,3.54,2.1,Dec
+2025-11-15,Uttar Pradesh,West,Male,Mobile App,Fashion,Dell,UPI,34474,7.12,2.8,Nov
+2026-03-17,Tamil Nadu,East,Female,Website,Fashion,Samsung,Card,17924,5.45,3.4,Mar
+2025-12-08,Maharashtra,East,Male,Mobile App,Fashion,Apple,UPI,43359,2.29,2.1,Dec
+2026-03-20,Delhi,West,Male,Mobile App,Accessories,Samsung,Cash on Delivery,10862,7.8,2.3,Mar
+2025-11-16,Delhi,South,Male,Mobile App,Electronics,Sony,UPI,15969,5.92,2.6,Nov
+2025-10-12,Delhi,East,Female,Website,Fashion,Samsung,UPI,35054,2.97,2.6,Oct
+2026-01-06,Gujarat,South,Female,Website,Accessories,Boat,Cash on Delivery,10251,5.5,3.0,Jan
+2025-12-27,Tamil Nadu,West,Male,Website,Electronics,Lenovo,Card,22389,5.86,1.9,Dec
+2026-03-09,Delhi,West,Male,Mobile App,Accessories,Nike,Cash on Delivery,43620,4.03,2.6,Mar
+2025-12-24,West Bengal,North,Male,Website,Accessories,Dell,UPI,30350,7.77,2.3,Dec
+2026-01-03,Delhi,North,Female,Website,Electronics,Dell,UPI,47422,5.98,1.1,Jan
+2025-12-10,Uttar Pradesh,East,Male,Website,Fashion,HP,UPI,25156,6.88,2.8,Dec
+2025-10-01,Uttar Pradesh,North,Male,Website,Electronics,Lenovo,UPI,42451,6.56,2.0,Oct
+2026-01-27,Delhi,South,Male,Mobile App,Electronics,HP,UPI,34719,5.02,1.1,Jan
+2026-01-23,Karnataka,West,Female,Mobile App,Fashion,Sony,Net Banking,2369,3.5,4.5,Jan
+2026-01-31,Gujarat,West,Female,Mobile App,Accessories,Samsung,Net Banking,7330,5.86,1.1,Jan
+2026-02-03,Maharashtra,North,Female,Website,Accessories,Samsung,Cash on Delivery,12199,5.65,3.8,Feb
+2026-02-20,Delhi,North,Male,Website,Accessories,Nike,Net Banking,19945,6.51,3.8,Feb
+2025-10-29,Uttar Pradesh,South,Female,Website,Fashion,Nike,Card,47493,4.66,3.7,Oct
+2026-03-01,Uttar Pradesh,East,Female,Website,Accessories,Apple,UPI,34565,4.19,5.0,Mar
+2025-12-15,Karnataka,East,Male,Website,Fashion,Nike,UPI,35759,5.85,2.9,Dec
+2026-01-23,West Bengal,East,Female,Website,Accessories,Samsung,UPI,23516,7.19,2.9,Jan
+2025-11-04,Uttar Pradesh,South,Female,Mobile App,Accessories,Lenovo,Card,43195,4.26,2.8,Nov
+2026-02-03,Uttar Pradesh,West,Male,Mobile App,Accessories,Sony,UPI,2086,4.78,1.5,Feb
+2025-11-13,Uttar Pradesh,East,Male,Website,Fashion,HP,UPI,6427,4.07,1.4,Nov
+2025-10-14,Maharashtra,South,Male,Mobile App,Fashion,Dell,Card,4691,5.61,1.2,Oct
+2025-11-15,Maharashtra,South,Female,Mobile App,Accessories,Nike,Cash on Delivery,19869,6.04,2.1,Nov
+2026-02-17,Gujarat,North,Female,Mobile App,Electronics,Sony,UPI,11776,6.89,4.3,Feb
+2026-02-25,Uttar Pradesh,West,Male,Website,Electronics,Lenovo,Cash on Delivery,2381,5.2,2.5,Feb
+2025-11-02,Tamil Nadu,West,Female,Mobile App,Electronics,Nike,Cash on Delivery,8529,5.35,2.8,Nov
+2026-01-16,Uttar Pradesh,South,Female,Mobile App,Electronics,Apple,Cash on Delivery,37779,3.66,4.3,Jan
+2026-02-07,Maharashtra,North,Male,Website,Fashion,Apple,Net Banking,19189,2.59,2.1,Feb
+2025-11-23,Karnataka,North,Female,Mobile App,Electronics,Lenovo,UPI,945,7.8,4.3,Nov
+2025-10-03,Tamil Nadu,North,Female,Mobile App,Accessories,Apple,Cash on Delivery,10133,5.61,4.8,Oct
+2025-12-31,Uttar Pradesh,North,Female,Website,Fashion,Sony,Cash on Delivery,48714,2.15,4.0,Dec
+2026-02-16,Gujarat,East,Male,Mobile App,Accessories,Samsung,UPI,13051,5.58,4.5,Feb
+2026-03-11,Uttar Pradesh,North,Female,Website,Fashion,Boat,Card,22724,2.68,2.4,Mar
+2026-03-06,Delhi,West,Female,Website,Fashion,Samsung,Cash on Delivery,33167,4.85,3.8,Mar
+2026-01-19,Karnataka,South,Female,Mobile App,Fashion,HP,Cash on Delivery,25131,6.85,1.5,Jan
+2025-10-15,Karnataka,East,Male,Mobile App,Fashion,Lenovo,UPI,36606,5.31,2.6,Oct
+2026-03-07,West Bengal,West,Female,Mobile App,Accessories,Samsung,UPI,17167,3.47,3.0,Mar
+2025-12-30,Karnataka,South,Male,Website,Accessories,Boat,Card,4020,5.89,1.9,Dec
+2025-10-08,West Bengal,East,Male,Mobile App,Fashion,Lenovo,Net Banking,20766,6.42,4.5,Oct
+2025-10-23,Delhi,West,Male,Mobile App,Accessories,Sony,Net Banking,46744,3.88,3.0,Oct
+2025-11-03,West Bengal,South,Male,Mobile App,Accessories,Lenovo,Net Banking,49744,7.17,4.2,Nov
+2026-02-22,Karnataka,West,Male,Mobile App,Accessories,Apple,UPI,38480,3.86,3.8,Feb
+2026-03-14,Tamil Nadu,East,Female,Website,Fashion,HP,UPI,15356,5.37,5.0,Mar
+2025-11-15,Maharashtra,West,Female,Mobile App,Fashion,Dell,UPI,8703,4.32,3.3,Nov
+2026-02-20,Uttar Pradesh,West,Male,Website,Accessories,Dell,Net Banking,44120,4.17,2.1,Feb
+2025-12-26,Gujarat,West,Male,Mobile App,Accessories,Lenovo,UPI,42273,3.12,2.2,Dec
+2026-02-06,Gujarat,South,Female,Website,Accessories,Samsung,Card,8308,7.42,3.1,Feb
+2026-02-12,Tamil Nadu,North,Male,Website,Accessories,HP,Net Banking,14411,7.14,3.9,Feb
+2026-02-15,Gujarat,South,Female,Mobile App,Electronics,HP,UPI,46989,4.35,3.0,Feb
+2025-12-08,Delhi,North,Male,Website,Electronics,Dell,Net Banking,42601,2.72,4.6,Dec
+2026-03-20,Maharashtra,North,Female,Website,Accessories,HP,Card,12420,7.81,4.4,Mar
+2026-01-16,West Bengal,West,Male,Website,Electronics,Lenovo,Card,29344,6.95,2.2,Jan
+2025-10-19,Tamil Nadu,East,Male,Website,Electronics,HP,Card,16961,5.56,3.1,Oct
+2026-03-03,Uttar Pradesh,South,Male,Website,Accessories,Dell,UPI,26566,3.47,2.3,Mar
+2025-12-14,Karnataka,East,Female,Mobile App,Fashion,Boat,Net Banking,11705,3.33,1.3,Dec
+2025-11-11,Tamil Nadu,East,Male,Mobile App,Accessories,Lenovo,UPI,23783,5.65,3.0,Nov
+2026-01-01,Uttar Pradesh,West,Female,Website,Electronics,HP,Cash on Delivery,18884,4.61,1.2,Jan
+2025-10-01,Maharashtra,East,Female,Website,Fashion,Boat,Net Banking,31832,4.77,4.7,Oct
+2025-12-24,Gujarat,South,Female,Mobile App,Electronics,Nike,UPI,10678,4.66,1.5,Dec
+2025-12-25,Delhi,South,Female,Website,Accessories,Samsung,Cash on Delivery,16747,4.39,3.7,Dec
+2026-01-02,Maharashtra,East,Female,Mobile App,Electronics,HP,Net Banking,46128,7.09,4.5,Jan
+2025-11-11,West Bengal,South,Male,Mobile App,Accessories,Lenovo,UPI,38086,3.01,4.3,Nov
+2025-11-24,West Bengal,East,Male,Mobile App,Fashion,Boat,UPI,14380,2.59,1.9,Nov
+2026-02-21,Tamil Nadu,North,Male,Website,Accessories,Apple,UPI,23171,6.83,4.7,Feb
+2026-02-02,Delhi,North,Female,Website,Fashion,Sony,Net Banking,6223,7.97,3.2,Feb
+2025-12-26,Karnataka,North,Female,Mobile App,Fashion,Sony,Card,28838,4.11,4.4,Dec
+2026-01-30,Uttar Pradesh,North,Female,Website,Fashion,Boat,Cash on Delivery,5939,5.97,1.5,Jan
+2025-12-23,Delhi,East,Female,Website,Fashion,Sony,Cash on Delivery,37293,6.6,4.0,Dec
+2025-10-05,Karnataka,East,Female,Mobile App,Accessories,Boat,Cash on Delivery,43005,6.1,1.9,Oct
+2025-10-09,Delhi,East,Male,Website,Accessories,Nike,Net Banking,41095,6.93,2.8,Oct
+2025-11-04,Uttar Pradesh,North,Male,Mobile App,Accessories,Lenovo,Cash on Delivery,2464,3.73,3.7,Nov
+2026-02-24,Maharashtra,West,Female,Mobile App,Accessories,Samsung,UPI,8335,6.47,3.0,Feb
+2025-12-30,Karnataka,North,Female,Mobile App,Fashion,Apple,Net Banking,47243,7.83,4.1,Dec
+2025-11-13,West Bengal,South,Male,Mobile App,Accessories,HP,Card,4922,7.67,3.3,Nov
+2025-10-05,West Bengal,West,Male,Website,Electronics,HP,Cash on Delivery,5947,4.35,4.9,Oct
+2026-01-25,Uttar Pradesh,North,Female,Website,Accessories,Samsung,Net Banking,23880,7.03,3.5,Jan
+2025-11-03,Karnataka,West,Male,Mobile App,Fashion,Lenovo,Card,41301,4.96,2.9,Nov
+2026-02-20,Tamil Nadu,South,Female,Mobile App,Electronics,Sony,Card,41006,7.6,1.5,Feb
+2025-11-03,Tamil Nadu,North,Male,Website,Accessories,Boat,Cash on Delivery,15098,7.11,3.4,Nov
+2025-10-09,Karnataka,West,Male,Website,Accessories,Dell,Net Banking,43695,3.84,4.4,Oct
+2025-12-02,Delhi,North,Female,Mobile App,Accessories,Lenovo,Cash on Delivery,9947,2.96,4.3,Dec
+2026-01-28,Maharashtra,South,Female,Website,Accessories,Lenovo,Net Banking,4934,7.02,4.2,Jan
+2026-03-16,Karnataka,North,Female,Website,Electronics,Samsung,Card,44906,6.63,2.9,Mar
+2026-02-05,Maharashtra,East,Female,Mobile App,Accessories,Dell,Card,14026,2.04,4.3,Feb
+2025-12-13,Maharashtra,West,Male,Website,Accessories,HP,Net Banking,20483,3.61,2.7,Dec
+2026-01-09,Gujarat,North,Male,Mobile App,Fashion,Apple,Cash on Delivery,6746,6.17,1.5,Jan
+2026-01-10,Delhi,North,Female,Mobile App,Fashion,Lenovo,Net Banking,17329,2.1,3.3,Jan
+2025-12-30,Delhi,South,Male,Website,Accessories,Sony,UPI,24846,7.96,4.5,Dec
+2026-03-29,Uttar Pradesh,East,Male,Website,Accessories,Nike,Net Banking,47611,6.44,2.2,Mar
+2026-03-05,Maharashtra,East,Female,Website,Accessories,Samsung,UPI,3057,6.94,3.4,Mar
+2026-02-21,Delhi,South,Female,Website,Electronics,Dell,Net Banking,19635,6.17,3.7,Feb
+2025-10-14,Delhi,South,Male,Mobile App,Fashion,Boat,Cash on Delivery,29366,6.71,3.5,Oct
+2026-01-09,Maharashtra,West,Male,Website,Electronics,Samsung,Net Banking,39553,5.49,4.6,Jan
+2026-03-14,Karnataka,West,Female,Website,Accessories,Nike,Card,47423,4.78,3.5,Mar
+2025-11-10,Tamil Nadu,North,Female,Website,Fashion,Sony,UPI,38013,3.7,1.9,Nov
+2026-01-05,Tamil Nadu,East,Female,Website,Accessories,Boat,Net Banking,29908,6.34,1.4,Jan
+2025-10-21,Gujarat,South,Female,Mobile App,Electronics,HP,Card,14353,5.43,2.4,Oct
+2025-12-21,Delhi,East,Female,Mobile App,Accessories,Dell,Cash on Delivery,26455,6.27,3.3,Dec
+2026-01-11,Tamil Nadu,North,Female,Mobile App,Electronics,HP,Net Banking,25876,5.11,2.3,Jan
+2025-11-13,Tamil Nadu,South,Female,Mobile App,Electronics,HP,Cash on Delivery,14336,3.13,1.3,Nov
+2025-11-05,Uttar Pradesh,South,Male,Website,Electronics,Boat,Net Banking,16743,6.5,3.4,Nov
+2026-01-25,Maharashtra,South,Male,Mobile App,Electronics,Samsung,Card,33701,5.75,5.0,Jan
+2025-11-23,Karnataka,South,Female,Website,Fashion,Boat,UPI,40934,5.07,1.9,Nov
+2026-01-04,Uttar Pradesh,West,Male,Website,Fashion,Apple,Card,5467,4.2,4.2,Jan
+2026-03-03,Karnataka,South,Male,Mobile App,Accessories,Sony,Card,46284,2.4,2.4,Mar
+2026-02-14,West Bengal,East,Female,Website,Electronics,Dell,Cash on Delivery,31283,2.65,1.8,Feb
+2025-12-18,West Bengal,North,Male,Website,Electronics,Dell,Net Banking,45519,5.8,2.4,Dec
+2026-03-14,Delhi,West,Female,Mobile App,Fashion,Boat,UPI,22569,4.75,2.5,Mar
+2026-01-05,Karnataka,West,Male,Website,Fashion,Samsung,Card,7506,6.18,4.5,Jan
+2026-01-20,Gujarat,South,Female,Website,Electronics,Boat,Cash on Delivery,986,4.38,1.9,Jan
+2025-11-13,Uttar Pradesh,East,Female,Mobile App,Accessories,Nike,Net Banking,8879,6.21,2.7,Nov
+2026-01-09,Delhi,East,Female,Mobile App,Fashion,Samsung,Card,3736,3.62,2.1,Jan
+2025-12-03,West Bengal,North,Female,Mobile App,Accessories,Lenovo,Net Banking,16524,5.6,1.2,Dec
+2025-10-03,Delhi,East,Male,Website,Fashion,Dell,Net Banking,32155,4.8,3.9,Oct
+2026-02-05,Maharashtra,West,Female,Website,Electronics,Dell,Card,10769,7.11,3.7,Feb
+2026-03-13,West Bengal,West,Female,Website,Fashion,Lenovo,UPI,38781,3.04,1.5,Mar
+2025-12-10,Uttar Pradesh,South,Male,Mobile App,Electronics,Lenovo,Net Banking,2816,7.81,1.7,Dec
+2025-11-16,Karnataka,West,Male,Mobile App,Accessories,Lenovo,UPI,6707,5.02,5.0,Nov
+2025-10-20,Karnataka,West,Male,Website,Fashion,HP,Net Banking,49294,3.07,2.0,Oct
+2025-11-19,Tamil Nadu,West,Male,Website,Electronics,Nike,Card,7102,6.53,4.6,Nov
+2026-02-14,Karnataka,North,Female,Mobile App,Fashion,Apple,Net Banking,22402,5.57,1.7,Feb
+2026-02-22,Maharashtra,West,Female,Mobile App,Accessories,HP,Net Banking,5995,5.35,4.2,Feb
+2026-01-10,Maharashtra,North,Female,Mobile App,Accessories,Nike,Cash on Delivery,45159,6.56,1.8,Jan
+2025-10-01,Uttar Pradesh,South,Female,Website,Accessories,HP,Card,19479,3.44,2.4,Oct
+2026-01-28,Uttar Pradesh,East,Female,Mobile App,Electronics,Apple,UPI,26470,6.86,2.9,Jan
+2025-10-20,West Bengal,East,Female,Website,Accessories,Dell,UPI,29646,2.31,3.5,Oct
+2026-02-20,West Bengal,West,Female,Website,Electronics,Samsung,Cash on Delivery,7262,2.03,2.1,Feb
+2026-02-11,Tamil Nadu,North,Male,Mobile App,Electronics,Nike,Cash on Delivery,37845,6.15,3.9,Feb
+2026-03-18,Tamil Nadu,North,Male,Mobile App,Electronics,Apple,Cash on Delivery,20632,6.87,2.9,Mar
+2026-02-21,Karnataka,South,Male,Mobile App,Fashion,Samsung,UPI,26144,6.86,1.1,Feb
+2025-10-13,Uttar Pradesh,North,Female,Mobile App,Fashion,Sony,Cash on Delivery,26360,4.51,4.4,Oct
+2026-03-07,Uttar Pradesh,North,Male,Mobile App,Accessories,Nike,UPI,9517,3.26,2.2,Mar
+2025-11-16,Gujarat,West,Male,Website,Electronics,Samsung,Cash on Delivery,4984,5.45,3.0,Nov
+2025-11-07,Maharashtra,South,Female,Website,Accessories,Samsung,Net Banking,18310,5.75,3.9,Nov
+2026-02-24,Gujarat,South,Female,Website,Fashion,Apple,Net Banking,14104,6.32,1.8,Feb
+2025-12-07,Delhi,South,Female,Website,Fashion,Apple,Cash on Delivery,11269,6.28,3.9,Dec
+2025-12-08,West Bengal,West,Male,Website,Fashion,Samsung,UPI,26808,5.24,3.5,Dec
+2026-03-21,Tamil Nadu,East,Male,Mobile App,Electronics,Samsung,UPI,41036,5.09,1.7,Mar
+2026-02-24,West Bengal,East,Female,Website,Fashion,Lenovo,Net Banking,15144,2.53,4.0,Feb
+2026-01-23,Maharashtra,East,Female,Website,Fashion,Dell,UPI,4799,2.48,4.5,Jan
+2025-10-01,Karnataka,East,Male,Mobile App,Accessories,Samsung,Cash on Delivery,35346,2.76,4.7,Oct
+2025-10-15,Tamil Nadu,South,Male,Website,Electronics,Nike,Cash on Delivery,32631,4.29,2.5,Oct
+2026-03-10,Delhi,South,Male,Mobile App,Accessories,HP,Net Banking,47061,5.36,3.4,Mar
+2025-12-22,Uttar Pradesh,South,Female,Website,Accessories,Apple,Cash on Delivery,18971,3.12,2.2,Dec
+2026-01-22,Tamil Nadu,West,Male,Mobile App,Fashion,Nike,Card,49363,6.94,2.3,Jan
+2025-10-18,Maharashtra,West,Female,Website,Accessories,Samsung,Card,1017,7.82,2.6,Oct
+2026-02-06,Delhi,East,Female,Mobile App,Electronics,Dell,Net Banking,10238,5.2,4.0,Feb
+2026-03-23,Delhi,West,Male,Website,Accessories,Apple,Net Banking,46578,2.67,4.4,Mar
+2026-02-04,Delhi,West,Male,Mobile App,Accessories,Samsung,Cash on Delivery,23065,7.17,1.4,Feb
+2025-10-17,Maharashtra,North,Female,Mobile App,Fashion,Apple,Card,42837,5.03,4.4,Oct
+2026-03-15,Uttar Pradesh,South,Male,Mobile App,Electronics,Nike,UPI,29294,2.43,4.4,Mar
+2026-01-27,Delhi,North,Male,Website,Fashion,Nike,UPI,5793,5.29,3.6,Jan
+2026-03-05,Uttar Pradesh,North,Male,Mobile App,Fashion,Samsung,Cash on Delivery,43901,5.7,3.4,Mar
+2025-11-15,West Bengal,West,Female,Mobile App,Fashion,Boat,Net Banking,30066,4.44,4.2,Nov
+2025-12-22,Karnataka,North,Male,Website,Electronics,Samsung,Cash on Delivery,1611,3.8,1.4,Dec
+2025-10-28,Maharashtra,West,Male,Mobile App,Electronics,Lenovo,Cash on Delivery,29537,3.97,3.9,Oct
+2025-11-09,Tamil Nadu,North,Male,Mobile App,Fashion,HP,Cash on Delivery,10437,4.96,2.0,Nov
+2026-02-08,West Bengal,South,Male,Website,Fashion,Apple,Card,34851,4.81,1.4,Feb
+2025-11-05,West Bengal,East,Female,Mobile App,Accessories,HP,Net Banking,21235,5.42,3.9,Nov
+2026-01-18,Maharashtra,East,Female,Website,Accessories,Lenovo,UPI,31849,4.43,3.4,Jan
+2026-03-29,Uttar Pradesh,West,Female,Mobile App,Electronics,Boat,Card,12376,4.26,3.8,Mar
+2025-11-27,Gujarat,North,Male,Mobile App,Accessories,Boat,Card,8132,7.18,3.7,Nov
+2026-03-18,Uttar Pradesh,North,Male,Website,Fashion,Boat,Card,41965,4.76,4.6,Mar
+2025-11-30,Karnataka,South,Male,Website,Electronics,Samsung,Net Banking,7383,6.79,4.2,Nov
+2025-12-29,Tamil Nadu,North,Female,Mobile App,Electronics,Dell,Cash on Delivery,12944,4.61,3.4,Dec
+2025-12-29,Delhi,North,Male,Website,Accessories,Apple,UPI,21186,7.94,3.0,Dec
+2025-10-01,Gujarat,East,Male,Website,Electronics,Apple,Card,37012,7.26,3.3,Oct
+2026-02-16,Maharashtra,East,Male,Website,Accessories,HP,Card,27162,3.75,1.7,Feb
+2025-11-18,Maharashtra,West,Male,Mobile App,Fashion,Boat,Cash on Delivery,19419,2.73,4.3,Nov
+2025-10-02,Gujarat,West,Female,Website,Accessories,Nike,Cash on Delivery,25118,5.59,4.9,Oct
+2026-01-26,Delhi,West,Female,Website,Electronics,HP,Net Banking,7078,6.68,2.2,Jan
+2026-03-25,Maharashtra,North,Female,Mobile App,Fashion,Nike,Card,26115,5.79,3.5,Mar
+2026-01-16,Maharashtra,East,Male,Mobile App,Electronics,Lenovo,Net Banking,37435,4.74,4.5,Jan
+2025-11-23,Tamil Nadu,North,Female,Mobile App,Electronics,Boat,UPI,31957,4.13,3.2,Nov
+2026-02-22,Delhi,East,Female,Website,Fashion,HP,Card,22438,6.1,2.8,Feb
+2026-03-23,Delhi,West,Male,Website,Electronics,Lenovo,UPI,7178,6.07,4.6,Mar
+2026-01-25,West Bengal,West,Male,Website,Accessories,HP,Cash on Delivery,10604,5.36,3.7,Jan
+2026-02-08,Karnataka,South,Female,Website,Accessories,Samsung,Card,13361,4.97,3.4,Feb
+2026-02-24,Uttar Pradesh,South,Male,Mobile App,Fashion,Apple,Card,9984,7.01,2.6,Feb
+2025-12-04,Delhi,East,Male,Website,Accessories,Lenovo,Net Banking,48545,5.97,1.8,Dec
+2025-10-27,Tamil Nadu,South,Female,Mobile App,Fashion,Apple,UPI,4276,6.67,4.1,Oct
+2025-10-14,Tamil Nadu,West,Male,Mobile App,Fashion,Lenovo,Card,15533,6.66,2.5,Oct
+2026-02-02,West Bengal,North,Female,Mobile App,Fashion,Nike,Cash on Delivery,46500,3.93,1.1,Feb
+2025-10-27,Maharashtra,North,Female,Website,Accessories,Nike,UPI,1273,6.55,1.8,Oct
+2025-10-31,Maharashtra,West,Male,Mobile App,Fashion,Samsung,Net Banking,31910,3.27,2.7,Oct
+2026-01-07,Maharashtra,South,Male,Mobile App,Accessories,Nike,Card,9047,2.79,3.3,Jan
+2026-03-04,Maharashtra,South,Female,Mobile App,Fashion,Lenovo,Cash on Delivery,47385,4.41,4.3,Mar
+2025-11-07,Delhi,West,Male,Mobile App,Accessories,Sony,UPI,5066,4.61,3.9,Nov
+2026-02-13,West Bengal,South,Male,Website,Accessories,Apple,Cash on Delivery,35992,6.11,3.3,Feb
+2025-11-04,Tamil Nadu,West,Female,Website,Electronics,Apple,Card,44818,5.92,1.9,Nov
+2026-02-01,Maharashtra,West,Female,Website,Electronics,Samsung,Cash on Delivery,32636,4.75,2.8,Feb
+2026-01-23,West Bengal,West,Male,Mobile App,Electronics,Apple,Card,3587,7.36,3.6,Jan
+2026-01-17,Delhi,West,Male,Mobile App,Accessories,HP,Card,11666,5.92,2.8,Jan
+2025-11-21,Delhi,East,Male,Mobile App,Electronics,Nike,UPI,18060,7.76,3.3,Nov
+2025-10-25,Delhi,South,Female,Website,Fashion,Nike,Net Banking,11855,5.0,2.1,Oct
+2026-03-11,Gujarat,South,Male,Website,Fashion,Samsung,Net Banking,13953,7.87,3.5,Mar
+2025-11-19,Uttar Pradesh,North,Male,Mobile App,Electronics,Apple,UPI,5643,7.68,1.5,Nov
+2025-11-25,Karnataka,West,Female,Website,Electronics,HP,Card,30522,2.15,1.0,Nov
+2025-11-14,Maharashtra,South,Male,Mobile App,Accessories,Dell,UPI,19643,3.22,1.6,Nov
+2025-10-08,Maharashtra,West,Female,Mobile App,Electronics,Sony,Net Banking,45704,7.68,2.9,Oct
+2025-11-13,West Bengal,North,Female,Website,Accessories,Samsung,UPI,47158,3.05,1.1,Nov
+2025-10-27,Maharashtra,South,Male,Website,Fashion,Dell,Cash on Delivery,39886,2.19,1.8,Oct
+2026-03-02,Karnataka,North,Male,Website,Fashion,Sony,Net Banking,20449,3.18,2.3,Mar
+2026-01-06,Tamil Nadu,South,Male,Website,Accessories,Samsung,UPI,30242,2.44,2.2,Jan
+2026-03-17,Gujarat,West,Male,Website,Fashion,Boat,Card,43976,7.69,4.5,Mar
+2025-12-17,Delhi,North,Male,Mobile App,Electronics,Sony,Net Banking,30602,5.72,3.2,Dec
+2025-10-16,Tamil Nadu,South,Male,Website,Fashion,HP,Cash on Delivery,32482,6.32,4.3,Oct
+2025-12-26,Maharashtra,West,Male,Mobile App,Fashion,Apple,Net Banking,25710,6.78,1.0,Dec
+2025-12-06,West Bengal,West,Female,Website,Fashion,Nike,Cash on Delivery,45784,6.2,2.9,Dec
+2026-02-11,Karnataka,North,Male,Mobile App,Fashion,HP,Cash on Delivery,733,4.04,3.8,Feb
+2026-01-09,Maharashtra,North,Male,Mobile App,Accessories,Sony,UPI,9285,3.77,4.0,Jan
+2026-01-16,Tamil Nadu,North,Male,Website,Fashion,Boat,Net Banking,48251,7.57,1.1,Jan
+2026-03-17,Delhi,West,Female,Mobile App,Accessories,HP,Net Banking,16765,5.09,4.4,Mar
+2025-12-21,West Bengal,West,Male,Mobile App,Fashion,Sony,Card,26946,7.97,2.2,Dec
+2025-11-30,Tamil Nadu,North,Female,Website,Electronics,Dell,Net Banking,23579,4.88,1.1,Nov
+2025-12-25,Karnataka,North,Male,Website,Electronics,Samsung,Cash on Delivery,41941,3.84,4.5,Dec
+2025-10-03,Uttar Pradesh,North,Male,Website,Electronics,Samsung,Cash on Delivery,16278,6.37,2.9,Oct
+2026-01-15,Gujarat,East,Male,Mobile App,Accessories,Boat,Card,46634,5.21,2.2,Jan
+2025-11-21,West Bengal,East,Female,Website,Electronics,Sony,Net Banking,48887,2.05,2.0,Nov
+2025-10-15,Delhi,South,Female,Mobile App,Electronics,HP,Card,27033,6.95,1.8,Oct
+2026-02-17,Tamil Nadu,East,Female,Mobile App,Electronics,Samsung,Card,46556,6.74,1.3,Feb
+2025-11-13,Gujarat,East,Female,Mobile App,Electronics,Dell,Cash on Delivery,1026,6.57,2.2,Nov
+2026-01-14,Gujarat,West,Male,Website,Fashion,Sony,Card,22884,7.09,3.2,Jan
+2025-10-07,Uttar Pradesh,North,Male,Website,Fashion,Lenovo,Card,37700,3.67,4.7,Oct
+2025-11-20,Delhi,West,Female,Website,Fashion,Samsung,Net Banking,3448,3.32,1.5,Nov
+2026-02-22,West Bengal,West,Male,Mobile App,Fashion,Samsung,Cash on Delivery,39424,7.77,1.9,Feb
+2025-12-08,Maharashtra,South,Male,Mobile App,Electronics,Apple,Card,13258,5.99,4.7,Dec
+2026-03-05,Gujarat,West,Female,Website,Accessories,Boat,Cash on Delivery,19132,5.64,3.1,Mar
+2025-11-22,West Bengal,West,Female,Mobile App,Electronics,HP,Net Banking,32358,2.94,2.8,Nov
+2026-01-16,Karnataka,North,Female,Mobile App,Fashion,Sony,Net Banking,47700,3.48,4.2,Jan
+2026-03-14,Uttar Pradesh,South,Female,Website,Accessories,Dell,Cash on Delivery,10012,2.88,1.8,Mar
+2026-02-02,Maharashtra,South,Female,Mobile App,Electronics,Boat,Net Banking,31147,2.74,4.9,Feb
+2026-01-03,Karnataka,East,Female,Website,Electronics,Dell,Cash on Delivery,44421,2.93,3.4,Jan
+2026-03-04,Uttar Pradesh,South,Male,Mobile App,Electronics,Lenovo,Net Banking,24379,4.56,2.7,Mar
+2025-12-13,Karnataka,North,Female,Mobile App,Electronics,Dell,Net Banking,21781,7.56,2.8,Dec
+2026-02-11,Karnataka,East,Male,Mobile App,Fashion,Lenovo,Net Banking,48702,3.67,1.4,Feb
+2025-10-13,Delhi,South,Female,Website,Accessories,Boat,Net Banking,15625,7.86,2.5,Oct
+2026-01-26,Delhi,South,Female,Website,Accessories,Lenovo,Cash on Delivery,49964,7.16,2.9,Jan
+2025-11-15,Karnataka,South,Male,Website,Fashion,Boat,Card,13945,4.42,2.0,Nov
+2025-12-16,Delhi,North,Female,Mobile App,Electronics,Samsung,Cash on Delivery,8848,7.9,4.9,Dec
+2026-01-20,Tamil Nadu,South,Female,Website,Electronics,Sony,UPI,47703,6.56,4.1,Jan
+2026-01-11,Karnataka,North,Female,Mobile App,Electronics,Samsung,Cash on Delivery,5696,2.78,3.7,Jan
+2026-02-02,Tamil Nadu,South,Male,Mobile App,Fashion,Lenovo,UPI,11611,2.71,1.3,Feb
+2026-01-07,Maharashtra,East,Male,Mobile App,Electronics,Dell,UPI,12716,2.37,4.1,Jan
+2025-11-02,Gujarat,West,Male,Website,Electronics,Lenovo,Card,9861,7.74,3.3,Nov
+2026-03-30,Maharashtra,South,Male,Website,Electronics,Apple,Card,22129,6.75,1.1,Mar
+2026-02-27,Delhi,South,Male,Mobile App,Electronics,Apple,Net Banking,33015,5.11,3.2,Feb
+2026-02-18,Uttar Pradesh,East,Female,Website,Fashion,Apple,Net Banking,43851,5.54,4.2,Feb
+2026-01-16,Maharashtra,North,Male,Mobile App,Accessories,HP,Cash on Delivery,42134,7.77,2.7,Jan
+2026-03-09,Gujarat,West,Female,Mobile App,Accessories,Samsung,Cash on Delivery,17702,3.0,4.2,Mar
+2026-01-26,Delhi,North,Female,Website,Fashion,Samsung,Net Banking,31411,7.43,3.0,Jan
+2026-01-14,Gujarat,South,Male,Website,Accessories,Dell,UPI,10590,7.46,2.8,Jan
+2025-12-04,Delhi,South,Male,Website,Fashion,Samsung,UPI,9181,4.69,1.4,Dec
+2025-10-09,West Bengal,North,Male,Mobile App,Accessories,Samsung,UPI,15772,3.63,2.8,Oct
+2025-10-02,Uttar Pradesh,East,Male,Mobile App,Fashion,Nike,Net Banking,37386,7.72,4.9,Oct
+2026-01-04,Karnataka,East,Female,Mobile App,Electronics,HP,Cash on Delivery,4712,3.9,2.6,Jan
+2025-10-10,Maharashtra,North,Male,Mobile App,Fashion,Samsung,Net Banking,32238,4.74,4.6,Oct
+2026-02-02,Karnataka,North,Male,Mobile App,Accessories,Samsung,UPI,47467,7.68,1.1,Feb
+2026-02-19,Karnataka,East,Male,Mobile App,Electronics,Lenovo,UPI,16839,3.72,4.4,Feb
+2025-11-02,Uttar Pradesh,North,Female,Website,Fashion,HP,Net Banking,49853,7.32,1.2,Nov
+2025-11-19,Karnataka,North,Female,Mobile App,Electronics,Sony,Card,7322,7.59,2.4,Nov
+2025-11-29,Uttar Pradesh,West,Male,Website,Electronics,HP,Net Banking,5787,6.0,3.7,Nov
+2025-12-13,Uttar Pradesh,West,Female,Website,Accessories,Apple,Cash on Delivery,20148,2.54,4.0,Dec
+2025-10-28,West Bengal,East,Female,Mobile App,Accessories,Boat,Net Banking,7421,2.43,1.1,Oct
+2026-03-06,Maharashtra,East,Female,Mobile App,Fashion,Boat,UPI,20352,3.16,3.6,Mar
+2026-01-15,Gujarat,North,Female,Mobile App,Fashion,HP,Net Banking,14866,5.95,4.1,Jan
+2026-01-30,Gujarat,East,Male,Website,Fashion,HP,Net Banking,15988,4.77,2.1,Jan
+2025-11-15,Gujarat,West,Male,Mobile App,Fashion,Dell,Cash on Delivery,47919,6.74,2.4,Nov
+2025-11-20,Maharashtra,West,Male,Mobile App,Fashion,Lenovo,Card,5951,2.02,1.3,Nov
+2026-02-20,Delhi,North,Male,Mobile App,Accessories,Dell,UPI,14385,2.26,3.4,Feb
+2025-10-19,West Bengal,West,Female,Mobile App,Fashion,Sony,Net Banking,2271,2.9,4.0,Oct
+2025-12-22,Maharashtra,East,Male,Website,Fashion,HP,UPI,35404,6.21,1.4,Dec
+2025-10-18,Delhi,North,Female,Mobile App,Fashion,Boat,Net Banking,36000,2.31,1.9,Oct
+2026-03-24,West Bengal,South,Male,Mobile App,Accessories,Nike,UPI,37655,3.74,4.6,Mar
+2026-02-02,Maharashtra,East,Male,Website,Accessories,Boat,Net Banking,21939,7.98,2.9,Feb
+2026-01-28,Tamil Nadu,East,Female,Website,Accessories,Dell,Card,14226,6.23,3.6,Jan
+2025-12-09,Delhi,West,Male,Website,Accessories,HP,Net Banking,37674,5.88,1.6,Dec
+2025-12-30,Delhi,South,Female,Website,Accessories,Dell,Card,45971,7.11,3.3,Dec
+2025-12-16,Delhi,South,Female,Mobile App,Fashion,Dell,Cash on Delivery,560,7.55,3.1,Dec
+2025-12-08,Tamil Nadu,West,Female,Website,Accessories,Sony,Cash on Delivery,4392,3.49,1.1,Dec
+2025-10-12,Maharashtra,North,Female,Mobile App,Electronics,Boat,Net Banking,44583,3.39,1.3,Oct
+2025-10-28,Delhi,South,Male,Website,Fashion,Nike,Net Banking,5394,5.74,4.6,Oct
+2025-12-02,Maharashtra,East,Male,Mobile App,Fashion,Dell,Card,44414,4.57,1.5,Dec
+2025-10-30,Maharashtra,North,Female,Website,Electronics,Dell,Net Banking,38651,6.56,4.7,Oct
+2025-11-19,Karnataka,East,Male,Website,Fashion,Lenovo,Net Banking,43584,5.28,2.5,Nov
+2026-02-24,Tamil Nadu,West,Male,Website,Accessories,Lenovo,UPI,34460,7.7,3.9,Feb
+2025-11-20,Tamil Nadu,West,Male,Mobile App,Electronics,Apple,UPI,2596,7.58,3.1,Nov
+2025-11-23,Uttar Pradesh,East,Male,Mobile App,Electronics,Dell,Card,22484,5.65,2.4,Nov
+2025-12-04,Tamil Nadu,East,Female,Mobile App,Accessories,Dell,UPI,35555,2.73,1.4,Dec
+2026-01-25,Delhi,South,Female,Mobile App,Electronics,Lenovo,Cash on Delivery,13063,3.23,1.4,Jan
+2026-02-12,Delhi,North,Male,Mobile App,Accessories,Lenovo,Cash on Delivery,21933,2.15,3.8,Feb
+2026-01-03,Karnataka,North,Male,Mobile App,Accessories,Apple,Cash on Delivery,33279,2.47,2.9,Jan
+2026-01-25,Delhi,North,Female,Mobile App,Electronics,Samsung,Net Banking,23805,7.82,1.3,Jan
+2025-10-04,Karnataka,East,Male,Website,Fashion,HP,UPI,6698,3.1,3.6,Oct
+2026-01-19,Tamil Nadu,North,Female,Mobile App,Electronics,Sony,Card,3440,2.93,5.0,Jan
+2025-10-11,Uttar Pradesh,East,Male,Website,Electronics,Dell,Net Banking,1477,5.78,3.3,Oct
+2026-03-20,Delhi,East,Male,Mobile App,Fashion,Sony,Cash on Delivery,44579,2.1,2.9,Mar
+2026-02-03,Tamil Nadu,East,Male,Website,Fashion,Sony,Cash on Delivery,45919,4.94,3.7,Feb
+2026-01-06,Maharashtra,North,Female,Website,Electronics,Lenovo,Cash on Delivery,31970,7.26,2.7,Jan
+2025-11-08,Gujarat,South,Female,Website,Fashion,Apple,Net Banking,29687,7.69,1.6,Nov
+2025-12-16,West Bengal,South,Female,Mobile App,Electronics,Lenovo,Net Banking,14078,2.36,3.3,Dec
+2026-01-21,Tamil Nadu,North,Female,Website,Electronics,Nike,Card,17012,6.85,3.6,Jan
+2026-02-05,West Bengal,South,Male,Mobile App,Accessories,Boat,Cash on Delivery,1206,7.57,1.3,Feb
+2025-12-25,Delhi,East,Male,Mobile App,Accessories,HP,Card,9734,3.72,2.9,Dec
+2025-11-21,Tamil Nadu,North,Male,Website,Fashion,Nike,UPI,25957,5.33,2.1,Nov
+2025-10-05,Karnataka,West,Male,Website,Fashion,Sony,Card,49115,2.16,2.7,Oct
+2026-01-26,Maharashtra,West,Female,Website,Electronics,Sony,Cash on Delivery,18173,6.38,1.7,Jan
+2026-01-20,Uttar Pradesh,East,Female,Mobile App,Accessories,Lenovo,UPI,17276,4.77,2.4,Jan
+2025-12-26,West Bengal,South,Female,Mobile App,Fashion,Apple,Cash on Delivery,36825,3.5,3.8,Dec
+2026-03-07,Maharashtra,North,Male,Website,Accessories,Apple,Net Banking,31233,6.28,4.5,Mar
+2025-11-28,Delhi,North,Male,Mobile App,Electronics,Boat,Cash on Delivery,590,5.21,3.8,Nov
+2025-10-16,Delhi,East,Female,Website,Fashion,Sony,Cash on Delivery,18915,2.48,3.2,Oct
+2025-10-18,Tamil Nadu,North,Male,Website,Fashion,Sony,Net Banking,35621,4.73,4.3,Oct
+2026-01-27,Gujarat,West,Male,Mobile App,Electronics,Lenovo,UPI,39726,2.42,3.8,Jan
+2026-03-07,Uttar Pradesh,South,Female,Website,Accessories,Dell,UPI,41960,4.41,4.3,Mar
+2026-01-17,Tamil Nadu,West,Female,Website,Electronics,Nike,Cash on Delivery,9301,6.34,4.6,Jan
+2025-11-07,Maharashtra,North,Male,Mobile App,Accessories,HP,Net Banking,20994,7.54,2.4,Nov
+2025-11-13,Tamil Nadu,West,Female,Mobile App,Fashion,Apple,UPI,42622,2.59,4.1,Nov
+2026-02-03,Uttar Pradesh,West,Male,Mobile App,Fashion,Dell,UPI,25358,7.4,2.2,Feb
+2025-12-24,Karnataka,South,Male,Website,Electronics,HP,UPI,7877,6.97,1.2,Dec
+2025-10-11,Tamil Nadu,South,Female,Mobile App,Electronics,Nike,Card,46928,3.46,3.8,Oct
+2025-11-01,Delhi,North,Female,Mobile App,Electronics,Lenovo,Cash on Delivery,39684,5.76,3.6,Nov
+2025-10-10,Tamil Nadu,South,Female,Mobile App,Fashion,Lenovo,UPI,32574,6.96,3.2,Oct
+2026-02-19,Uttar Pradesh,South,Male,Mobile App,Accessories,Apple,UPI,17317,3.95,3.0,Feb
+2026-02-17,Delhi,North,Male,Website,Fashion,Sony,UPI,39863,2.58,1.1,Feb
+2025-11-07,Delhi,South,Female,Mobile App,Accessories,Lenovo,Cash on Delivery,32943,5.26,2.7,Nov
+2025-10-26,Delhi,East,Female,Website,Fashion,HP,UPI,40805,3.92,4.0,Oct
+2026-02-15,Delhi,North,Male,Website,Accessories,Apple,Net Banking,38908,7.21,4.8,Feb
+2025-12-09,West Bengal,West,Male,Website,Fashion,Lenovo,Net Banking,9764,7.75,1.9,Dec
+2025-11-30,Gujarat,North,Male,Website,Fashion,Apple,UPI,20682,6.65,2.4,Nov
+2026-01-25,West Bengal,East,Male,Website,Electronics,Dell,Cash on Delivery,11146,7.51,2.8,Jan
+2025-11-29,Tamil Nadu,East,Female,Mobile App,Fashion,Boat,Net Banking,2629,7.52,4.2,Nov
+2026-03-07,Delhi,East,Female,Mobile App,Accessories,Dell,Card,23272,2.81,1.5,Mar
+2025-11-13,Tamil Nadu,West,Male,Mobile App,Electronics,Apple,Card,42418,7.32,1.4,Nov
+2025-10-15,West Bengal,South,Female,Mobile App,Accessories,Lenovo,Net Banking,8124,7.8,2.6,Oct
+2026-02-14,Karnataka,East,Male,Mobile App,Accessories,Lenovo,Card,7527,6.21,3.7,Feb
+2025-10-07,Uttar Pradesh,East,Female,Mobile App,Fashion,Apple,Card,49332,7.88,3.6,Oct
+2025-10-26,West Bengal,East,Female,Website,Fashion,HP,UPI,33164,3.06,3.7,Oct
+2025-12-23,Tamil Nadu,North,Female,Mobile App,Electronics,HP,Cash on Delivery,4420,3.57,2.9,Dec
+2026-03-21,Tamil Nadu,South,Female,Website,Fashion,Sony,Net Banking,32941,7.72,3.7,Mar
+2026-02-07,Uttar Pradesh,East,Female,Website,Fashion,Apple,Cash on Delivery,33412,7.5,1.6,Feb
+2025-10-07,Gujarat,West,Female,Mobile App,Fashion,HP,Cash on Delivery,8774,3.42,2.5,Oct
+2026-02-03,Karnataka,South,Male,Mobile App,Electronics,Nike,Cash on Delivery,39731,4.77,2.2,Feb
+2026-01-28,Gujarat,West,Male,Mobile App,Electronics,Nike,UPI,37616,5.71,4.6,Jan
+2025-12-03,Uttar Pradesh,West,Female,Website,Fashion,Sony,UPI,12540,2.54,4.6,Dec
+2026-01-05,Gujarat,West,Female,Mobile App,Fashion,Lenovo,Net Banking,34613,5.21,3.5,Jan
+2025-10-28,Maharashtra,North,Male,Website,Electronics,Boat,Card,33280,2.33,4.8,Oct
+2025-10-14,Delhi,North,Female,Website,Accessories,Lenovo,UPI,29432,7.84,4.9,Oct
+2026-02-04,Maharashtra,North,Female,Mobile App,Accessories,Apple,Cash on Delivery,37498,5.91,2.8,Feb
+2026-02-23,Gujarat,South,Male,Website,Fashion,Lenovo,Cash on Delivery,41463,3.57,4.3,Feb
+2026-01-18,Tamil Nadu,West,Female,Mobile App,Fashion,HP,Net Banking,4302,3.93,3.6,Jan
+2026-01-14,Delhi,South,Male,Website,Accessories,Lenovo,UPI,22432,7.01,2.8,Jan
+2025-10-30,Uttar Pradesh,East,Male,Mobile App,Electronics,HP,Card,43553,3.5,4.3,Oct
+2026-01-19,West Bengal,South,Male,Mobile App,Fashion,Apple,Card,37943,2.1,4.2,Jan
+2025-12-20,Uttar Pradesh,North,Male,Mobile App,Accessories,Apple,Cash on Delivery,22257,2.8,2.8,Dec
+2026-02-10,Maharashtra,East,Male,Website,Accessories,Lenovo,UPI,13837,3.87,1.9,Feb
+2026-02-25,Gujarat,East,Male,Mobile App,Electronics,Samsung,UPI,28837,4.55,4.9,Feb
+2026-02-07,Maharashtra,West,Female,Mobile App,Fashion,Nike,UPI,11656,7.79,1.6,Feb
+2026-02-20,Uttar Pradesh,East,Female,Website,Electronics,Lenovo,Net Banking,20810,2.87,2.0,Feb
+2025-12-16,Gujarat,West,Female,Website,Electronics,Dell,Cash on Delivery,40002,2.8,2.4,Dec
+2026-01-02,Maharashtra,South,Female,Mobile App,Fashion,Samsung,UPI,4149,6.74,4.7,Jan
+2025-12-23,Uttar Pradesh,East,Female,Website,Electronics,Apple,Net Banking,16958,7.14,1.8,Dec
+2026-01-18,Maharashtra,South,Female,Mobile App,Fashion,Apple,Net Banking,29410,4.93,1.1,Jan
+2026-01-27,Uttar Pradesh,East,Female,Mobile App,Accessories,Nike,Card,19647,7.2,2.1,Jan
+2026-02-23,Delhi,West,Female,Mobile App,Fashion,Nike,UPI,27294,5.41,2.5,Feb
+2025-12-06,West Bengal,East,Female,Mobile App,Accessories,Lenovo,UPI,4025,7.05,3.5,Dec
+2026-02-05,Tamil Nadu,North,Female,Mobile App,Fashion,Samsung,Net Banking,31220,6.88,3.7,Feb
+2026-02-27,Delhi,West,Male,Mobile App,Accessories,Boat,Net Banking,45851,3.75,2.1,Feb
+2025-12-27,Maharashtra,West,Female,Website,Electronics,HP,UPI,7779,7.94,2.1,Dec
+2026-03-26,Gujarat,North,Female,Website,Accessories,HP,Cash on Delivery,32633,4.26,1.4,Mar
+2026-02-02,Tamil Nadu,West,Female,Website,Electronics,Boat,UPI,27325,2.13,3.0,Feb
+2025-11-03,Maharashtra,East,Female,Website,Accessories,Lenovo,UPI,3104,2.19,4.5,Nov
+2026-01-30,Uttar Pradesh,West,Female,Website,Electronics,Samsung,UPI,34339,6.08,2.0,Jan
+2026-02-02,Gujarat,West,Female,Website,Accessories,Sony,Cash on Delivery,2721,2.87,2.0,Feb
+2025-12-23,Tamil Nadu,North,Male,Website,Accessories,HP,Card,3779,3.28,3.8,Dec
+2026-02-25,Delhi,East,Female,Website,Fashion,Lenovo,Cash on Delivery,40766,4.28,3.4,Feb
+2025-12-21,Maharashtra,West,Male,Website,Electronics,Boat,Net Banking,14852,6.35,4.7,Dec
+2025-11-17,Maharashtra,West,Female,Website,Electronics,Samsung,Card,43063,4.59,2.8,Nov
+2025-11-26,West Bengal,East,Male,Website,Fashion,HP,UPI,21786,4.48,2.9,Nov
+2025-12-11,Delhi,North,Male,Mobile App,Fashion,Sony,Cash on Delivery,23244,7.51,4.2,Dec
+2025-12-13,Karnataka,South,Male,Mobile App,Accessories,Lenovo,Net Banking,12381,6.15,4.1,Dec
+2026-01-11,Uttar Pradesh,South,Female,Website,Accessories,Lenovo,Card,18291,3.32,4.6,Jan
+2026-03-02,Maharashtra,South,Female,Mobile App,Fashion,HP,UPI,9089,5.02,4.3,Mar
+2025-10-24,Maharashtra,East,Male,Website,Accessories,Sony,Card,44969,4.83,1.4,Oct
+2025-10-14,Uttar Pradesh,South,Male,Website,Fashion,Apple,Card,25653,5.05,1.9,Oct
+2025-11-23,West Bengal,West,Male,Website,Accessories,Nike,Card,34620,5.39,1.1,Nov
+2026-02-09,Gujarat,East,Male,Mobile App,Electronics,Lenovo,Card,27844,5.34,4.5,Feb
+2026-03-28,Karnataka,East,Male,Website,Electronics,Sony,Cash on Delivery,23586,7.52,1.1,Mar
+2025-10-02,Uttar Pradesh,North,Male,Website,Accessories,Samsung,Card,9320,7.65,3.9,Oct
+2026-03-09,Delhi,East,Male,Website,Fashion,Sony,Card,24961,7.72,5.0,Mar
+2026-01-29,Maharashtra,East,Female,Mobile App,Fashion,Lenovo,UPI,25327,5.65,1.1,Jan
+2026-01-07,Karnataka,East,Male,Mobile App,Fashion,Nike,Net Banking,3089,5.13,2.5,Jan
+2025-10-24,Delhi,West,Male,Mobile App,Electronics,Sony,Cash on Delivery,27494,2.11,1.1,Oct
+2026-02-02,Delhi,South,Male,Website,Electronics,Sony,Card,25434,7.07,3.7,Feb
+2025-12-23,Tamil Nadu,North,Male,Website,Accessories,HP,Net Banking,31728,3.84,2.1,Dec
+2026-01-09,West Bengal,West,Female,Website,Accessories,Nike,Card,4318,4.2,2.8,Jan
+2025-12-21,Gujarat,West,Male,Website,Accessories,HP,Card,41304,2.61,2.7,Dec
+2026-01-26,Maharashtra,North,Male,Mobile App,Fashion,Nike,Net Banking,1812,7.81,2.5,Jan
+2025-10-30,Uttar Pradesh,East,Male,Mobile App,Accessories,Lenovo,Net Banking,22687,2.0,3.1,Oct
+2025-12-31,Karnataka,North,Female,Mobile App,Accessories,Nike,Cash on Delivery,48814,5.17,3.1,Dec
+2026-03-26,West Bengal,West,Male,Mobile App,Accessories,Nike,Card,41188,5.54,4.9,Mar
+2025-12-22,Tamil Nadu,East,Male,Mobile App,Accessories,Nike,Net Banking,23401,8.0,3.9,Dec
+2026-02-06,West Bengal,North,Male,Website,Electronics,Samsung,Cash on Delivery,4278,6.4,3.8,Feb
+2025-12-25,Tamil Nadu,West,Female,Mobile App,Electronics,Boat,Card,31705,4.39,4.1,Dec
+2025-11-07,Karnataka,North,Male,Website,Electronics,Sony,UPI,46935,4.99,4.6,Nov
+2025-11-22,West Bengal,North,Male,Mobile App,Electronics,HP,Card,34787,5.32,3.5,Nov
+2026-01-06,Karnataka,North,Female,Website,Electronics,HP,Net Banking,34001,6.21,1.2,Jan
+2025-10-14,Gujarat,South,Female,Mobile App,Accessories,HP,Card,36650,5.22,3.7,Oct
+2025-11-20,Uttar Pradesh,South,Male,Mobile App,Electronics,Boat,Net Banking,33211,7.81,1.1,Nov
+2025-12-26,Uttar Pradesh,East,Male,Mobile App,Accessories,Apple,UPI,25133,5.45,2.5,Dec
+2026-01-26,Tamil Nadu,West,Male,Mobile App,Accessories,Apple,UPI,25074,6.98,4.0,Jan
+2026-02-28,West Bengal,South,Female,Website,Electronics,Sony,Cash on Delivery,28145,7.47,3.4,Feb
+2026-01-09,Tamil Nadu,East,Male,Mobile App,Electronics,Samsung,UPI,20742,5.15,3.0,Jan
+2025-12-22,Uttar Pradesh,North,Male,Mobile App,Electronics,Nike,Card,13036,6.6,1.7,Dec
+2025-12-16,West Bengal,East,Male,Mobile App,Electronics,Dell,UPI,29681,6.05,3.3,Dec
+2026-03-10,Tamil Nadu,North,Female,Website,Fashion,HP,UPI,37930,7.02,4.7,Mar
+2026-02-09,Delhi,North,Male,Website,Fashion,Samsung,Net Banking,4171,2.47,4.4,Feb
+2025-12-07,West Bengal,South,Female,Website,Electronics,HP,UPI,46304,6.36,3.6,Dec
+2026-03-19,Maharashtra,South,Male,Mobile App,Electronics,Samsung,Card,23774,7.3,4.2,Mar
+2026-02-11,Maharashtra,West,Female,Website,Fashion,Nike,Card,18668,4.84,2.5,Feb
+2025-10-22,Gujarat,East,Female,Mobile App,Accessories,HP,UPI,39611,4.12,4.7,Oct
+2026-02-07,Gujarat,West,Male,Website,Electronics,Lenovo,UPI,12291,3.18,4.7,Feb
+2026-01-22,West Bengal,South,Female,Mobile App,Fashion,Lenovo,Cash on Delivery,46387,7.37,1.5,Jan
+2025-10-14,Karnataka,North,Female,Mobile App,Fashion,Nike,Net Banking,17290,4.33,1.2,Oct
+2025-12-14,Gujarat,West,Female,Website,Accessories,Apple,UPI,49200,2.64,3.9,Dec
+2025-11-12,Gujarat,East,Female,Website,Electronics,Dell,Cash on Delivery,38554,5.84,1.5,Nov
+2026-02-26,West Bengal,East,Female,Mobile App,Electronics,Apple,UPI,17533,4.07,2.3,Feb
+2026-03-21,Gujarat,South,Male,Mobile App,Fashion,HP,Card,10830,4.78,3.1,Mar
+2026-02-13,West Bengal,North,Female,Website,Accessories,Boat,Cash on Delivery,874,4.87,4.7,Feb
+2025-10-01,Delhi,West,Female,Mobile App,Accessories,Sony,Card,35161,3.11,3.3,Oct
+2026-02-23,Maharashtra,West,Male,Mobile App,Fashion,Boat,UPI,3847,4.79,1.8,Feb
+2026-01-05,Karnataka,West,Male,Mobile App,Accessories,Sony,Card,43071,5.79,2.0,Jan
+2026-02-11,Karnataka,South,Male,Mobile App,Fashion,Boat,Card,15010,4.76,3.5,Feb
+2025-10-06,Uttar Pradesh,East,Female,Website,Accessories,Apple,Cash on Delivery,41835,2.52,3.5,Oct
+2026-02-22,Karnataka,West,Male,Website,Electronics,Sony,Card,16754,3.42,3.2,Feb
+2026-01-12,West Bengal,West,Male,Website,Fashion,Apple,Card,19753,2.38,3.8,Jan
+2025-10-19,Gujarat,North,Male,Mobile App,Fashion,Dell,Cash on Delivery,3348,3.02,2.7,Oct
+2026-03-09,Delhi,North,Male,Mobile App,Electronics,Sony,Card,39663,3.18,1.0,Mar
+2026-02-22,West Bengal,West,Male,Mobile App,Electronics,Lenovo,Card,9329,6.06,2.3,Feb
+2025-11-04,Gujarat,South,Female,Mobile App,Electronics,Dell,Card,9728,3.71,1.9,Nov
+2026-01-02,Delhi,North,Female,Website,Electronics,Boat,Card,31681,5.76,1.4,Jan
+2026-03-27,Delhi,North,Female,Website,Electronics,Samsung,Cash on Delivery,2942,4.72,2.6,Mar
+2026-03-01,Karnataka,South,Female,Mobile App,Electronics,Lenovo,Cash on Delivery,39652,2.21,3.4,Mar
+2026-02-15,Uttar Pradesh,West,Female,Mobile App,Fashion,Apple,Net Banking,48544,2.57,2.3,Feb
+2025-10-23,Gujarat,South,Female,Mobile App,Fashion,Apple,UPI,9181,2.15,3.1,Oct
+2026-02-17,Uttar Pradesh,West,Male,Mobile App,Fashion,Sony,Card,42474,2.74,3.7,Feb
+2025-11-25,Maharashtra,East,Male,Mobile App,Fashion,Samsung,Card,35668,7.72,2.0,Nov
+2026-01-22,West Bengal,East,Male,Website,Fashion,Apple,Card,36135,5.63,2.0,Jan
+2026-03-02,Gujarat,East,Male,Website,Electronics,HP,Cash on Delivery,4246,5.75,4.0,Mar
+2025-10-05,Karnataka,East,Female,Website,Electronics,Nike,Card,46240,5.71,1.7,Oct
+2026-01-03,Maharashtra,North,Female,Mobile App,Accessories,Dell,Net Banking,19845,5.68,3.1,Jan
+2026-02-08,Tamil Nadu,North,Female,Website,Accessories,Dell,Card,15913,4.51,4.3,Feb
+2026-01-08,Delhi,East,Female,Mobile App,Fashion,Sony,UPI,3686,6.28,2.9,Jan
+2026-02-25,Maharashtra,East,Male,Mobile App,Electronics,HP,Cash on Delivery,11659,7.17,4.8,Feb
+2026-03-20,Uttar Pradesh,East,Female,Website,Accessories,Dell,Cash on Delivery,22523,3.28,2.9,Mar
+2025-10-22,Tamil Nadu,North,Female,Mobile App,Electronics,Lenovo,Cash on Delivery,22612,3.63,2.4,Oct
+2026-03-04,Tamil Nadu,West,Male,Mobile App,Accessories,Lenovo,Card,30597,4.26,4.6,Mar
+2025-10-28,Uttar Pradesh,South,Male,Website,Fashion,Dell,Cash on Delivery,19780,4.22,2.0,Oct
+2025-12-03,Gujarat,North,Female,Website,Electronics,Samsung,UPI,1121,6.12,3.5,Dec
+2025-10-27,Maharashtra,South,Female,Mobile App,Accessories,Nike,Cash on Delivery,45851,3.95,4.7,Oct
+2025-10-20,Uttar Pradesh,South,Female,Mobile App,Electronics,Dell,Card,3739,8.0,3.1,Oct
+2026-02-12,Delhi,East,Female,Mobile App,Electronics,Sony,Card,43105,3.14,1.2,Feb
+2025-11-19,Delhi,North,Male,Mobile App,Accessories,Samsung,Card,19962,2.28,4.9,Nov
+2025-10-09,Maharashtra,North,Male,Mobile App,Accessories,Boat,Card,12748,7.7,4.8,Oct
+2026-01-29,Karnataka,North,Female,Website,Electronics,Sony,Card,12664,4.89,4.4,Jan
+2025-12-07,Karnataka,East,Male,Mobile App,Fashion,Boat,Card,9111,6.77,3.0,Dec
+2025-10-06,Tamil Nadu,North,Female,Website,Accessories,Boat,Cash on Delivery,40600,2.44,2.5,Oct
+2025-12-21,Maharashtra,East,Male,Website,Accessories,Boat,UPI,3962,4.06,1.1,Dec
+2026-02-17,West Bengal,West,Female,Website,Accessories,Lenovo,Net Banking,32650,5.25,4.3,Feb
+2025-11-20,Uttar Pradesh,North,Male,Website,Electronics,Nike,Cash on Delivery,35258,4.39,4.3,Nov
+2025-10-05,Uttar Pradesh,West,Male,Website,Fashion,Lenovo,Cash on Delivery,3719,7.74,1.2,Oct
+2026-02-27,Delhi,South,Female,Mobile App,Fashion,Sony,Card,47593,5.86,2.7,Feb
+2025-11-01,Karnataka,South,Female,Mobile App,Fashion,Apple,Net Banking,41779,3.01,1.4,Nov
+2025-10-12,Delhi,North,Male,Mobile App,Fashion,Sony,Net Banking,25262,7.24,2.0,Oct
+2026-01-23,Karnataka,East,Female,Website,Fashion,HP,Net Banking,45338,4.59,2.5,Jan
+2025-11-06,Maharashtra,West,Female,Website,Fashion,Nike,Net Banking,36524,5.14,1.0,Nov
+2026-01-06,Delhi,North,Male,Website,Fashion,Boat,UPI,22964,7.83,4.3,Jan
+2026-02-06,Karnataka,West,Female,Website,Electronics,Samsung,Net Banking,48806,3.23,3.1,Feb
+2026-02-11,West Bengal,East,Female,Website,Accessories,Lenovo,Net Banking,47609,2.32,1.1,Feb
+2026-02-10,Uttar Pradesh,North,Female,Website,Electronics,Nike,Card,29504,4.46,3.7,Feb
+2025-12-24,Delhi,North,Male,Website,Electronics,Lenovo,Card,45725,2.26,2.9,Dec
+2025-11-16,Gujarat,South,Male,Website,Accessories,Samsung,UPI,23556,6.11,4.9,Nov
+2026-01-12,Tamil Nadu,West,Male,Website,Fashion,Lenovo,Card,39301,3.24,4.2,Jan
+2025-10-08,Uttar Pradesh,South,Male,Website,Electronics,Apple,Cash on Delivery,7934,2.69,2.4,Oct
+2026-03-03,Maharashtra,West,Female,Website,Electronics,Sony,Cash on Delivery,38558,6.45,1.9,Mar
+2025-11-09,Tamil Nadu,North,Male,Mobile App,Accessories,Samsung,UPI,17706,6.71,1.1,Nov
+2026-02-04,Tamil Nadu,West,Male,Website,Accessories,Lenovo,Net Banking,15408,5.66,3.8,Feb
+2025-11-05,Maharashtra,South,Male,Website,Accessories,Nike,Net Banking,42022,6.6,3.5,Nov
+2026-01-25,Uttar Pradesh,East,Male,Website,Electronics,Apple,Card,23723,3.03,2.5,Jan
+2026-03-12,Tamil Nadu,South,Male,Mobile App,Accessories,Dell,Net Banking,27677,3.09,3.1,Mar
+2026-02-06,Delhi,North,Female,Website,Accessories,HP,Card,2823,7.32,3.3,Feb
+2025-12-27,Karnataka,North,Male,Website,Electronics,Boat,Cash on Delivery,29413,6.85,2.0,Dec
+2026-03-17,Uttar Pradesh,North,Male,Mobile App,Accessories,Samsung,UPI,29543,7.9,4.2,Mar
+2026-01-13,West Bengal,East,Male,Website,Electronics,Samsung,Cash on Delivery,5362,5.19,1.3,Jan
+2025-12-13,Karnataka,North,Male,Website,Accessories,Dell,UPI,31070,7.85,4.9,Dec
+2025-11-01,Delhi,South,Male,Mobile App,Fashion,Sony,Card,46575,3.01,3.2,Nov
+2025-12-04,West Bengal,East,Male,Mobile App,Accessories,Sony,UPI,24781,2.21,2.0,Dec
+2026-02-16,West Bengal,East,Female,Mobile App,Electronics,Lenovo,Card,15455,7.59,2.2,Feb
+2025-12-09,Gujarat,East,Male,Mobile App,Accessories,Dell,Net Banking,35078,6.87,3.4,Dec
+2025-11-25,Karnataka,North,Female,Website,Accessories,Nike,Cash on Delivery,44359,2.71,4.0,Nov
+2025-12-03,Maharashtra,East,Female,Website,Electronics,HP,UPI,14219,6.72,1.8,Dec
+2025-12-07,Karnataka,North,Male,Mobile App,Accessories,Lenovo,UPI,44427,5.98,4.0,Dec
+2025-12-02,Uttar Pradesh,North,Female,Website,Fashion,Boat,Cash on Delivery,47752,2.64,4.2,Dec
+2025-12-01,Karnataka,West,Female,Website,Electronics,Boat,UPI,9803,2.52,4.9,Dec
+2026-02-19,Tamil Nadu,East,Male,Website,Fashion,Apple,Cash on Delivery,31401,4.31,4.4,Feb
+2026-02-26,Maharashtra,South,Male,Mobile App,Fashion,Nike,Card,2312,3.58,4.7,Feb
+2026-02-11,West Bengal,West,Male,Website,Fashion,HP,Card,12760,4.82,4.1,Feb
+2026-03-14,Tamil Nadu,East,Male,Website,Electronics,Lenovo,Net Banking,36201,2.6,4.2,Mar
+2025-12-12,Maharashtra,East,Male,Website,Electronics,Sony,UPI,39785,4.57,3.9,Dec
+2026-03-20,Gujarat,East,Male,Website,Fashion,Boat,Net Banking,37875,3.17,2.1,Mar
+2026-03-24,Karnataka,West,Male,Website,Electronics,HP,Card,30614,2.64,2.3,Mar
+2025-10-06,Delhi,East,Male,Mobile App,Fashion,Samsung,Net Banking,44863,7.53,1.3,Oct
+2025-12-09,Karnataka,East,Female,Mobile App,Fashion,Sony,UPI,7564,4.63,4.6,Dec
+2025-12-20,Gujarat,North,Female,Website,Accessories,Apple,Cash on Delivery,34532,3.69,1.9,Dec
+2026-01-22,Gujarat,East,Male,Mobile App,Accessories,Sony,Cash on Delivery,6307,3.19,4.5,Jan
+2025-10-09,Maharashtra,North,Male,Mobile App,Accessories,Sony,Card,42217,7.09,1.6,Oct
+2026-03-10,Tamil Nadu,North,Male,Mobile App,Fashion,Dell,Card,44753,7.14,2.4,Mar
+2026-03-01,Uttar Pradesh,North,Female,Website,Electronics,Sony,UPI,8128,7.98,2.4,Mar
+2026-03-21,Uttar Pradesh,West,Female,Mobile App,Fashion,Dell,Cash on Delivery,7673,2.81,2.1,Mar
+2026-02-03,Karnataka,West,Male,Mobile App,Fashion,Samsung,Cash on Delivery,48881,4.59,3.7,Feb
+2025-12-26,Delhi,South,Female,Mobile App,Fashion,HP,Card,30646,3.58,2.2,Dec
+2026-01-19,Uttar Pradesh,East,Male,Website,Electronics,Lenovo,Net Banking,43191,7.62,2.6,Jan
+2026-01-25,Karnataka,East,Male,Mobile App,Accessories,Lenovo,UPI,40367,7.73,2.6,Jan
+2025-11-15,Delhi,North,Male,Mobile App,Electronics,Nike,Cash on Delivery,49427,4.85,4.6,Nov
+2026-02-06,Maharashtra,South,Female,Mobile App,Accessories,Dell,Net Banking,3869,4.04,2.4,Feb
+2025-10-22,Maharashtra,North,Male,Website,Electronics,HP,UPI,27643,5.85,4.8,Oct
+2026-02-06,Tamil Nadu,North,Male,Website,Accessories,Samsung,Net Banking,31347,2.14,1.5,Feb
+2025-11-02,Delhi,East,Male,Mobile App,Accessories,Boat,UPI,34290,5.32,4.3,Nov
+2025-12-22,Gujarat,South,Female,Website,Accessories,Boat,UPI,22795,2.59,4.6,Dec
+2026-01-18,Gujarat,East,Male,Website,Electronics,Nike,UPI,35250,7.8,2.0,Jan
+2026-01-14,Maharashtra,South,Female,Mobile App,Electronics,Boat,Card,27322,5.01,3.5,Jan
+2025-10-16,Gujarat,West,Male,Website,Fashion,Nike,Net Banking,22941,6.41,3.1,Oct
+2026-01-14,West Bengal,East,Male,Mobile App,Electronics,Nike,Card,4203,4.72,4.4,Jan
+2026-01-04,Delhi,West,Male,Website,Electronics,Lenovo,UPI,23226,5.05,2.1,Jan
+2025-10-15,Tamil Nadu,East,Male,Mobile App,Accessories,Dell,Card,6409,5.28,4.8,Oct
+2026-02-16,West Bengal,West,Male,Website,Electronics,Lenovo,Card,32926,2.9,3.1,Feb
+2025-11-28,Maharashtra,West,Female,Website,Accessories,Dell,UPI,45443,2.22,3.6,Nov
+2025-10-24,Tamil Nadu,North,Male,Mobile App,Fashion,Dell,Net Banking,3991,7.95,1.1,Oct
+2025-11-25,Karnataka,South,Male,Website,Accessories,Nike,UPI,8200,4.92,3.5,Nov
+2025-10-16,Maharashtra,East,Male,Mobile App,Accessories,Sony,Cash on Delivery,41160,6.62,3.5,Oct
+2025-12-20,Maharashtra,West,Male,Mobile App,Fashion,Dell,Cash on Delivery,5021,6.16,3.7,Dec
+2026-03-24,Uttar Pradesh,South,Female,Mobile App,Accessories,Dell,Cash on Delivery,44229,7.76,4.7,Mar
+2026-02-04,Gujarat,West,Female,Website,Fashion,Lenovo,UPI,13387,7.08,1.0,Feb
+2026-03-08,Gujarat,East,Male,Mobile App,Fashion,Apple,UPI,38976,5.46,4.4,Mar
+2025-11-12,Uttar Pradesh,North,Female,Mobile App,Fashion,Sony,Cash on Delivery,6940,4.36,2.8,Nov
+2025-12-14,Tamil Nadu,North,Male,Mobile App,Fashion,Nike,Net Banking,30495,6.03,4.5,Dec
+2026-02-28,Karnataka,East,Male,Mobile App,Fashion,Apple,UPI,44894,4.04,1.2,Feb
+2025-11-28,Maharashtra,West,Male,Mobile App,Accessories,Nike,Card,17059,5.68,4.6,Nov
+2026-01-20,West Bengal,East,Male,Website,Accessories,Boat,UPI,16857,2.54,4.6,Jan
+2026-01-10,West Bengal,South,Male,Mobile App,Accessories,Dell,Net Banking,27186,4.46,2.2,Jan
+2025-10-29,Delhi,West,Female,Website,Electronics,Nike,UPI,1680,7.42,4.6,Oct
+2025-10-01,West Bengal,South,Female,Mobile App,Fashion,HP,Cash on Delivery,3779,6.84,3.1,Oct
+2026-03-13,Delhi,South,Female,Website,Electronics,Samsung,Card,36117,5.65,3.1,Mar
+2026-01-03,Uttar Pradesh,South,Male,Mobile App,Accessories,Samsung,Net Banking,28963,2.25,2.2,Jan
+2026-02-11,Gujarat,East,Female,Mobile App,Electronics,Sony,Cash on Delivery,37326,3.61,4.9,Feb
+2026-03-09,Uttar Pradesh,North,Female,Website,Electronics,Apple,UPI,1557,3.16,4.2,Mar
+2025-12-02,Uttar Pradesh,East,Female,Mobile App,Fashion,HP,Card,41409,7.86,4.5,Dec
+2025-10-25,Uttar Pradesh,South,Female,Mobile App,Fashion,Dell,UPI,28690,4.19,2.4,Oct
+2026-02-16,West Bengal,South,Male,Mobile App,Electronics,Samsung,Net Banking,21259,7.23,4.4,Feb
+2025-11-04,Karnataka,South,Male,Website,Accessories,Dell,Cash on Delivery,35618,3.82,3.0,Nov
+2025-11-18,West Bengal,South,Female,Mobile App,Electronics,Samsung,Card,31681,6.32,1.6,Nov
+2025-11-07,Maharashtra,West,Female,Mobile App,Electronics,Nike,Card,26051,4.96,4.1,Nov
+2026-03-10,Karnataka,East,Male,Website,Accessories,Boat,Card,8465,3.27,1.3,Mar
+2026-02-06,West Bengal,East,Male,Mobile App,Electronics,Nike,Cash on Delivery,29291,5.69,2.2,Feb
+2025-11-11,Uttar Pradesh,South,Male,Website,Accessories,Samsung,Card,44509,7.77,3.2,Nov
+2025-10-06,Delhi,South,Male,Mobile App,Accessories,Lenovo,Cash on Delivery,14464,4.56,4.0,Oct
+2025-10-03,Maharashtra,South,Female,Website,Accessories,Nike,Card,46112,3.65,4.6,Oct
+2026-01-03,Karnataka,West,Female,Mobile App,Fashion,Apple,Card,3153,3.3,2.3,Jan
+2025-10-26,Uttar Pradesh,South,Male,Mobile App,Accessories,Boat,Card,14252,6.45,2.7,Oct
+2026-03-18,Gujarat,North,Female,Website,Electronics,Samsung,UPI,17940,7.98,2.2,Mar
+2025-11-21,West Bengal,East,Male,Website,Accessories,Lenovo,Net Banking,20806,3.49,1.1,Nov
+2026-03-21,Uttar Pradesh,East,Female,Mobile App,Electronics,HP,Cash on Delivery,22783,5.76,4.5,Mar
+2026-01-02,West Bengal,South,Male,Mobile App,Electronics,Nike,UPI,14471,4.13,1.1,Jan
+2025-10-08,Maharashtra,East,Male,Mobile App,Accessories,HP,Net Banking,36719,2.19,2.8,Oct
+2026-03-11,Tamil Nadu,North,Male,Website,Electronics,Apple,Cash on Delivery,45093,2.18,3.0,Mar
+2026-02-19,Karnataka,West,Female,Mobile App,Fashion,HP,Cash on Delivery,15333,3.63,2.7,Feb
+2026-01-30,Maharashtra,South,Female,Mobile App,Accessories,Sony,Net Banking,9211,2.77,4.8,Jan
+2025-10-29,Uttar Pradesh,North,Male,Website,Fashion,Dell,UPI,36758,3.92,3.1,Oct
+2026-01-22,Tamil Nadu,North,Female,Website,Fashion,Lenovo,Card,21357,5.88,4.2,Jan
+2025-12-13,West Bengal,East,Male,Mobile App,Accessories,Samsung,Card,13159,6.29,1.1,Dec
+2026-02-22,Tamil Nadu,East,Male,Mobile App,Fashion,Samsung,Card,15466,7.43,2.8,Feb
+2026-03-07,Karnataka,South,Male,Website,Fashion,Nike,Cash on Delivery,44184,3.43,1.0,Mar
+2025-11-14,Delhi,East,Male,Mobile App,Accessories,Samsung,Net Banking,40009,3.24,1.1,Nov
+2026-01-15,Karnataka,West,Male,Mobile App,Electronics,Dell,Card,16696,5.51,4.7,Jan
+2026-01-31,Maharashtra,East,Female,Mobile App,Electronics,Dell,UPI,21394,4.54,2.7,Jan
+2025-11-13,Delhi,East,Female,Website,Fashion,Samsung,UPI,9057,4.6,4.0,Nov
+2025-11-06,Maharashtra,South,Female,Website,Electronics,Sony,Net Banking,24029,7.35,4.3,Nov
+2025-10-11,Uttar Pradesh,West,Male,Website,Fashion,Lenovo,Net Banking,48768,6.49,3.8,Oct
+2025-11-09,Gujarat,East,Female,Mobile App,Fashion,Lenovo,UPI,47419,7.59,4.2,Nov
+2026-03-26,Delhi,North,Male,Website,Accessories,Dell,Card,13308,5.31,3.0,Mar
+2025-11-08,Uttar Pradesh,North,Female,Website,Accessories,Boat,Cash on Delivery,17496,2.66,4.1,Nov
+2026-02-16,West Bengal,West,Female,Mobile App,Accessories,Samsung,Cash on Delivery,7474,5.15,1.8,Feb
+2026-02-10,Maharashtra,West,Female,Website,Accessories,Dell,Card,15794,6.91,3.3,Feb
+2026-01-19,Karnataka,West,Female,Website,Accessories,Boat,Card,28017,7.62,2.0,Jan
+2026-02-05,Tamil Nadu,South,Male,Mobile App,Accessories,Nike,Net Banking,21861,4.03,1.4,Feb
+2026-01-02,Uttar Pradesh,West,Female,Mobile App,Accessories,Boat,Card,1763,2.24,4.7,Jan
+2026-02-14,West Bengal,North,Female,Website,Electronics,HP,UPI,20145,2.99,2.7,Feb
+2026-01-09,Karnataka,West,Female,Mobile App,Electronics,Samsung,Cash on Delivery,3621,5.27,4.7,Jan
+2025-12-21,Uttar Pradesh,East,Male,Mobile App,Accessories,Sony,UPI,24650,4.58,4.1,Dec
+2025-12-03,Delhi,North,Male,Website,Accessories,Samsung,Card,41833,7.78,1.6,Dec
+2026-03-29,West Bengal,North,Male,Website,Accessories,Nike,Card,25465,3.99,4.8,Mar
+2026-01-21,Tamil Nadu,East,Male,Website,Electronics,Apple,Net Banking,6197,4.59,3.7,Jan
+2025-12-04,Tamil Nadu,East,Female,Mobile App,Fashion,Boat,Card,33533,5.25,1.3,Dec
+2026-02-06,Maharashtra,West,Female,Mobile App,Fashion,Samsung,Net Banking,2750,4.98,2.5,Feb
+2025-12-03,West Bengal,South,Male,Mobile App,Electronics,Samsung,Card,26659,7.02,3.2,Dec
+2026-03-11,Gujarat,East,Female,Mobile App,Fashion,Dell,Net Banking,20890,3.41,3.7,Mar
+2025-11-02,Gujarat,North,Female,Mobile App,Electronics,Dell,Net Banking,40720,3.41,4.8,Nov
+2025-12-09,Gujarat,West,Male,Website,Accessories,Apple,UPI,45625,4.83,4.1,Dec
+2026-01-11,Gujarat,South,Male,Mobile App,Electronics,Sony,Net Banking,8203,6.07,4.8,Jan
+2026-02-19,Delhi,East,Female,Mobile App,Fashion,HP,UPI,47156,4.85,3.0,Feb
+2026-01-13,Gujarat,North,Female,Mobile App,Fashion,Dell,Card,24288,3.94,4.5,Jan
+2025-10-30,West Bengal,South,Female,Website,Electronics,Apple,Net Banking,34216,2.36,4.1,Oct
+2025-12-03,Tamil Nadu,East,Male,Website,Electronics,Apple,Card,49157,7.71,2.2,Dec
+2026-02-02,Tamil Nadu,North,Female,Mobile App,Fashion,Dell,Cash on Delivery,30366,3.24,1.8,Feb
+2026-02-26,Uttar Pradesh,West,Female,Website,Fashion,Sony,Card,27246,5.03,4.7,Feb
+2026-01-18,Gujarat,East,Female,Website,Electronics,Dell,Cash on Delivery,29419,5.95,3.2,Jan
+2026-03-11,Delhi,West,Male,Website,Electronics,Boat,Net Banking,27343,3.14,1.9,Mar
+2026-01-26,Maharashtra,North,Male,Mobile App,Electronics,Lenovo,Cash on Delivery,31494,4.43,2.9,Jan
+2026-01-25,Gujarat,West,Male,Mobile App,Fashion,Nike,Cash on Delivery,12401,5.39,3.1,Jan
+2026-01-26,Karnataka,East,Female,Website,Electronics,Lenovo,UPI,33804,5.07,2.9,Jan
+2025-10-23,West Bengal,South,Male,Website,Fashion,Lenovo,Net Banking,49637,5.51,4.0,Oct
+2025-12-13,West Bengal,East,Female,Mobile App,Accessories,Dell,Cash on Delivery,44847,2.17,4.7,Dec
+2026-01-31,Maharashtra,West,Male,Mobile App,Accessories,Dell,Net Banking,21550,7.55,4.0,Jan
+2026-03-07,West Bengal,East,Male,Mobile App,Electronics,Boat,UPI,3587,5.68,2.5,Mar
+2026-03-29,Tamil Nadu,West,Female,Website,Fashion,HP,Cash on Delivery,8474,6.18,1.0,Mar
+2026-03-04,Maharashtra,East,Male,Mobile App,Electronics,Boat,Net Banking,1240,3.87,2.7,Mar
+2026-01-07,Uttar Pradesh,West,Female,Website,Electronics,Samsung,Cash on Delivery,13420,4.19,2.4,Jan
+2026-02-03,Gujarat,South,Female,Mobile App,Electronics,Samsung,Card,4689,5.17,4.2,Feb
+2025-10-20,Tamil Nadu,West,Male,Mobile App,Fashion,Samsung,Card,11807,7.29,3.0,Oct
+2025-10-01,Uttar Pradesh,West,Female,Website,Electronics,Lenovo,Net Banking,29065,5.47,3.0,Oct
+2025-10-26,Delhi,East,Female,Website,Fashion,Lenovo,Cash on Delivery,49678,6.77,3.2,Oct
+2025-12-27,Uttar Pradesh,North,Male,Website,Fashion,Lenovo,UPI,5436,2.73,1.4,Dec
+2025-11-04,Tamil Nadu,North,Male,Website,Fashion,Sony,Card,30426,2.89,3.9,Nov
+2026-03-18,Gujarat,South,Female,Mobile App,Accessories,Samsung,UPI,21759,3.29,3.9,Mar
+2025-11-10,West Bengal,West,Female,Website,Electronics,Dell,Card,44530,7.93,4.5,Nov
+2026-02-10,Uttar Pradesh,West,Female,Website,Fashion,Apple,Net Banking,9098,7.38,4.8,Feb
+2026-03-09,Karnataka,North,Female,Mobile App,Electronics,Nike,Cash on Delivery,46668,6.86,4.5,Mar
+2025-11-10,Gujarat,South,Female,Mobile App,Accessories,Sony,Card,39677,6.79,3.4,Nov
+2026-01-21,Tamil Nadu,West,Male,Website,Electronics,Nike,Cash on Delivery,29867,2.53,4.0,Jan
+2025-10-10,Maharashtra,East,Male,Mobile App,Accessories,Boat,Cash on Delivery,12287,4.49,4.0,Oct
+2026-01-31,Maharashtra,North,Female,Mobile App,Accessories,Samsung,UPI,18956,6.02,3.3,Jan
+2025-10-11,Tamil Nadu,North,Female,Website,Accessories,Nike,Net Banking,37954,3.9,2.8,Oct
+2026-03-04,Tamil Nadu,West,Male,Mobile App,Accessories,Sony,Cash on Delivery,12057,5.69,1.0,Mar
+2025-10-14,Tamil Nadu,West,Male,Website,Fashion,Nike,Net Banking,26466,5.91,3.3,Oct
+2026-02-20,Karnataka,South,Female,Website,Accessories,Boat,Net Banking,31428,6.58,2.7,Feb
+2025-12-10,Delhi,South,Male,Mobile App,Accessories,Samsung,Net Banking,48556,3.68,3.7,Dec
+2025-12-07,West Bengal,North,Female,Website,Fashion,Nike,UPI,47093,2.17,3.9,Dec
+2026-03-07,Tamil Nadu,East,Male,Mobile App,Fashion,Lenovo,Cash on Delivery,37720,6.02,1.1,Mar
+2026-01-27,Tamil Nadu,North,Female,Mobile App,Electronics,Boat,UPI,10521,2.08,2.9,Jan
+2026-03-20,Tamil Nadu,South,Male,Mobile App,Fashion,Dell,UPI,9012,4.79,2.0,Mar
+2026-02-24,Uttar Pradesh,South,Female,Mobile App,Accessories,Nike,Net Banking,24805,4.89,4.6,Feb
+2025-12-25,Tamil Nadu,South,Female,Website,Electronics,Samsung,UPI,33543,3.31,1.1,Dec
+2025-12-27,Maharashtra,East,Male,Mobile App,Accessories,Boat,Cash on Delivery,40371,3.42,4.1,Dec
+2026-03-10,Tamil Nadu,East,Male,Mobile App,Accessories,Nike,Card,30036,3.03,4.0,Mar
+2025-10-12,Gujarat,South,Female,Website,Fashion,Sony,Net Banking,32469,3.84,4.3,Oct
+2025-10-31,Delhi,South,Female,Website,Fashion,Samsung,Card,26044,6.69,2.3,Oct
+2026-01-26,West Bengal,South,Female,Mobile App,Fashion,Dell,UPI,6413,4.33,4.6,Jan
+2025-11-17,Uttar Pradesh,North,Male,Mobile App,Electronics,Boat,Card,41174,7.07,3.0,Nov
+2025-10-18,West Bengal,South,Male,Mobile App,Fashion,Sony,UPI,27458,7.86,1.0,Oct
+2026-02-10,Uttar Pradesh,East,Female,Website,Accessories,Lenovo,Net Banking,33118,5.11,4.7,Feb
+2026-03-20,Delhi,East,Female,Mobile App,Fashion,Apple,UPI,12549,7.65,3.0,Mar
+2025-10-10,Tamil Nadu,West,Female,Mobile App,Electronics,Dell,Cash on Delivery,42394,2.63,4.6,Oct
+2025-11-07,Gujarat,West,Female,Website,Fashion,Sony,UPI,47065,2.96,2.4,Nov
+2026-03-13,Maharashtra,East,Female,Website,Fashion,HP,Cash on Delivery,48503,5.42,3.7,Mar
+2026-01-06,West Bengal,South,Female,Website,Accessories,Samsung,Cash on Delivery,17204,2.46,1.8,Jan
+2025-10-07,Tamil Nadu,West,Male,Website,Electronics,Apple,Net Banking,6861,3.37,4.5,Oct
+2026-01-21,Delhi,North,Female,Mobile App,Fashion,Sony,UPI,10710,6.83,4.4,Jan
+2025-10-23,Gujarat,East,Female,Website,Fashion,Dell,UPI,20497,4.01,3.2,Oct
+2026-02-15,Karnataka,West,Female,Website,Electronics,Apple,UPI,10699,4.38,2.8,Feb
+2026-01-23,Karnataka,North,Male,Mobile App,Electronics,Samsung,UPI,7030,6.29,3.7,Jan
+2025-10-02,Maharashtra,North,Female,Website,Accessories,Lenovo,Card,31313,2.42,2.5,Oct
+2025-11-11,West Bengal,South,Female,Website,Accessories,Nike,Cash on Delivery,43767,2.74,2.6,Nov
+2026-02-10,Gujarat,North,Male,Website,Electronics,Apple,Net Banking,35394,2.86,2.6,Feb
+2026-02-11,Delhi,East,Female,Website,Accessories,Sony,Net Banking,23420,7.17,1.2,Feb
+2026-03-18,West Bengal,South,Male,Website,Fashion,Boat,Net Banking,13430,2.8,1.4,Mar
+2026-01-23,Uttar Pradesh,West,Male,Website,Fashion,Sony,Cash on Delivery,38342,4.24,3.1,Jan
+2025-12-13,Karnataka,South,Male,Website,Accessories,HP,Net Banking,28315,7.35,1.8,Dec
+2026-01-06,Delhi,North,Female,Mobile App,Electronics,Boat,Net Banking,13529,7.69,4.3,Jan
+2025-12-25,Uttar Pradesh,West,Male,Website,Accessories,Sony,Cash on Delivery,29166,4.71,3.4,Dec
+2025-11-15,Delhi,North,Male,Mobile App,Electronics,Boat,UPI,48221,4.25,1.3,Nov
+2025-11-28,Maharashtra,West,Female,Website,Electronics,Boat,Net Banking,39436,5.85,4.3,Nov
+2026-01-09,Tamil Nadu,West,Male,Mobile App,Accessories,Samsung,Net Banking,48638,6.87,1.6,Jan
+2025-12-26,Uttar Pradesh,West,Male,Website,Electronics,Apple,Cash on Delivery,28033,6.21,3.6,Dec
+2025-11-30,Maharashtra,South,Male,Mobile App,Accessories,HP,UPI,19039,4.22,2.5,Nov
+2025-12-10,Delhi,West,Male,Mobile App,Electronics,Lenovo,UPI,47383,3.76,1.6,Dec
+2025-10-10,Delhi,North,Female,Website,Accessories,HP,Cash on Delivery,48028,6.28,3.9,Oct
+2026-03-11,Gujarat,East,Female,Mobile App,Accessories,Samsung,UPI,22380,2.63,3.4,Mar
+2025-10-27,Gujarat,East,Male,Mobile App,Accessories,Boat,Net Banking,19950,7.8,1.9,Oct
+2025-11-14,Uttar Pradesh,East,Male,Mobile App,Accessories,Boat,UPI,28927,2.77,1.6,Nov
+2025-11-15,West Bengal,West,Female,Mobile App,Accessories,Apple,Net Banking,2224,5.61,2.0,Nov
+2026-01-13,Maharashtra,North,Female,Website,Accessories,Nike,Cash on Delivery,14525,7.29,4.4,Jan
+2025-11-08,Delhi,South,Male,Mobile App,Fashion,Apple,Net Banking,2044,5.53,4.0,Nov
+2025-12-08,Gujarat,South,Female,Mobile App,Fashion,Boat,UPI,17659,2.84,2.6,Dec
+2026-02-12,West Bengal,East,Female,Website,Fashion,HP,Card,14091,4.42,1.5,Feb
+2025-12-01,Maharashtra,South,Female,Website,Electronics,Dell,Card,23818,7.42,3.2,Dec
+2026-02-01,Karnataka,East,Male,Mobile App,Fashion,Boat,Card,26235,6.85,2.0,Feb
+2025-10-18,Delhi,West,Male,Mobile App,Electronics,Samsung,UPI,44638,4.17,4.0,Oct
+2025-10-15,Delhi,West,Female,Website,Electronics,Lenovo,Card,9434,4.03,2.6,Oct
+2026-02-05,Maharashtra,South,Male,Mobile App,Electronics,HP,UPI,49749,5.18,3.6,Feb
+2025-10-16,Gujarat,West,Male,Website,Accessories,Dell,Net Banking,39042,4.36,1.2,Oct
+2026-03-11,Karnataka,South,Female,Website,Fashion,Samsung,Cash on Delivery,6268,2.04,2.8,Mar
+2026-01-18,Uttar Pradesh,West,Male,Mobile App,Electronics,HP,Net Banking,42965,2.29,1.6,Jan
+2026-02-04,Maharashtra,North,Male,Mobile App,Accessories,Lenovo,Net Banking,41886,7.1,1.3,Feb
+2025-10-13,Uttar Pradesh,South,Female,Website,Electronics,HP,Cash on Delivery,45541,7.3,1.6,Oct
+2025-12-22,Delhi,East,Male,Website,Fashion,Lenovo,Cash on Delivery,16954,4.96,1.0,Dec
+2025-10-18,Uttar Pradesh,South,Male,Website,Accessories,Lenovo,Cash on Delivery,11680,6.68,4.8,Oct
+2026-03-09,Tamil Nadu,North,Female,Website,Fashion,Lenovo,Cash on Delivery,9804,3.32,3.8,Mar
+2026-01-02,Karnataka,South,Female,Mobile App,Accessories,Lenovo,UPI,10060,6.23,4.5,Jan
+2026-03-24,Karnataka,East,Female,Mobile App,Fashion,Samsung,Net Banking,8931,7.82,4.3,Mar
+2025-10-30,Uttar Pradesh,East,Male,Website,Accessories,Apple,Card,25708,7.06,3.1,Oct
+2025-11-22,Gujarat,West,Female,Website,Electronics,Apple,Net Banking,11433,5.73,2.0,Nov
+2025-10-14,Uttar Pradesh,South,Female,Mobile App,Accessories,Apple,Cash on Delivery,39973,6.94,2.4,Oct
+2026-03-27,Gujarat,North,Female,Mobile App,Fashion,Apple,UPI,26173,7.13,2.8,Mar
+2026-01-29,Karnataka,West,Male,Website,Fashion,Boat,Card,34711,7.23,1.5,Jan
+2025-12-29,Karnataka,East,Female,Website,Electronics,Apple,Cash on Delivery,36522,7.35,3.8,Dec
+2025-10-15,West Bengal,West,Male,Website,Electronics,Apple,Cash on Delivery,29931,7.36,2.6,Oct
+2025-10-30,West Bengal,West,Female,Mobile App,Accessories,Apple,Cash on Delivery,38519,6.01,2.8,Oct
+2025-10-18,Delhi,West,Female,Website,Fashion,Nike,UPI,21155,2.36,1.9,Oct
+2026-03-17,Uttar Pradesh,North,Female,Mobile App,Electronics,Apple,Cash on Delivery,30253,6.64,4.5,Mar
+2025-11-23,Delhi,South,Female,Mobile App,Fashion,Apple,Card,48498,3.69,2.1,Nov
+2025-10-27,Tamil Nadu,East,Male,Website,Electronics,HP,Net Banking,37236,4.2,2.9,Oct
+2025-11-05,Karnataka,East,Female,Website,Fashion,Sony,Cash on Delivery,20776,3.06,3.6,Nov
+2026-02-11,Karnataka,North,Male,Website,Fashion,HP,UPI,4914,5.91,2.9,Feb
+2025-11-28,West Bengal,West,Male,Website,Electronics,Lenovo,Net Banking,44627,7.01,4.5,Nov
+2026-03-18,West Bengal,West,Female,Website,Electronics,Lenovo,Cash on Delivery,10199,6.05,4.2,Mar
+2026-03-03,Uttar Pradesh,North,Female,Mobile App,Fashion,Nike,UPI,45736,6.79,1.0,Mar
+2025-10-24,Tamil Nadu,East,Male,Website,Electronics,Dell,UPI,13120,5.71,3.9,Oct
+2025-10-01,Gujarat,South,Male,Mobile App,Accessories,Sony,Cash on Delivery,25261,7.28,4.8,Oct
+2025-10-11,Uttar Pradesh,South,Male,Mobile App,Electronics,Nike,UPI,35089,6.06,3.7,Oct
+2025-10-20,West Bengal,West,Male,Mobile App,Electronics,Nike,Net Banking,46770,3.03,2.7,Oct
+2026-01-23,Tamil Nadu,West,Female,Website,Accessories,Apple,Cash on Delivery,39229,2.55,1.3,Jan
+2026-02-18,Karnataka,West,Male,Website,Accessories,Apple,Card,8324,7.15,2.7,Feb
+2026-02-21,Gujarat,North,Female,Website,Electronics,Apple,Net Banking,28169,2.12,3.2,Feb
+2025-11-05,West Bengal,North,Male,Website,Electronics,Dell,Cash on Delivery,49760,3.06,2.8,Nov
+2026-03-12,Karnataka,West,Male,Website,Accessories,Sony,Cash on Delivery,42781,2.52,4.6,Mar
+2026-03-11,Uttar Pradesh,East,Male,Mobile App,Accessories,Sony,Net Banking,4450,5.4,1.6,Mar
+2026-03-05,Gujarat,North,Male,Mobile App,Electronics,Lenovo,UPI,13846,7.17,1.6,Mar
+2026-02-04,Karnataka,East,Male,Mobile App,Fashion,HP,Cash on Delivery,45895,4.38,4.8,Feb
+2025-11-13,Tamil Nadu,North,Female,Mobile App,Fashion,Lenovo,Net Banking,47662,6.7,1.6,Nov
+2026-01-16,Tamil Nadu,South,Male,Website,Electronics,Dell,Net Banking,1906,3.75,2.4,Jan
+2025-10-25,West Bengal,East,Male,Mobile App,Electronics,Sony,Net Banking,12846,4.43,2.0,Oct
+2026-03-28,Tamil Nadu,North,Female,Website,Electronics,Lenovo,UPI,38817,2.6,3.5,Mar
+2026-02-07,Gujarat,North,Female,Mobile App,Fashion,Boat,UPI,27735,7.59,3.6,Feb
+2026-01-23,Delhi,West,Male,Mobile App,Fashion,HP,UPI,16976,3.57,3.3,Jan
+2025-12-15,Uttar Pradesh,East,Male,Mobile App,Fashion,Apple,Card,32737,5.76,3.7,Dec
+2025-10-09,Tamil Nadu,South,Female,Mobile App,Fashion,Sony,Net Banking,42150,6.0,4.8,Oct
+2025-12-31,Maharashtra,North,Male,Website,Accessories,Apple,Card,31875,5.76,2.9,Dec
+2026-02-08,Uttar Pradesh,West,Male,Website,Accessories,Nike,Net Banking,10766,7.42,2.9,Feb
+2026-01-17,West Bengal,East,Male,Website,Electronics,Apple,UPI,36634,5.57,3.1,Jan
+2025-12-30,Maharashtra,North,Male,Website,Accessories,Sony,Cash on Delivery,10702,3.15,4.6,Dec
+2026-03-21,Delhi,West,Female,Website,Electronics,Dell,Cash on Delivery,39334,4.57,4.8,Mar
+2025-10-12,Delhi,South,Female,Mobile App,Electronics,Lenovo,UPI,43604,4.6,4.6,Oct
+2026-01-02,Uttar Pradesh,West,Female,Mobile App,Accessories,Boat,Card,16686,7.95,2.8,Jan
+2025-10-28,Delhi,East,Female,Mobile App,Fashion,Nike,Cash on Delivery,42234,2.33,1.4,Oct
+2025-11-18,Tamil Nadu,East,Male,Website,Fashion,Apple,Net Banking,37028,7.09,4.2,Nov
+2025-12-11,Karnataka,West,Male,Mobile App,Electronics,Nike,UPI,29890,5.95,3.3,Dec
+2026-02-23,Delhi,West,Female,Website,Accessories,Boat,Card,12942,4.27,4.3,Feb
+2025-11-11,Gujarat,North,Male,Website,Accessories,Apple,Card,2073,4.04,3.5,Nov
+2026-02-03,West Bengal,West,Male,Mobile App,Fashion,HP,Cash on Delivery,13221,7.39,2.3,Feb
+2025-10-03,Uttar Pradesh,North,Male,Mobile App,Electronics,Apple,Net Banking,31449,4.53,2.3,Oct
+2025-12-13,Delhi,West,Female,Mobile App,Electronics,Sony,UPI,36700,7.04,3.4,Dec
+2025-12-21,Maharashtra,West,Male,Website,Electronics,Apple,Card,41069,5.41,3.1,Dec
+2025-11-27,Uttar Pradesh,East,Male,Mobile App,Accessories,Nike,Net Banking,10906,4.46,3.7,Nov
+2025-12-08,Karnataka,North,Female,Website,Accessories,Boat,Cash on Delivery,32380,2.32,1.9,Dec
+2025-12-02,Uttar Pradesh,South,Male,Mobile App,Accessories,Samsung,Cash on Delivery,17832,6.85,3.6,Dec
+2025-10-24,Delhi,North,Male,Mobile App,Electronics,Boat,Cash on Delivery,5090,2.13,3.0,Oct
+2026-03-28,West Bengal,East,Female,Mobile App,Accessories,Apple,Cash on Delivery,17569,4.26,2.0,Mar
+2025-10-31,Delhi,North,Male,Mobile App,Accessories,Nike,Cash on Delivery,23231,7.21,3.4,Oct
+2026-03-12,Uttar Pradesh,West,Female,Mobile App,Electronics,Samsung,Net Banking,25241,3.48,4.5,Mar
+2026-01-14,Gujarat,West,Female,Website,Electronics,Boat,UPI,44863,2.68,1.9,Jan
+2025-12-20,Delhi,South,Male,Mobile App,Fashion,Apple,Cash on Delivery,20339,3.41,3.5,Dec
+2025-10-20,Karnataka,West,Female,Mobile App,Fashion,Nike,UPI,33372,2.08,1.4,Oct
+2025-11-02,Gujarat,South,Male,Website,Fashion,Samsung,Card,49330,4.19,4.6,Nov
+2025-11-13,Maharashtra,North,Male,Mobile App,Electronics,Nike,UPI,49330,7.37,2.6,Nov
+2025-12-20,Gujarat,South,Male,Mobile App,Fashion,Apple,Cash on Delivery,46779,5.54,4.4,Dec
+2026-01-23,Maharashtra,North,Female,Mobile App,Fashion,HP,Net Banking,45137,4.33,4.6,Jan
+2026-01-27,Maharashtra,North,Female,Website,Accessories,Sony,Cash on Delivery,34460,2.73,4.5,Jan
+2026-01-23,Maharashtra,East,Male,Mobile App,Fashion,Lenovo,Card,44436,2.15,1.6,Jan
+2026-02-25,Uttar Pradesh,North,Female,Website,Fashion,HP,UPI,47447,3.99,4.2,Feb
+2026-02-17,Karnataka,North,Male,Website,Fashion,Boat,Card,37908,3.33,2.2,Feb
+2025-12-05,Gujarat,North,Male,Mobile App,Accessories,Boat,Cash on Delivery,23741,3.21,3.3,Dec
+2025-10-17,Tamil Nadu,South,Female,Website,Electronics,Nike,Net Banking,13403,4.56,4.2,Oct
+2026-03-03,Tamil Nadu,West,Male,Mobile App,Electronics,Nike,Card,14574,6.05,3.9,Mar
+2025-11-24,Maharashtra,West,Female,Mobile App,Accessories,Samsung,UPI,32330,6.88,3.7,Nov
+2025-12-19,Maharashtra,West,Male,Mobile App,Electronics,HP,UPI,8160,7.58,2.7,Dec
+2025-10-17,Uttar Pradesh,South,Male,Mobile App,Accessories,Lenovo,Net Banking,17145,6.16,3.9,Oct
+2025-11-29,Maharashtra,West,Male,Mobile App,Accessories,Apple,Card,1522,6.72,3.0,Nov
+2026-01-30,Karnataka,North,Male,Mobile App,Accessories,Samsung,Net Banking,33645,6.69,3.8,Jan
+2025-12-12,Maharashtra,East,Female,Website,Electronics,Nike,Card,4016,7.94,3.4,Dec
+2025-10-28,Maharashtra,South,Female,Mobile App,Fashion,Sony,UPI,43333,7.55,2.9,Oct
+2025-12-10,West Bengal,North,Female,Website,Fashion,HP,Net Banking,42696,6.19,1.6,Dec
+2025-12-31,Uttar Pradesh,East,Female,Mobile App,Fashion,Boat,UPI,28555,7.23,3.2,Dec
+2026-01-21,Karnataka,South,Male,Website,Fashion,HP,Card,34734,6.27,1.5,Jan
+2026-02-22,Tamil Nadu,West,Female,Mobile App,Electronics,Apple,UPI,6708,5.59,3.0,Feb
+2026-01-27,West Bengal,West,Male,Mobile App,Accessories,Samsung,UPI,19599,7.32,1.3,Jan
+2026-03-26,Uttar Pradesh,South,Male,Website,Accessories,Nike,UPI,37814,5.91,2.1,Mar
+2026-01-27,Tamil Nadu,West,Female,Website,Accessories,HP,Net Banking,2461,6.79,2.1,Jan
+2025-12-24,Delhi,West,Female,Website,Accessories,Nike,Card,11332,6.88,4.0,Dec
+2026-02-04,Gujarat,East,Female,Mobile App,Fashion,Apple,Cash on Delivery,43637,6.04,3.8,Feb
+2025-10-12,Maharashtra,South,Female,Mobile App,Electronics,Nike,Card,20505,3.72,2.7,Oct
+2026-01-19,Maharashtra,North,Male,Mobile App,Fashion,HP,Card,6212,7.95,3.9,Jan
+2026-03-25,Maharashtra,North,Male,Website,Electronics,HP,Card,2471,2.3,2.8,Mar
+2025-10-30,Uttar Pradesh,East,Male,Mobile App,Fashion,Apple,Net Banking,15069,6.17,4.4,Oct
+2025-12-23,Tamil Nadu,North,Female,Mobile App,Fashion,Lenovo,UPI,38849,2.56,2.5,Dec
+2025-11-05,Uttar Pradesh,North,Male,Website,Electronics,Apple,Net Banking,3659,2.29,3.0,Nov
+2026-03-27,Delhi,South,Female,Website,Fashion,HP,UPI,22124,2.92,3.5,Mar
+2025-12-28,Uttar Pradesh,South,Male,Mobile App,Accessories,Lenovo,Net Banking,19320,5.57,2.4,Dec
+2025-10-21,Gujarat,South,Female,Website,Fashion,Samsung,UPI,10305,3.52,2.2,Oct
+2025-10-03,West Bengal,West,Male,Website,Accessories,HP,UPI,605,3.75,4.9,Oct
+2025-12-12,West Bengal,East,Female,Mobile App,Fashion,Sony,Card,39601,2.35,3.4,Dec
+2025-10-10,Gujarat,West,Female,Website,Accessories,Lenovo,Cash on Delivery,44066,5.56,3.1,Oct
+2026-02-15,Maharashtra,West,Male,Mobile App,Accessories,Sony,Card,17322,5.58,4.1,Feb
+2025-12-11,Tamil Nadu,North,Male,Website,Accessories,Apple,UPI,40892,2.9,1.5,Dec
+2026-03-23,Uttar Pradesh,South,Male,Mobile App,Fashion,Dell,Card,24707,4.5,1.8,Mar
+2025-10-25,Uttar Pradesh,East,Male,Mobile App,Fashion,HP,Net Banking,12809,2.72,3.3,Oct
+2026-03-18,Gujarat,West,Male,Mobile App,Accessories,Dell,UPI,38000,4.5,1.3,Mar
+2025-12-07,Tamil Nadu,North,Female,Website,Electronics,Samsung,Net Banking,21253,3.81,2.4,Dec
+2026-02-09,Delhi,North,Male,Website,Accessories,Apple,UPI,43210,5.52,4.5,Feb
+2025-12-05,Uttar Pradesh,South,Male,Website,Electronics,Dell,Card,20451,3.33,2.2,Dec
+2026-02-01,Tamil Nadu,North,Male,Website,Electronics,Sony,UPI,22139,4.6,3.5,Feb
+2025-10-26,Maharashtra,West,Female,Mobile App,Fashion,Nike,Net Banking,36663,4.15,3.6,Oct
+2025-11-13,Delhi,West,Female,Mobile App,Electronics,Apple,UPI,26856,2.16,1.9,Nov
+2026-01-10,Tamil Nadu,South,Male,Website,Fashion,Boat,Net Banking,8305,6.42,3.4,Jan
+2025-11-25,West Bengal,West,Male,Mobile App,Electronics,Apple,Cash on Delivery,1985,5.31,4.0,Nov
+2026-03-21,Delhi,East,Female,Website,Fashion,Lenovo,Card,7440,5.21,2.5,Mar
+2026-01-11,Uttar Pradesh,East,Male,Website,Electronics,Lenovo,UPI,33427,7.31,4.5,Jan
+2026-03-11,Karnataka,South,Male,Mobile App,Accessories,Dell,UPI,17199,6.59,2.1,Mar
+2025-11-13,Gujarat,East,Male,Website,Electronics,HP,Card,13648,4.92,1.9,Nov
+2025-12-23,Uttar Pradesh,West,Female,Mobile App,Electronics,Lenovo,UPI,40922,3.77,2.0,Dec
+2025-11-26,Karnataka,East,Female,Website,Fashion,Boat,Card,21131,7.65,2.3,Nov
+2026-02-11,Maharashtra,West,Female,Mobile App,Accessories,Apple,Cash on Delivery,37831,2.39,2.4,Feb
+2026-03-09,Tamil Nadu,North,Male,Mobile App,Fashion,Apple,UPI,3815,4.12,4.9,Mar
+2026-03-17,Karnataka,South,Female,Mobile App,Accessories,Apple,Cash on Delivery,5365,6.49,3.6,Mar
+2025-10-10,Delhi,South,Female,Website,Accessories,Boat,Net Banking,34359,3.84,1.6,Oct
+2025-12-19,West Bengal,North,Male,Website,Accessories,Boat,Net Banking,24611,6.26,3.6,Dec
+2025-11-13,Gujarat,South,Male,Website,Electronics,Lenovo,UPI,30797,3.6,2.2,Nov
+2026-03-10,Uttar Pradesh,West,Female,Website,Fashion,Apple,Net Banking,26656,7.11,2.1,Mar
+2025-12-14,Tamil Nadu,West,Female,Mobile App,Accessories,Samsung,Cash on Delivery,8600,3.4,2.7,Dec
+2026-02-18,West Bengal,North,Female,Mobile App,Fashion,Lenovo,Net Banking,37569,7.78,2.0,Feb
+2025-10-13,West Bengal,South,Female,Mobile App,Electronics,Nike,Card,29989,6.74,1.2,Oct
+2026-02-09,Karnataka,South,Female,Website,Fashion,Dell,Net Banking,43251,4.81,4.8,Feb
+2025-10-19,West Bengal,East,Male,Website,Electronics,Sony,UPI,5541,2.76,4.8,Oct
+2025-12-14,West Bengal,North,Female,Mobile App,Electronics,Sony,Cash on Delivery,34021,5.46,1.7,Dec
+2026-01-05,Tamil Nadu,East,Female,Website,Fashion,HP,Net Banking,17972,3.69,2.0,Jan
+2026-03-29,Karnataka,North,Female,Website,Accessories,Dell,Card,16402,4.08,3.7,Mar
+2026-01-19,Gujarat,East,Female,Website,Accessories,Nike,Cash on Delivery,35691,3.5,3.1,Jan
+2025-10-09,Tamil Nadu,West,Male,Website,Electronics,HP,Net Banking,23278,5.03,4.8,Oct
+2026-02-12,West Bengal,East,Female,Mobile App,Accessories,Boat,UPI,15219,5.93,4.4,Feb
+2025-11-05,Delhi,East,Female,Mobile App,Fashion,Samsung,Net Banking,38807,6.08,2.4,Nov
+2025-12-09,Maharashtra,East,Female,Website,Accessories,Dell,UPI,26353,3.39,2.3,Dec
+2026-01-19,Gujarat,East,Female,Website,Electronics,Apple,Card,6723,7.76,3.7,Jan
+2026-03-15,Karnataka,West,Female,Website,Electronics,HP,UPI,5942,5.01,2.1,Mar
+2026-03-25,Tamil Nadu,North,Female,Website,Fashion,Apple,Card,42617,2.83,1.1,Mar
+2025-12-11,Uttar Pradesh,North,Female,Mobile App,Fashion,Nike,UPI,39443,6.43,4.4,Dec
+2025-10-14,Karnataka,South,Male,Website,Accessories,Boat,Cash on Delivery,19510,3.48,3.2,Oct
+2026-03-30,Uttar Pradesh,North,Female,Mobile App,Electronics,Samsung,UPI,15089,2.69,2.4,Mar
+2025-12-17,Gujarat,East,Female,Mobile App,Accessories,Dell,UPI,19122,6.14,3.2,Dec
+2025-10-07,Maharashtra,North,Male,Website,Fashion,Nike,Cash on Delivery,20128,6.76,2.3,Oct
+2026-03-30,Gujarat,South,Female,Mobile App,Fashion,Nike,UPI,39450,6.49,2.8,Mar
+2025-10-24,Karnataka,North,Female,Website,Accessories,Samsung,Cash on Delivery,16869,2.29,4.0,Oct
+2025-11-20,Karnataka,South,Male,Mobile App,Electronics,Apple,Cash on Delivery,6372,4.6,2.4,Nov
+2026-03-07,Delhi,East,Female,Mobile App,Accessories,Nike,UPI,22186,6.83,4.1,Mar
+2026-03-08,Karnataka,West,Female,Website,Electronics,Sony,UPI,32630,4.3,4.2,Mar
+2026-03-09,Tamil Nadu,East,Male,Mobile App,Electronics,HP,Cash on Delivery,40852,2.26,4.3,Mar
+2025-12-10,Gujarat,South,Male,Mobile App,Accessories,Dell,Cash on Delivery,35701,6.13,1.8,Dec
+2025-10-28,Karnataka,South,Female,Website,Electronics,Samsung,Cash on Delivery,30591,4.23,4.0,Oct
+2026-01-23,Gujarat,West,Male,Mobile App,Electronics,Boat,Net Banking,24466,3.82,4.0,Jan
+2025-11-29,Maharashtra,South,Female,Website,Electronics,Sony,UPI,14504,5.31,4.5,Nov
+2025-12-31,Uttar Pradesh,East,Female,Website,Fashion,Nike,UPI,24140,7.77,1.3,Dec
+2026-03-23,Tamil Nadu,North,Male,Mobile App,Electronics,HP,Card,16751,5.16,1.6,Mar
+2026-03-16,Delhi,West,Female,Website,Fashion,Boat,Card,8918,7.16,2.2,Mar
+2026-03-20,Gujarat,South,Male,Mobile App,Accessories,Nike,Cash on Delivery,48114,2.31,2.8,Mar
+2025-10-29,Tamil Nadu,West,Female,Website,Accessories,HP,UPI,35878,6.52,2.2,Oct
+2025-12-14,Uttar Pradesh,North,Male,Website,Accessories,HP,Net Banking,35486,3.29,2.7,Dec
+2026-03-06,Karnataka,North,Female,Website,Fashion,Sony,UPI,6951,3.34,3.8,Mar
+2025-12-19,West Bengal,East,Female,Website,Accessories,Lenovo,Net Banking,5845,5.04,4.8,Dec
+2025-11-13,Gujarat,South,Male,Website,Accessories,Boat,Cash on Delivery,41224,4.79,1.7,Nov
+2025-10-14,Delhi,East,Female,Website,Fashion,Nike,UPI,31157,5.64,1.4,Oct
+2025-10-27,Uttar Pradesh,West,Male,Website,Electronics,Samsung,UPI,6654,3.19,3.8,Oct
+2026-02-19,Maharashtra,South,Female,Mobile App,Accessories,Nike,Card,35019,7.58,3.3,Feb
+2026-03-30,Delhi,West,Male,Mobile App,Fashion,Apple,Net Banking,21471,5.22,2.0,Mar
+2025-10-03,Delhi,North,Female,Website,Fashion,Samsung,Net Banking,23210,4.75,3.6,Oct
+2026-01-08,West Bengal,West,Male,Website,Electronics,Dell,Cash on Delivery,27317,4.92,4.5,Jan
+2026-03-06,Tamil Nadu,South,Male,Website,Accessories,HP,Cash on Delivery,3999,3.48,2.9,Mar
+2026-01-21,Karnataka,East,Female,Website,Fashion,Dell,Card,13040,2.52,1.7,Jan
+2025-12-30,West Bengal,South,Female,Mobile App,Fashion,Apple,Net Banking,11888,5.59,2.0,Dec
+2026-01-26,Tamil Nadu,South,Female,Mobile App,Accessories,Lenovo,Cash on Delivery,14520,2.72,1.8,Jan
+2026-02-27,Tamil Nadu,East,Female,Website,Fashion,Samsung,Net Banking,18004,6.84,4.5,Feb
+2025-11-02,Delhi,East,Male,Mobile App,Accessories,Apple,Card,49691,2.7,4.7,Nov
+2025-12-11,Tamil Nadu,East,Female,Mobile App,Electronics,Dell,Net Banking,38257,6.78,3.4,Dec
+2025-12-06,Tamil Nadu,West,Female,Website,Electronics,Nike,Card,39288,6.79,4.9,Dec
+2025-12-27,Maharashtra,East,Male,Mobile App,Electronics,Dell,Card,20070,7.07,1.1,Dec
+2025-10-22,Maharashtra,South,Female,Website,Fashion,Samsung,Cash on Delivery,26551,3.41,1.7,Oct
+2025-10-19,Karnataka,West,Female,Website,Electronics,Nike,Card,34407,7.87,3.3,Oct
+2026-01-15,Delhi,East,Female,Mobile App,Electronics,Apple,Net Banking,28856,6.19,1.5,Jan
+2025-12-06,Uttar Pradesh,East,Male,Website,Accessories,Samsung,Cash on Delivery,10911,2.69,1.6,Dec
+2025-12-19,West Bengal,East,Male,Website,Accessories,Sony,UPI,49648,2.16,4.4,Dec
+2026-03-20,Gujarat,North,Male,Mobile App,Fashion,Sony,Card,38244,5.09,4.1,Mar
+2025-12-16,Tamil Nadu,South,Female,Website,Electronics,Dell,Net Banking,11647,7.4,3.4,Dec
+2025-11-12,Uttar Pradesh,East,Male,Website,Electronics,Samsung,Card,39479,2.11,4.1,Nov
+2026-01-23,Karnataka,North,Male,Mobile App,Accessories,Sony,Cash on Delivery,46960,2.18,1.8,Jan
+2025-11-26,West Bengal,North,Female,Website,Fashion,HP,UPI,28274,3.49,1.2,Nov
+2025-12-12,Gujarat,West,Male,Mobile App,Accessories,Dell,Card,23552,2.83,2.0,Dec
+2025-11-03,Tamil Nadu,West,Male,Mobile App,Electronics,Dell,UPI,15996,7.49,3.5,Nov
+2026-03-03,Maharashtra,South,Male,Mobile App,Accessories,HP,Card,48619,2.83,4.4,Mar
+2026-03-22,Delhi,East,Male,Website,Accessories,Dell,Net Banking,6357,4.21,2.3,Mar
+2025-10-02,Tamil Nadu,East,Female,Website,Accessories,Boat,Net Banking,43483,4.07,3.3,Oct
+2026-03-20,Uttar Pradesh,West,Male,Mobile App,Fashion,Sony,Net Banking,6623,5.51,2.7,Mar
+2026-02-17,Karnataka,East,Female,Mobile App,Electronics,Samsung,Card,47280,6.52,2.9,Feb
+2025-11-15,Uttar Pradesh,North,Male,Website,Accessories,Lenovo,Cash on Delivery,42967,2.56,4.9,Nov
+2025-10-23,Karnataka,East,Male,Website,Electronics,Boat,Net Banking,48937,3.64,1.6,Oct
+2026-02-02,Tamil Nadu,East,Female,Website,Accessories,Samsung,Card,32815,6.72,1.0,Feb
+2025-10-05,Tamil Nadu,South,Male,Website,Accessories,Apple,Net Banking,9852,4.36,4.4,Oct
+2026-02-23,West Bengal,East,Female,Website,Accessories,Apple,Cash on Delivery,21343,2.85,3.4,Feb
+2026-02-14,West Bengal,North,Male,Mobile App,Fashion,Nike,Net Banking,28952,4.46,4.1,Feb
+2026-02-24,Delhi,West,Female,Website,Fashion,Boat,Card,29588,7.42,2.7,Feb
+2026-01-04,Maharashtra,West,Male,Website,Electronics,Boat,Net Banking,7321,2.54,5.0,Jan
+2025-11-05,Gujarat,North,Male,Website,Electronics,Apple,Card,1027,4.63,1.7,Nov
+2025-12-15,Karnataka,East,Female,Mobile App,Accessories,Lenovo,Card,40849,6.84,4.0,Dec
+2026-01-25,Karnataka,West,Male,Website,Accessories,HP,Card,29453,6.01,2.9,Jan
+2025-10-09,Maharashtra,South,Female,Mobile App,Fashion,Sony,UPI,13343,7.02,4.8,Oct
+2026-03-08,Gujarat,West,Male,Website,Fashion,Boat,UPI,1299,3.65,3.2,Mar
+2026-01-02,Uttar Pradesh,West,Male,Website,Fashion,Apple,UPI,23336,5.93,1.7,Jan
+2025-11-21,West Bengal,East,Male,Website,Electronics,Apple,Card,41789,5.02,3.5,Nov
+2026-01-15,Tamil Nadu,West,Male,Mobile App,Accessories,Lenovo,Cash on Delivery,45451,3.62,2.4,Jan
+2025-12-03,Maharashtra,East,Female,Mobile App,Electronics,Dell,Cash on Delivery,14345,7.69,4.0,Dec
+2025-11-19,Gujarat,South,Female,Website,Electronics,Apple,Net Banking,25280,6.56,2.4,Nov
+2025-11-03,Tamil Nadu,South,Male,Mobile App,Electronics,Sony,Card,12668,6.22,1.9,Nov
+2026-02-11,Tamil Nadu,West,Male,Website,Accessories,Apple,Card,19813,2.79,4.6,Feb
+2026-01-13,Gujarat,South,Female,Mobile App,Fashion,HP,Net Banking,1035,2.57,1.2,Jan
+2026-01-03,Gujarat,East,Female,Website,Fashion,Boat,UPI,37454,6.47,5.0,Jan
+2025-10-15,Delhi,East,Male,Mobile App,Fashion,Nike,UPI,36423,4.54,4.8,Oct
+2025-10-01,Uttar Pradesh,West,Female,Mobile App,Fashion,Samsung,UPI,47017,3.44,4.8,Oct
+2025-12-13,Tamil Nadu,North,Female,Mobile App,Electronics,Nike,Card,38665,6.28,3.3,Dec
+2026-01-27,Karnataka,North,Male,Mobile App,Fashion,Sony,Net Banking,14717,6.73,3.8,Jan
+2026-01-05,Gujarat,East,Male,Mobile App,Electronics,Lenovo,Net Banking,45782,3.18,1.3,Jan
+2026-03-04,Karnataka,West,Male,Website,Electronics,Lenovo,Cash on Delivery,1189,3.4,2.0,Mar
+2026-03-19,Gujarat,East,Male,Website,Fashion,Sony,Card,23166,3.13,1.1,Mar
+2026-03-24,Gujarat,South,Male,Mobile App,Accessories,Nike,Cash on Delivery,35083,2.31,1.3,Mar
+2025-12-31,Delhi,East,Male,Mobile App,Electronics,Dell,Card,11055,4.82,2.6,Dec
+2026-02-05,West Bengal,East,Male,Website,Fashion,Dell,Cash on Delivery,24284,7.99,3.1,Feb
+2026-03-05,Gujarat,West,Male,Mobile App,Electronics,Samsung,UPI,42625,4.31,3.5,Mar
+2026-02-09,Tamil Nadu,South,Male,Mobile App,Fashion,HP,Net Banking,24026,5.96,2.6,Feb
+2026-01-04,West Bengal,North,Female,Mobile App,Electronics,Apple,UPI,22889,7.49,4.5,Jan
+2025-10-17,Gujarat,South,Female,Website,Electronics,Boat,Cash on Delivery,23031,5.34,3.3,Oct
+2025-12-21,Uttar Pradesh,North,Male,Website,Fashion,Boat,Cash on Delivery,20807,2.6,4.5,Dec
+2025-12-16,Uttar Pradesh,East,Female,Website,Accessories,HP,Net Banking,11267,4.54,3.9,Dec
+2025-12-24,Tamil Nadu,West,Male,Website,Accessories,Boat,Card,21667,6.0,2.3,Dec
+2025-12-29,Karnataka,West,Male,Mobile App,Fashion,Boat,Cash on Delivery,21583,2.32,3.4,Dec
+2026-01-01,Gujarat,West,Male,Mobile App,Fashion,Boat,Card,48446,7.63,4.5,Jan
+2026-02-10,West Bengal,East,Female,Mobile App,Electronics,Samsung,Card,15819,2.28,4.0,Feb
+2026-03-12,Gujarat,West,Male,Mobile App,Electronics,Boat,UPI,35719,7.81,2.9,Mar
+2025-11-23,Maharashtra,East,Female,Mobile App,Accessories,HP,Card,2756,5.62,4.3,Nov
+2026-02-10,Karnataka,East,Male,Mobile App,Electronics,Sony,Net Banking,38917,6.72,3.7,Feb
+2025-12-26,Gujarat,East,Female,Mobile App,Fashion,Apple,Cash on Delivery,22272,6.05,4.5,Dec
+2026-01-30,West Bengal,East,Female,Website,Electronics,Boat,Card,2722,6.45,3.4,Jan
+2026-03-24,Gujarat,West,Female,Website,Electronics,Lenovo,Cash on Delivery,11125,4.75,1.5,Mar
+2026-01-07,Delhi,West,Female,Mobile App,Electronics,Dell,Cash on Delivery,35559,4.42,3.4,Jan
+2025-12-03,Gujarat,West,Male,Website,Electronics,Boat,Card,15033,6.81,4.3,Dec
+2025-11-30,Maharashtra,North,Female,Mobile App,Electronics,Nike,Cash on Delivery,32535,3.47,2.6,Nov
+2026-01-05,Delhi,West,Female,Mobile App,Fashion,Sony,Net Banking,41342,5.39,4.3,Jan
+2025-11-12,Gujarat,South,Male,Mobile App,Fashion,HP,Card,20432,4.32,4.5,Nov
+2026-02-13,Uttar Pradesh,West,Female,Mobile App,Electronics,Sony,Net Banking,5860,6.02,4.8,Feb
+2026-02-28,Uttar Pradesh,West,Female,Mobile App,Electronics,HP,Card,11559,2.53,2.1,Feb
+2026-03-03,Tamil Nadu,West,Male,Mobile App,Fashion,Sony,Card,45821,3.61,2.9,Mar
+2026-01-06,Delhi,East,Female,Website,Accessories,Sony,Card,3841,2.01,1.8,Jan
+2026-02-20,West Bengal,North,Female,Mobile App,Electronics,Lenovo,UPI,43455,3.83,1.7,Feb
+2026-01-06,Maharashtra,East,Male,Mobile App,Accessories,Apple,UPI,29401,5.67,4.9,Jan
+2026-01-03,Karnataka,East,Male,Website,Fashion,Dell,UPI,22326,4.82,1.7,Jan
+2025-12-26,Uttar Pradesh,West,Female,Website,Fashion,Dell,Cash on Delivery,11726,4.61,3.6,Dec
+2026-02-19,Uttar Pradesh,South,Female,Website,Accessories,Apple,Card,33946,2.32,3.7,Feb
+2026-03-25,Uttar Pradesh,South,Female,Mobile App,Fashion,Dell,Net Banking,27001,7.45,2.4,Mar
+2026-02-14,Delhi,South,Female,Mobile App,Accessories,Nike,Net Banking,37568,7.71,4.6,Feb
+2025-12-24,Maharashtra,East,Male,Website,Accessories,HP,UPI,37467,3.62,4.6,Dec
+2025-10-28,Karnataka,South,Male,Website,Accessories,Boat,UPI,40873,5.22,2.8,Oct
+2025-10-24,Uttar Pradesh,West,Male,Website,Fashion,Lenovo,Cash on Delivery,27326,6.32,4.5,Oct
+2026-02-02,Delhi,South,Male,Website,Fashion,Dell,Card,31623,6.29,2.6,Feb
+2026-01-29,Maharashtra,East,Male,Website,Electronics,Dell,UPI,11183,2.06,4.9,Jan
+2026-02-03,Karnataka,North,Male,Website,Electronics,Sony,Card,14847,2.59,3.6,Feb
+2026-02-03,Gujarat,West,Male,Website,Electronics,Apple,UPI,8564,6.19,3.5,Feb
+2025-12-16,Delhi,South,Male,Mobile App,Electronics,Boat,Card,32427,2.69,4.3,Dec
+2026-01-01,Tamil Nadu,South,Female,Website,Accessories,Dell,UPI,48538,3.42,1.4,Jan
+2025-12-07,Uttar Pradesh,North,Male,Mobile App,Fashion,Dell,Cash on Delivery,10513,6.55,4.9,Dec
+2026-02-10,Maharashtra,South,Male,Website,Accessories,Nike,UPI,45326,5.32,4.7,Feb
+2025-10-02,Tamil Nadu,East,Male,Mobile App,Electronics,HP,Net Banking,15252,5.06,3.9,Oct
+2026-02-04,Gujarat,North,Male,Mobile App,Accessories,HP,Cash on Delivery,9570,2.89,5.0,Feb
+2025-12-13,Karnataka,South,Female,Website,Accessories,HP,Card,32083,2.85,4.3,Dec
+2026-03-17,Maharashtra,South,Female,Mobile App,Accessories,Samsung,UPI,15627,6.75,4.8,Mar
+2025-11-09,Uttar Pradesh,South,Female,Mobile App,Accessories,Samsung,Cash on Delivery,14593,5.7,1.6,Nov
+2026-02-07,West Bengal,East,Female,Website,Fashion,Boat,Cash on Delivery,37125,4.67,4.7,Feb
+2026-01-02,Maharashtra,West,Male,Website,Fashion,Nike,Net Banking,7325,2.12,4.7,Jan
+2025-12-12,Delhi,North,Male,Website,Fashion,Apple,Net Banking,41619,2.93,4.6,Dec
+2025-10-05,Karnataka,South,Female,Website,Fashion,Boat,Card,25402,4.43,3.6,Oct
+2025-11-23,Tamil Nadu,West,Female,Website,Accessories,Lenovo,Net Banking,3342,6.34,4.4,Nov
+2025-11-18,Karnataka,West,Female,Website,Fashion,Boat,UPI,19285,3.63,1.5,Nov
+2026-01-06,Uttar Pradesh,West,Male,Mobile App,Fashion,Samsung,Card,9107,2.52,4.5,Jan
+2025-11-15,West Bengal,South,Female,Website,Accessories,Lenovo,Net Banking,2426,5.66,1.8,Nov
+2026-01-08,Delhi,South,Female,Mobile App,Fashion,Nike,Card,1550,3.64,3.4,Jan
+2025-10-18,Karnataka,West,Female,Mobile App,Electronics,Nike,Card,18680,5.67,1.9,Oct
+2025-10-21,Uttar Pradesh,West,Male,Website,Electronics,Samsung,Cash on Delivery,47438,7.99,4.6,Oct
+2026-02-22,Karnataka,West,Female,Mobile App,Electronics,Sony,Cash on Delivery,17669,2.34,2.2,Feb
+2026-01-13,Maharashtra,South,Male,Mobile App,Electronics,Sony,Net Banking,47665,5.99,4.0,Jan
+2026-02-02,West Bengal,South,Male,Mobile App,Electronics,Dell,UPI,43150,6.89,3.7,Feb
+2026-03-23,Uttar Pradesh,East,Female,Website,Fashion,Sony,UPI,12824,7.31,2.4,Mar
+2025-12-04,Delhi,North,Female,Mobile App,Accessories,Lenovo,Net Banking,28845,5.52,1.4,Dec
+2026-03-26,Tamil Nadu,West,Male,Website,Accessories,Nike,Cash on Delivery,21813,7.28,4.9,Mar
+2026-02-26,Gujarat,South,Male,Mobile App,Accessories,HP,Cash on Delivery,8152,2.7,1.5,Feb
+2026-02-18,West Bengal,East,Female,Mobile App,Electronics,Boat,Card,47168,5.77,1.1,Feb
+2026-02-19,Tamil Nadu,North,Female,Mobile App,Accessories,Nike,UPI,27479,7.34,4.3,Feb
+2026-02-02,Tamil Nadu,West,Male,Website,Fashion,Apple,UPI,20671,6.0,1.5,Feb
+2025-10-23,Gujarat,East,Female,Mobile App,Electronics,Samsung,Card,11581,3.39,3.3,Oct
+2026-03-13,West Bengal,West,Male,Website,Electronics,HP,UPI,48610,4.14,2.6,Mar
+2025-11-12,Karnataka,North,Female,Website,Electronics,Sony,UPI,3187,6.41,4.4,Nov
+2025-11-19,Gujarat,West,Female,Mobile App,Fashion,Dell,Card,3910,3.01,1.3,Nov
+2026-03-15,West Bengal,East,Female,Mobile App,Accessories,Apple,UPI,32713,3.22,3.8,Mar
+2025-10-27,Tamil Nadu,South,Male,Website,Accessories,Sony,Cash on Delivery,49342,2.28,2.3,Oct
+2026-03-17,Delhi,North,Female,Website,Fashion,Nike,Net Banking,27458,5.3,1.6,Mar
+2026-03-08,West Bengal,East,Male,Website,Accessories,Dell,Cash on Delivery,20009,6.12,2.1,Mar
+2026-03-22,Gujarat,West,Male,Mobile App,Accessories,Lenovo,UPI,5419,3.26,2.4,Mar
+2026-03-26,Gujarat,West,Male,Website,Fashion,Dell,Card,28281,2.56,3.9,Mar
+2025-10-28,Maharashtra,South,Female,Website,Electronics,Apple,Net Banking,32260,4.52,3.2,Oct
+2026-01-05,Karnataka,North,Female,Mobile App,Accessories,Apple,Card,45784,5.33,2.5,Jan
+2026-01-17,Maharashtra,East,Male,Website,Fashion,Dell,Net Banking,26372,7.61,4.8,Jan
+2025-10-10,Delhi,West,Female,Website,Accessories,HP,Net Banking,28769,2.03,4.6,Oct
+2026-03-22,Tamil Nadu,North,Male,Mobile App,Fashion,Apple,Card,22961,3.05,1.9,Mar
+2025-10-28,Uttar Pradesh,North,Male,Website,Accessories,Lenovo,Net Banking,47143,6.57,1.8,Oct
+2026-03-01,Gujarat,East,Male,Website,Accessories,Apple,UPI,28146,2.29,2.6,Mar
+2026-03-26,Tamil Nadu,East,Female,Website,Electronics,Lenovo,Net Banking,41250,2.04,1.3,Mar
+2026-02-10,Maharashtra,South,Male,Mobile App,Electronics,Apple,Card,12664,4.42,3.2,Feb
+2026-03-18,Delhi,South,Male,Website,Electronics,Apple,UPI,16368,2.26,2.0,Mar
+2026-02-14,Delhi,South,Male,Mobile App,Accessories,Apple,Net Banking,10594,7.27,4.4,Feb
+2026-03-29,West Bengal,North,Male,Website,Fashion,Sony,UPI,13684,2.41,2.1,Mar
+2026-01-30,Gujarat,South,Female,Mobile App,Fashion,Dell,Card,15725,3.53,2.9,Jan
+2026-01-12,Maharashtra,North,Female,Website,Accessories,Nike,Cash on Delivery,3741,5.19,4.6,Jan
+2025-11-30,Tamil Nadu,West,Male,Website,Electronics,Sony,Card,33662,6.72,4.8,Nov
+2026-03-12,Gujarat,North,Female,Website,Accessories,Lenovo,Card,49427,6.35,1.8,Mar
+2026-02-18,Uttar Pradesh,West,Male,Mobile App,Electronics,Samsung,Card,42178,4.64,3.7,Feb
+2026-02-03,Tamil Nadu,South,Female,Website,Accessories,Nike,Cash on Delivery,43151,3.1,2.0,Feb
+2026-02-17,Tamil Nadu,North,Female,Website,Electronics,Boat,Net Banking,20426,6.9,1.9,Feb
+2025-12-02,Gujarat,North,Male,Website,Fashion,Samsung,Net Banking,20803,4.76,2.2,Dec
+2026-03-19,Uttar Pradesh,South,Female,Mobile App,Accessories,Nike,Net Banking,23094,6.79,3.6,Mar
+2025-11-11,West Bengal,South,Male,Mobile App,Accessories,Samsung,Card,27759,4.61,3.8,Nov
+2026-01-24,Tamil Nadu,North,Female,Website,Fashion,Samsung,Net Banking,28464,6.73,3.5,Jan
+2025-11-08,West Bengal,South,Male,Website,Accessories,HP,Cash on Delivery,38772,5.31,3.2,Nov
+2026-03-16,Delhi,West,Male,Mobile App,Fashion,Lenovo,Card,1940,6.4,1.7,Mar
+2025-12-19,Karnataka,West,Male,Website,Accessories,Nike,Card,29886,5.43,4.7,Dec
+2025-10-22,Maharashtra,South,Male,Mobile App,Fashion,Sony,Card,13867,5.57,4.1,Oct
+2025-10-23,Maharashtra,East,Female,Mobile App,Accessories,Samsung,UPI,34867,5.1,1.4,Oct
+2026-03-01,Tamil Nadu,South,Female,Mobile App,Accessories,Lenovo,Card,11487,7.39,1.3,Mar
+2025-10-29,West Bengal,North,Male,Website,Electronics,Apple,UPI,36860,3.57,4.9,Oct
+2026-03-11,Uttar Pradesh,North,Male,Website,Fashion,Boat,Card,5463,4.82,2.3,Mar
+2026-02-04,West Bengal,East,Male,Mobile App,Fashion,Boat,Card,36209,4.59,4.9,Feb
+2026-03-11,Karnataka,South,Male,Mobile App,Electronics,Sony,Card,3018,2.66,2.2,Mar
+2026-01-14,Uttar Pradesh,West,Male,Mobile App,Fashion,Sony,Card,1490,3.32,2.1,Jan
+2026-01-09,Delhi,North,Female,Mobile App,Electronics,Apple,UPI,37132,6.76,3.4,Jan
+2026-01-29,Tamil Nadu,West,Female,Mobile App,Accessories,Lenovo,Net Banking,25572,2.55,1.6,Jan
+2025-10-06,Gujarat,East,Female,Mobile App,Accessories,Samsung,Cash on Delivery,1438,4.96,1.9,Oct
+2026-03-05,West Bengal,South,Male,Mobile App,Electronics,Lenovo,Card,10584,6.46,2.2,Mar
+2026-01-05,Gujarat,North,Female,Mobile App,Accessories,Lenovo,Net Banking,14678,6.99,1.4,Jan
+2026-03-21,Tamil Nadu,South,Female,Mobile App,Fashion,Boat,Net Banking,28809,3.79,1.1,Mar
+2025-11-05,Tamil Nadu,West,Male,Website,Accessories,Lenovo,Cash on Delivery,47583,4.72,2.9,Nov
+2025-11-28,Uttar Pradesh,North,Female,Mobile App,Electronics,HP,Cash on Delivery,32633,3.38,4.0,Nov
+2026-03-03,Tamil Nadu,North,Female,Website,Electronics,Apple,Cash on Delivery,4796,5.83,1.7,Mar
+2026-02-16,Delhi,East,Male,Website,Electronics,Nike,Net Banking,15505,5.85,2.5,Feb
+2026-01-01,Gujarat,West,Female,Website,Fashion,Dell,UPI,970,3.81,2.0,Jan
+2025-12-19,Tamil Nadu,North,Female,Website,Fashion,Dell,Net Banking,845,2.77,4.5,Dec
+2025-12-10,Tamil Nadu,East,Female,Mobile App,Accessories,Nike,Cash on Delivery,39234,7.25,2.0,Dec
+2025-11-02,Karnataka,North,Male,Mobile App,Fashion,Nike,Card,13106,3.49,4.8,Nov
+2025-10-28,Karnataka,South,Female,Mobile App,Accessories,Sony,Card,46347,7.55,1.7,Oct
+2025-11-29,Maharashtra,South,Male,Website,Accessories,Lenovo,Cash on Delivery,15999,2.54,3.5,Nov
+2026-01-09,Uttar Pradesh,West,Female,Mobile App,Electronics,Boat,Cash on Delivery,7559,4.63,4.6,Jan
+2025-11-06,Maharashtra,North,Male,Mobile App,Electronics,Nike,Cash on Delivery,41297,6.09,2.7,Nov
+2026-03-09,Karnataka,East,Female,Mobile App,Electronics,Boat,Net Banking,20613,5.14,2.3,Mar
+2025-11-25,Maharashtra,West,Female,Mobile App,Fashion,Sony,Card,12806,7.41,3.4,Nov
+2025-12-20,Uttar Pradesh,South,Female,Website,Fashion,Boat,UPI,22416,5.62,3.5,Dec
+2025-10-27,Maharashtra,East,Male,Website,Fashion,Lenovo,Card,12165,4.73,2.2,Oct
+2025-10-25,Tamil Nadu,West,Female,Website,Accessories,Boat,UPI,38289,4.9,2.8,Oct
+2026-01-24,Maharashtra,West,Male,Mobile App,Accessories,Boat,Net Banking,22133,3.64,3.6,Jan
+2026-01-05,Tamil Nadu,North,Male,Website,Electronics,Sony,Card,24004,7.21,2.5,Jan
+2025-12-05,Karnataka,West,Male,Mobile App,Fashion,Samsung,UPI,23020,5.38,4.4,Dec
+2025-12-02,Tamil Nadu,East,Female,Mobile App,Fashion,Samsung,Card,14532,6.01,3.5,Dec
+2026-02-20,Maharashtra,South,Male,Mobile App,Electronics,Dell,UPI,20118,3.45,1.9,Feb
+2026-02-12,Maharashtra,North,Female,Mobile App,Electronics,Sony,Cash on Delivery,10183,7.18,2.7,Feb
+2026-02-25,Uttar Pradesh,West,Male,Mobile App,Accessories,Dell,Card,16654,4.84,3.9,Feb
+2026-02-25,Uttar Pradesh,West,Female,Website,Fashion,Nike,UPI,31671,5.86,2.6,Feb
+2025-12-21,Maharashtra,West,Male,Website,Accessories,Sony,UPI,5423,4.6,3.5,Dec
+2025-12-15,Maharashtra,West,Male,Mobile App,Fashion,Apple,UPI,28937,7.19,2.8,Dec
+2025-10-12,Gujarat,East,Male,Website,Accessories,Lenovo,Net Banking,27768,6.44,3.5,Oct
+2025-10-19,Gujarat,North,Female,Website,Accessories,Boat,Cash on Delivery,34525,2.34,4.1,Oct
+2026-01-06,Karnataka,South,Female,Mobile App,Accessories,Boat,Card,3573,3.31,4.3,Jan
+2026-01-09,Delhi,West,Male,Website,Electronics,Boat,Cash on Delivery,34449,2.8,3.0,Jan
+2025-11-30,Gujarat,East,Male,Mobile App,Electronics,Dell,Card,20646,7.88,4.5,Nov
+2025-11-04,Delhi,East,Male,Mobile App,Electronics,HP,Net Banking,48174,3.65,2.5,Nov
+2026-01-27,Gujarat,North,Male,Website,Accessories,HP,Net Banking,26125,3.58,4.0,Jan
+2025-12-14,Maharashtra,West,Male,Mobile App,Fashion,Sony,UPI,6335,7.54,1.8,Dec
+2026-03-09,Maharashtra,East,Female,Website,Electronics,Dell,Card,31265,4.81,1.3,Mar
+2026-01-25,Gujarat,West,Female,Website,Electronics,Sony,UPI,25100,3.16,4.0,Jan
+2026-03-21,Tamil Nadu,West,Male,Mobile App,Accessories,HP,UPI,11508,2.2,3.1,Mar
+2025-10-20,Uttar Pradesh,North,Female,Mobile App,Accessories,Nike,Cash on Delivery,7852,7.71,1.4,Oct
+2025-10-30,Maharashtra,West,Male,Website,Electronics,Lenovo,Card,15678,7.85,3.9,Oct
+2026-01-22,Gujarat,North,Male,Mobile App,Fashion,Dell,Net Banking,20514,7.6,2.6,Jan
+2026-03-18,Tamil Nadu,East,Male,Website,Accessories,Boat,Net Banking,24515,2.91,3.7,Mar
+2026-03-02,West Bengal,West,Male,Website,Fashion,Dell,Card,17366,3.55,3.5,Mar
+2025-12-23,Maharashtra,South,Female,Website,Fashion,Samsung,Net Banking,12528,4.54,4.0,Dec
+2026-01-07,Karnataka,West,Male,Mobile App,Electronics,Samsung,Cash on Delivery,14718,2.07,3.4,Jan
+2026-02-07,Tamil Nadu,South,Female,Website,Fashion,Boat,Cash on Delivery,13795,6.66,2.5,Feb
+2025-10-17,Maharashtra,West,Male,Website,Electronics,Sony,Card,9324,4.42,2.6,Oct
+2026-01-13,Gujarat,West,Female,Mobile App,Accessories,Lenovo,Cash on Delivery,41027,3.09,1.2,Jan
+2025-11-11,Karnataka,East,Female,Mobile App,Electronics,Nike,Net Banking,17569,5.11,3.6,Nov
+2025-12-11,West Bengal,East,Male,Website,Electronics,Apple,Cash on Delivery,5502,4.18,4.2,Dec
+2026-01-01,Delhi,East,Male,Mobile App,Electronics,Apple,Card,24287,4.52,4.6,Jan
+2025-12-04,Uttar Pradesh,West,Female,Mobile App,Electronics,Dell,UPI,19160,4.11,3.7,Dec
+2026-03-11,Karnataka,East,Male,Mobile App,Electronics,Boat,Net Banking,18206,2.41,3.8,Mar
+2025-11-29,Tamil Nadu,West,Female,Mobile App,Accessories,Nike,Net Banking,30658,3.39,4.2,Nov
+2025-11-29,Gujarat,West,Female,Website,Fashion,Dell,Card,44901,3.0,3.7,Nov
+2026-03-23,West Bengal,West,Male,Website,Accessories,Lenovo,Net Banking,43857,4.87,2.8,Mar
+2026-01-19,Uttar Pradesh,East,Female,Website,Fashion,Apple,Net Banking,18226,2.75,4.9,Jan
+2025-11-01,Gujarat,South,Female,Mobile App,Electronics,Lenovo,UPI,49203,7.9,4.7,Nov
+2025-11-03,Maharashtra,East,Female,Mobile App,Fashion,Nike,UPI,48092,4.06,2.6,Nov
+2025-12-01,Uttar Pradesh,South,Male,Mobile App,Electronics,Sony,Net Banking,22747,2.75,4.7,Dec
+2026-03-01,Gujarat,North,Male,Website,Accessories,Nike,Card,35623,5.47,3.1,Mar
+2026-03-07,Karnataka,West,Male,Website,Accessories,HP,Cash on Delivery,8086,5.63,4.6,Mar
+2026-01-31,Gujarat,West,Female,Website,Electronics,Nike,Card,34376,7.84,3.0,Jan
+2026-03-24,Gujarat,South,Male,Website,Electronics,Samsung,Net Banking,48245,2.59,4.4,Mar
+2025-12-13,Maharashtra,East,Female,Website,Electronics,Boat,Net Banking,36372,7.67,2.5,Dec
+2025-12-26,Karnataka,West,Male,Mobile App,Accessories,Lenovo,Card,45354,6.78,4.4,Dec
+2025-11-30,Karnataka,East,Male,Website,Fashion,Boat,UPI,27078,2.13,1.6,Nov
+2026-02-18,Delhi,North,Female,Mobile App,Fashion,Samsung,Net Banking,32176,5.82,3.1,Feb
+2025-12-05,West Bengal,West,Female,Mobile App,Electronics,Apple,Card,11104,6.25,4.0,Dec
+2026-01-03,Gujarat,North,Female,Mobile App,Electronics,Lenovo,Card,1123,4.2,3.0,Jan
+2026-03-02,Delhi,West,Female,Mobile App,Fashion,Nike,Net Banking,47631,5.86,2.8,Mar
+2026-03-21,West Bengal,East,Female,Website,Electronics,Nike,UPI,24292,2.66,1.0,Mar
+2026-03-18,Tamil Nadu,North,Male,Website,Electronics,Nike,Card,36512,4.72,1.8,Mar
+2026-01-20,West Bengal,East,Female,Website,Accessories,Boat,Card,22920,2.84,4.3,Jan
+2026-01-07,Tamil Nadu,West,Female,Website,Fashion,Dell,Cash on Delivery,26804,5.47,2.4,Jan
+2026-01-27,Delhi,West,Male,Website,Accessories,HP,Cash on Delivery,28804,4.89,3.6,Jan
+2026-03-10,West Bengal,South,Female,Mobile App,Fashion,Dell,Net Banking,20000,4.88,3.2,Mar
+2025-10-13,West Bengal,West,Male,Website,Electronics,Sony,UPI,29347,6.13,2.3,Oct
+2025-10-31,Uttar Pradesh,East,Male,Website,Fashion,Nike,Cash on Delivery,10034,4.77,4.7,Oct
+2026-03-27,West Bengal,East,Female,Mobile App,Accessories,Boat,Net Banking,18200,5.53,5.0,Mar
+2025-12-10,West Bengal,South,Female,Mobile App,Accessories,Samsung,Net Banking,13223,7.71,3.4,Dec
+2026-03-01,Tamil Nadu,North,Male,Mobile App,Electronics,HP,UPI,11564,4.75,2.8,Mar
+2025-10-07,Gujarat,South,Male,Mobile App,Fashion,Lenovo,Net Banking,12357,7.81,4.5,Oct
+2026-01-01,Delhi,West,Male,Mobile App,Fashion,Nike,UPI,12516,7.39,3.9,Jan
+2025-12-31,Maharashtra,North,Female,Website,Fashion,HP,Card,15282,7.28,1.7,Dec
+2026-02-06,Uttar Pradesh,South,Female,Mobile App,Fashion,HP,Net Banking,42687,4.65,1.1,Feb
+2026-02-20,Gujarat,West,Male,Website,Accessories,HP,Cash on Delivery,42464,6.34,4.7,Feb
+2026-02-13,Tamil Nadu,North,Male,Mobile App,Accessories,Dell,Cash on Delivery,47063,7.44,1.7,Feb
+2026-01-12,Delhi,East,Male,Mobile App,Fashion,HP,Net Banking,20075,4.67,3.8,Jan
+2026-03-07,Delhi,West,Female,Mobile App,Accessories,Samsung,Card,3312,6.6,4.2,Mar
+2026-01-03,West Bengal,East,Female,Mobile App,Accessories,Apple,Card,34577,4.3,3.9,Jan
+2025-11-04,Delhi,South,Female,Website,Electronics,Dell,Net Banking,38642,4.09,1.9,Nov
+2026-01-11,Maharashtra,North,Male,Website,Fashion,Nike,Card,15088,2.93,4.9,Jan
+2025-10-03,Maharashtra,South,Female,Website,Electronics,Boat,UPI,34004,2.17,2.6,Oct
+2025-11-02,Maharashtra,North,Male,Website,Fashion,Apple,Net Banking,38786,2.27,4.3,Nov
+2026-03-27,Delhi,East,Male,Website,Fashion,Samsung,Card,10699,4.92,2.1,Mar
+2026-02-09,Tamil Nadu,North,Male,Website,Fashion,HP,Net Banking,4732,5.05,4.5,Feb
+2026-01-10,West Bengal,East,Female,Mobile App,Fashion,Samsung,Net Banking,39188,3.03,3.1,Jan
+2025-10-28,Maharashtra,West,Female,Website,Electronics,Lenovo,Cash on Delivery,18034,5.94,2.4,Oct
+2025-10-16,Uttar Pradesh,West,Female,Mobile App,Fashion,Boat,Net Banking,15813,7.87,3.1,Oct
+2025-11-15,Tamil Nadu,West,Male,Mobile App,Accessories,Nike,Net Banking,10290,7.04,2.2,Nov
+2026-02-01,Tamil Nadu,West,Female,Website,Electronics,Sony,Card,7402,4.65,4.8,Feb
+2025-10-07,Uttar Pradesh,East,Female,Website,Fashion,Apple,Card,27124,2.9,2.3,Oct
+2025-11-04,Tamil Nadu,South,Male,Website,Electronics,Boat,Card,6598,6.38,2.6,Nov
+2025-10-11,Maharashtra,South,Male,Website,Fashion,Sony,Cash on Delivery,48353,6.22,3.8,Oct
+2026-03-11,Maharashtra,North,Female,Website,Electronics,Apple,Card,4478,5.58,3.9,Mar
+2026-01-02,Gujarat,East,Male,Website,Fashion,Dell,UPI,9321,3.44,2.6,Jan
+2025-10-25,Uttar Pradesh,North,Female,Website,Accessories,Dell,Net Banking,6846,2.8,3.8,Oct
+2025-12-26,Maharashtra,North,Female,Mobile App,Electronics,Sony,Card,41649,3.25,2.6,Dec
+2026-03-11,West Bengal,South,Female,Website,Fashion,HP,UPI,48878,4.82,3.4,Mar
+2025-11-05,Delhi,South,Male,Mobile App,Electronics,Sony,UPI,42530,7.82,1.3,Nov
+2025-11-30,West Bengal,West,Female,Mobile App,Electronics,Lenovo,Net Banking,21573,4.45,4.7,Nov
+2025-10-09,Tamil Nadu,East,Male,Website,Fashion,Lenovo,UPI,48514,4.75,4.7,Oct
+2025-10-25,Maharashtra,West,Male,Website,Fashion,Boat,UPI,25287,3.91,3.6,Oct
+2025-12-03,Maharashtra,North,Female,Website,Accessories,HP,Card,11037,7.81,1.9,Dec
+2026-01-28,Uttar Pradesh,South,Female,Website,Fashion,Dell,Cash on Delivery,20788,4.15,3.8,Jan
+2025-10-22,Tamil Nadu,North,Male,Website,Fashion,Samsung,Cash on Delivery,49680,3.57,4.2,Oct
+2025-10-31,Karnataka,East,Male,Website,Accessories,Samsung,Net Banking,18246,5.98,2.8,Oct
+2026-03-13,West Bengal,South,Male,Website,Accessories,Boat,Net Banking,49594,8.0,1.9,Mar
+2026-03-19,Karnataka,West,Female,Mobile App,Electronics,Apple,Card,40311,5.83,1.6,Mar
+2025-10-17,Maharashtra,North,Female,Mobile App,Accessories,Nike,UPI,16661,2.62,3.5,Oct
+2026-01-28,Maharashtra,East,Male,Website,Accessories,HP,Net Banking,10460,5.53,1.2,Jan
+2025-12-02,Tamil Nadu,South,Female,Website,Accessories,Lenovo,Cash on Delivery,12313,3.01,3.3,Dec
+2026-03-22,Uttar Pradesh,West,Male,Website,Accessories,Sony,UPI,24898,3.97,1.6,Mar
+2026-03-05,Maharashtra,North,Male,Mobile App,Fashion,Dell,Net Banking,11933,2.73,1.8,Mar
+2026-01-10,Maharashtra,East,Female,Website,Accessories,HP,UPI,4444,2.28,2.3,Jan
+2026-03-25,Tamil Nadu,North,Male,Website,Accessories,Apple,Net Banking,14200,3.64,3.8,Mar
+2025-11-03,Karnataka,East,Male,Mobile App,Electronics,Boat,UPI,26935,3.86,3.4,Nov
+2026-01-09,Tamil Nadu,South,Male,Website,Electronics,HP,Cash on Delivery,48368,6.51,2.7,Jan
+2025-11-27,Uttar Pradesh,East,Female,Website,Electronics,Sony,UPI,3457,5.72,1.1,Nov
+2026-02-17,Uttar Pradesh,East,Female,Mobile App,Accessories,Boat,Net Banking,16656,3.91,1.9,Feb
+2025-11-04,Tamil Nadu,West,Male,Mobile App,Electronics,Samsung,UPI,26295,5.8,3.1,Nov
+2025-12-23,Uttar Pradesh,South,Male,Website,Accessories,Samsung,UPI,6831,7.73,2.8,Dec
+2025-12-22,Karnataka,South,Male,Mobile App,Fashion,Nike,UPI,34209,5.78,1.2,Dec
+2025-12-19,Delhi,South,Female,Mobile App,Electronics,Nike,Cash on Delivery,21694,7.17,3.1,Dec
+2026-03-09,Karnataka,South,Female,Mobile App,Fashion,Boat,Card,22313,5.02,1.4,Mar
+2026-01-28,Gujarat,South,Female,Mobile App,Electronics,Dell,Card,9690,4.81,4.3,Jan
+2026-01-20,Gujarat,East,Female,Website,Accessories,HP,Card,45652,4.59,5.0,Jan
+2026-02-13,Maharashtra,West,Female,Mobile App,Accessories,Apple,Card,4655,6.93,1.4,Feb
+2026-03-11,Karnataka,South,Female,Mobile App,Fashion,Boat,Card,4994,4.21,3.3,Mar
+2025-12-17,Delhi,North,Male,Website,Electronics,Apple,Cash on Delivery,24815,5.43,1.7,Dec
+2025-12-28,Uttar Pradesh,South,Male,Mobile App,Accessories,Nike,Net Banking,15130,3.62,5.0,Dec
+2025-12-02,West Bengal,East,Male,Mobile App,Fashion,Dell,Net Banking,25851,3.34,3.0,Dec
+2026-03-11,Karnataka,West,Male,Website,Fashion,Samsung,Card,18660,6.47,2.5,Mar
+2025-10-18,Karnataka,East,Male,Mobile App,Fashion,Samsung,Card,11674,6.96,2.3,Oct
+2026-03-29,Delhi,North,Male,Mobile App,Fashion,Sony,UPI,26791,6.3,2.3,Mar
+2026-02-02,Maharashtra,South,Female,Mobile App,Fashion,Apple,Net Banking,48989,5.82,3.5,Feb
+2026-03-13,Maharashtra,North,Female,Mobile App,Accessories,HP,UPI,33966,4.4,1.4,Mar
+2025-12-06,Karnataka,West,Male,Mobile App,Electronics,Samsung,Cash on Delivery,8817,7.77,4.3,Dec
+2025-10-28,Maharashtra,South,Male,Mobile App,Accessories,Nike,Net Banking,31600,6.86,2.2,Oct
+2025-11-25,Tamil Nadu,East,Male,Website,Fashion,Apple,Cash on Delivery,28694,4.62,4.1,Nov
+2026-02-03,Karnataka,South,Male,Mobile App,Fashion,Nike,Net Banking,16224,3.93,4.5,Feb
+2026-03-09,West Bengal,West,Male,Mobile App,Electronics,Sony,Card,36028,6.92,1.8,Mar
+2025-12-13,Uttar Pradesh,East,Female,Mobile App,Fashion,HP,Card,19667,3.16,1.4,Dec
+2025-10-25,Maharashtra,West,Male,Mobile App,Accessories,Nike,Card,12987,6.98,3.7,Oct
+2026-01-23,West Bengal,North,Male,Website,Electronics,Lenovo,Net Banking,26264,2.95,2.3,Jan
+2026-01-14,Tamil Nadu,West,Male,Mobile App,Accessories,HP,Cash on Delivery,46102,6.32,4.6,Jan
+2025-10-09,Uttar Pradesh,North,Male,Website,Electronics,Apple,Cash on Delivery,20943,2.08,2.6,Oct
+2025-12-13,Gujarat,West,Female,Mobile App,Fashion,HP,Card,11784,5.06,3.1,Dec
+2026-03-28,West Bengal,North,Female,Mobile App,Electronics,Apple,UPI,25091,7.15,1.9,Mar
+2025-12-03,West Bengal,North,Female,Mobile App,Accessories,Dell,Cash on Delivery,31070,6.18,5.0,Dec
+2025-11-25,Tamil Nadu,West,Male,Mobile App,Fashion,HP,Net Banking,21501,7.56,5.0,Nov
+2025-12-13,West Bengal,East,Female,Mobile App,Electronics,Samsung,Net Banking,14629,3.17,2.5,Dec
+2025-11-29,Uttar Pradesh,North,Male,Website,Accessories,Sony,Net Banking,5354,4.22,4.5,Nov
+2025-12-15,West Bengal,East,Male,Mobile App,Accessories,Dell,Net Banking,41730,5.48,3.6,Dec
+2026-02-02,Gujarat,West,Male,Mobile App,Fashion,Nike,UPI,43414,3.97,4.5,Feb
+2025-11-26,West Bengal,South,Female,Mobile App,Accessories,Nike,UPI,16187,4.45,1.7,Nov
+2026-01-24,Delhi,East,Male,Mobile App,Accessories,Samsung,Net Banking,35579,2.42,4.6,Jan
+2025-11-21,Karnataka,West,Female,Website,Fashion,Sony,Card,48172,6.81,2.8,Nov
+2026-03-05,Maharashtra,North,Female,Website,Electronics,Sony,Net Banking,43398,5.85,1.2,Mar
+2026-03-21,Gujarat,North,Female,Mobile App,Fashion,Samsung,UPI,36624,3.79,1.0,Mar
+2026-01-31,Tamil Nadu,East,Male,Mobile App,Fashion,HP,Net Banking,45687,5.71,4.7,Jan
+2025-12-28,Delhi,South,Male,Mobile App,Electronics,Dell,Net Banking,46614,6.31,4.1,Dec
+2025-10-10,Tamil Nadu,North,Female,Website,Accessories,Apple,Net Banking,10665,3.9,4.6,Oct
+2025-12-10,Delhi,North,Male,Mobile App,Accessories,Lenovo,Card,37676,2.51,2.0,Dec
+2026-03-25,Uttar Pradesh,South,Male,Mobile App,Fashion,Apple,UPI,6190,3.94,1.1,Mar
+2026-03-02,Tamil Nadu,West,Female,Website,Fashion,Boat,Net Banking,10448,2.89,4.3,Mar
+2025-12-02,Uttar Pradesh,West,Female,Mobile App,Accessories,Lenovo,Card,26733,3.95,4.4,Dec
+2026-01-09,Delhi,East,Male,Website,Accessories,Dell,Net Banking,7402,5.44,2.2,Jan
+2025-10-05,Tamil Nadu,North,Female,Website,Accessories,HP,Cash on Delivery,27027,4.53,1.2,Oct
+2025-10-11,Tamil Nadu,East,Female,Mobile App,Fashion,Boat,Net Banking,16844,6.9,5.0,Oct
+2025-10-26,Maharashtra,East,Male,Website,Electronics,Apple,Card,10464,7.36,4.9,Oct
+2026-01-14,Maharashtra,North,Female,Mobile App,Electronics,Dell,UPI,23002,2.17,3.5,Jan
+2025-11-20,Tamil Nadu,North,Female,Mobile App,Fashion,Boat,Net Banking,14437,2.96,1.6,Nov
+2025-10-04,Tamil Nadu,South,Male,Mobile App,Electronics,Apple,Card,29926,2.38,3.4,Oct
+2026-01-20,Karnataka,North,Male,Website,Fashion,Nike,UPI,45138,2.51,1.9,Jan
+2025-12-19,Gujarat,West,Male,Mobile App,Electronics,Dell,Cash on Delivery,45783,5.2,3.6,Dec
+2025-12-28,Gujarat,East,Male,Mobile App,Fashion,HP,Net Banking,27748,5.93,5.0,Dec
+2025-10-20,West Bengal,North,Female,Mobile App,Electronics,Samsung,UPI,26253,7.58,2.9,Oct
+2025-11-14,Tamil Nadu,North,Female,Mobile App,Accessories,HP,UPI,19042,6.77,4.3,Nov
+2025-11-17,Karnataka,West,Female,Website,Fashion,Sony,Cash on Delivery,23443,7.71,2.5,Nov
+2026-03-25,Uttar Pradesh,South,Male,Mobile App,Electronics,Samsung,Net Banking,24952,4.26,3.5,Mar
+2026-03-03,Tamil Nadu,East,Male,Mobile App,Accessories,Samsung,Cash on Delivery,14533,6.31,1.6,Mar
+2025-12-30,Uttar Pradesh,South,Male,Website,Electronics,Samsung,Cash on Delivery,49488,3.22,2.2,Dec
+2025-11-08,Karnataka,West,Male,Mobile App,Electronics,Dell,UPI,38584,2.61,1.1,Nov
+2026-02-09,Delhi,West,Female,Website,Accessories,Nike,Card,24472,5.59,3.3,Feb
+2026-03-03,Karnataka,North,Male,Mobile App,Fashion,Dell,Card,49535,7.18,3.2,Mar
+2025-12-18,Tamil Nadu,West,Female,Website,Electronics,Apple,Net Banking,35843,5.08,1.9,Dec
+2026-02-18,Tamil Nadu,West,Female,Mobile App,Accessories,Sony,Cash on Delivery,37487,2.17,1.7,Feb
+2026-02-23,Delhi,South,Male,Mobile App,Accessories,Samsung,Cash on Delivery,9369,5.09,3.0,Feb
+2025-11-04,West Bengal,North,Male,Mobile App,Fashion,Sony,Card,16237,7.96,3.1,Nov
+2026-01-27,Tamil Nadu,South,Female,Website,Electronics,Boat,UPI,40136,6.35,4.1,Jan
+2025-12-22,Uttar Pradesh,North,Male,Website,Accessories,Apple,Card,11934,2.95,1.6,Dec
+2025-11-05,Delhi,West,Female,Website,Accessories,HP,UPI,42562,5.84,4.8,Nov
+2026-03-22,Uttar Pradesh,East,Male,Mobile App,Electronics,HP,Card,13879,4.99,1.3,Mar
+2026-01-23,Gujarat,South,Male,Mobile App,Accessories,Apple,Card,43965,6.28,2.0,Jan
+2025-12-22,Karnataka,East,Female,Mobile App,Fashion,Sony,UPI,20709,3.21,4.7,Dec
+2025-10-18,Tamil Nadu,South,Male,Website,Electronics,Sony,Net Banking,47309,6.77,2.5,Oct
+2026-01-09,Karnataka,East,Female,Website,Fashion,Lenovo,Net Banking,34101,5.01,2.0,Jan
+2025-10-01,Tamil Nadu,North,Female,Website,Accessories,HP,UPI,12348,6.36,3.4,Oct
+2025-10-11,West Bengal,West,Male,Website,Accessories,HP,UPI,23200,7.0,1.1,Oct
+2025-11-18,Uttar Pradesh,North,Male,Website,Fashion,Apple,Cash on Delivery,13567,2.78,2.7,Nov
+2025-10-30,Delhi,East,Female,Mobile App,Fashion,Sony,Card,24692,7.45,5.0,Oct
+2025-12-25,Gujarat,South,Male,Website,Electronics,Dell,Cash on Delivery,25247,6.68,2.4,Dec
+2026-03-18,Uttar Pradesh,South,Female,Mobile App,Fashion,Samsung,Card,28055,3.75,4.5,Mar
+2025-12-28,Tamil Nadu,West,Male,Website,Fashion,Boat,Net Banking,22391,3.97,4.2,Dec
+2026-02-26,Tamil Nadu,South,Female,Website,Electronics,Samsung,UPI,20250,4.09,2.6,Feb
+2025-10-22,Maharashtra,South,Female,Mobile App,Fashion,Boat,Cash on Delivery,37240,4.77,2.8,Oct
+2026-01-22,Uttar Pradesh,East,Male,Website,Fashion,Dell,Net Banking,10892,6.16,1.5,Jan
+2025-11-09,Delhi,East,Female,Website,Electronics,Boat,Net Banking,43223,4.53,3.2,Nov
+2025-12-21,Maharashtra,West,Female,Website,Fashion,Boat,UPI,24282,2.76,2.2,Dec
+2026-02-12,Delhi,South,Male,Mobile App,Electronics,Nike,Cash on Delivery,30589,7.88,2.7,Feb
+2026-03-29,Delhi,South,Male,Website,Fashion,Apple,Net Banking,27036,3.31,1.8,Mar
+2025-10-26,West Bengal,West,Female,Website,Accessories,Sony,Net Banking,5498,4.38,4.8,Oct
+2025-10-13,Tamil Nadu,North,Female,Mobile App,Fashion,Sony,Net Banking,2352,6.6,2.0,Oct
+2025-10-14,Delhi,East,Female,Mobile App,Electronics,HP,Card,8176,2.9,1.1,Oct
+2026-02-08,Gujarat,West,Male,Website,Electronics,Apple,Cash on Delivery,7416,7.69,2.4,Feb
+2026-02-24,Karnataka,East,Male,Website,Accessories,Apple,UPI,28759,4.73,4.3,Feb
+2025-12-15,Karnataka,West,Male,Website,Accessories,Nike,Net Banking,34170,4.91,4.2,Dec
+2025-11-02,Karnataka,East,Female,Website,Fashion,Lenovo,Net Banking,2868,4.47,1.9,Nov
+2026-03-25,Karnataka,East,Male,Mobile App,Accessories,Apple,UPI,27936,6.36,4.9,Mar
+2025-11-03,Delhi,East,Male,Website,Fashion,HP,Cash on Delivery,15457,2.8,4.5,Nov
+2026-02-08,Uttar Pradesh,North,Female,Mobile App,Fashion,Nike,UPI,42465,7.36,1.2,Feb
+2026-02-25,West Bengal,East,Male,Mobile App,Electronics,Apple,Cash on Delivery,40514,7.09,3.5,Feb
+2025-10-08,Maharashtra,East,Female,Website,Accessories,Boat,UPI,18416,3.1,1.9,Oct
+2026-02-15,West Bengal,West,Male,Website,Electronics,Apple,UPI,48772,5.57,1.1,Feb
+2026-01-06,Karnataka,South,Female,Mobile App,Electronics,Nike,Net Banking,12914,3.79,1.7,Jan
+2025-12-24,Delhi,West,Female,Mobile App,Electronics,Boat,UPI,42064,3.05,4.5,Dec
+2026-03-23,Tamil Nadu,South,Female,Website,Fashion,Samsung,UPI,41796,6.14,5.0,Mar
+2026-03-18,Gujarat,West,Female,Website,Electronics,Dell,UPI,1871,2.08,3.5,Mar
+2026-01-19,West Bengal,South,Female,Mobile App,Fashion,Boat,Net Banking,13220,2.34,1.6,Jan
+2026-02-21,Karnataka,East,Female,Website,Fashion,Samsung,Net Banking,40244,5.49,4.8,Feb
+2025-10-10,Tamil Nadu,South,Female,Website,Electronics,Nike,Card,46990,2.88,4.6,Oct
+2025-12-15,Karnataka,South,Male,Mobile App,Electronics,Dell,UPI,38895,3.64,4.6,Dec
+2026-01-13,Gujarat,South,Female,Website,Fashion,Samsung,Net Banking,28107,7.39,3.5,Jan
+2025-11-22,Delhi,North,Female,Mobile App,Electronics,Lenovo,Cash on Delivery,46742,6.08,1.1,Nov
+2025-10-22,Tamil Nadu,West,Male,Mobile App,Fashion,Sony,UPI,42446,2.51,3.2,Oct
+2026-01-25,Gujarat,South,Male,Website,Accessories,Sony,Cash on Delivery,27544,3.16,1.8,Jan
+2026-02-02,Tamil Nadu,North,Female,Website,Electronics,HP,Cash on Delivery,34591,6.81,2.3,Feb
+2025-12-09,Tamil Nadu,West,Male,Mobile App,Fashion,Samsung,Card,21073,5.05,3.8,Dec
+2025-10-18,Tamil Nadu,East,Female,Website,Fashion,Lenovo,UPI,15571,5.5,3.6,Oct
+2025-11-07,Tamil Nadu,North,Female,Mobile App,Fashion,Samsung,Card,27496,6.13,4.5,Nov
+2026-02-02,Gujarat,South,Female,Website,Accessories,Dell,Card,22931,3.67,4.1,Feb
+2026-03-16,Gujarat,West,Male,Website,Electronics,Dell,Net Banking,16125,7.74,3.9,Mar
+2025-10-30,Tamil Nadu,North,Male,Mobile App,Electronics,Boat,Card,38980,6.61,1.6,Oct
+2025-12-22,Karnataka,North,Male,Website,Accessories,Boat,Card,11475,7.88,3.1,Dec
+2026-03-06,Karnataka,West,Male,Website,Accessories,Samsung,UPI,11934,3.03,1.5,Mar
+2025-11-29,Karnataka,South,Male,Mobile App,Accessories,HP,Cash on Delivery,37656,6.06,4.4,Nov
+2025-11-25,Tamil Nadu,East,Male,Mobile App,Fashion,HP,Net Banking,4306,7.75,2.9,Nov
+2025-11-22,Uttar Pradesh,South,Male,Website,Electronics,Samsung,UPI,6433,6.8,2.2,Nov
+2025-11-26,West Bengal,North,Male,Mobile App,Fashion,Nike,Net Banking,43806,7.22,5.0,Nov
+2025-12-20,Karnataka,North,Male,Mobile App,Fashion,Samsung,Net Banking,1926,4.17,1.6,Dec
+2026-03-08,Delhi,West,Male,Website,Accessories,Lenovo,Net Banking,5936,2.72,4.0,Mar
+2025-10-07,Tamil Nadu,South,Male,Mobile App,Electronics,Boat,Net Banking,7477,4.32,3.1,Oct
+2026-01-30,Gujarat,East,Male,Website,Electronics,Samsung,UPI,49972,3.03,4.9,Jan
+2025-10-01,Maharashtra,South,Female,Website,Electronics,Lenovo,UPI,26799,7.56,1.1,Oct
+2026-02-04,Uttar Pradesh,East,Male,Website,Fashion,Apple,UPI,20507,2.79,2.7,Feb
+2025-11-17,Tamil Nadu,West,Male,Mobile App,Accessories,Sony,Card,47019,6.67,3.6,Nov
+2026-03-19,Maharashtra,North,Male,Mobile App,Electronics,Boat,Card,1092,6.94,4.9,Mar
+2026-02-12,West Bengal,South,Female,Website,Accessories,Lenovo,Net Banking,19976,4.59,1.0,Feb
+2026-03-07,Maharashtra,West,Male,Website,Accessories,Dell,Net Banking,16569,6.86,5.0,Mar
+2025-10-16,Tamil Nadu,East,Female,Mobile App,Electronics,Boat,Cash on Delivery,38401,2.63,3.1,Oct
+2026-02-16,Maharashtra,East,Male,Website,Electronics,Boat,Net Banking,12233,4.6,3.3,Feb
+2025-10-17,West Bengal,East,Male,Mobile App,Electronics,Lenovo,UPI,43933,3.9,1.1,Oct
+2026-03-29,Tamil Nadu,East,Female,Mobile App,Fashion,Lenovo,Cash on Delivery,46509,4.68,3.8,Mar
+2026-03-07,Karnataka,South,Male,Mobile App,Electronics,Boat,Card,13314,6.88,3.4,Mar
+2026-02-10,Uttar Pradesh,East,Female,Website,Fashion,Sony,Net Banking,10246,4.94,2.4,Feb
+2026-03-12,Karnataka,South,Female,Website,Electronics,Dell,Net Banking,19564,2.92,3.8,Mar
+2025-12-18,Tamil Nadu,South,Female,Mobile App,Fashion,HP,UPI,41637,7.94,3.1,Dec
+2026-03-17,Tamil Nadu,West,Male,Website,Accessories,Apple,UPI,37025,2.94,4.0,Mar
+2025-12-13,Uttar Pradesh,South,Male,Mobile App,Accessories,Boat,UPI,25805,2.79,4.0,Dec
+2025-11-23,Uttar Pradesh,West,Male,Mobile App,Accessories,Nike,Cash on Delivery,9278,6.54,2.2,Nov
+2025-12-13,West Bengal,South,Female,Mobile App,Electronics,Apple,Cash on Delivery,49538,5.52,3.8,Dec
+2026-01-22,Maharashtra,South,Female,Mobile App,Fashion,Lenovo,Card,2710,2.86,4.3,Jan
+2026-01-16,Maharashtra,West,Female,Website,Accessories,Samsung,UPI,42603,2.69,3.6,Jan
+2026-03-19,Tamil Nadu,West,Male,Mobile App,Accessories,Nike,Card,32093,5.2,4.4,Mar
+2026-01-19,Maharashtra,South,Male,Mobile App,Fashion,HP,Cash on Delivery,14823,2.59,1.8,Jan
+2025-12-28,Karnataka,North,Female,Website,Accessories,Sony,Cash on Delivery,28075,4.84,3.3,Dec
+2026-01-06,Maharashtra,North,Female,Website,Fashion,Lenovo,Cash on Delivery,4920,7.33,2.9,Jan
+2025-12-18,Delhi,West,Male,Website,Electronics,Dell,Cash on Delivery,49676,6.63,3.0,Dec
+2026-01-02,West Bengal,West,Male,Mobile App,Fashion,Samsung,Net Banking,25689,2.04,2.5,Jan
+2026-03-09,Maharashtra,North,Female,Mobile App,Electronics,Dell,UPI,3462,6.01,1.4,Mar
+2025-11-03,Gujarat,West,Female,Mobile App,Electronics,Nike,Net Banking,15363,3.66,1.5,Nov
+2026-03-01,West Bengal,East,Male,Website,Accessories,Boat,Card,1456,2.34,2.9,Mar
+2025-11-07,Karnataka,South,Female,Mobile App,Accessories,HP,Net Banking,17915,4.4,2.3,Nov
+2025-12-25,Karnataka,South,Female,Mobile App,Accessories,Sony,UPI,23136,5.65,4.8,Dec
+2026-01-08,Tamil Nadu,South,Female,Website,Electronics,Sony,Cash on Delivery,10842,6.02,2.5,Jan
+2026-01-14,Gujarat,East,Male,Mobile App,Fashion,Apple,Cash on Delivery,29158,7.35,4.6,Jan
+2026-01-14,Uttar Pradesh,East,Female,Website,Electronics,Samsung,Cash on Delivery,48443,2.48,4.5,Jan
+2025-12-03,Delhi,East,Female,Website,Electronics,Boat,UPI,45043,2.29,2.4,Dec
+2025-12-11,Uttar Pradesh,South,Male,Mobile App,Fashion,Samsung,Net Banking,39405,6.5,3.2,Dec
+2026-03-05,Maharashtra,South,Male,Website,Accessories,Samsung,Cash on Delivery,964,5.7,1.6,Mar
+2026-03-28,Karnataka,South,Male,Mobile App,Fashion,Dell,Cash on Delivery,10596,3.19,4.1,Mar
+2026-01-26,Uttar Pradesh,West,Male,Mobile App,Electronics,Lenovo,Net Banking,35988,2.73,3.2,Jan
+2025-12-16,Maharashtra,East,Female,Website,Fashion,Lenovo,Card,47502,2.74,4.6,Dec
+2026-03-04,West Bengal,North,Male,Website,Fashion,Lenovo,Card,10496,6.21,1.9,Mar
+2025-11-14,Maharashtra,North,Male,Website,Electronics,Apple,Card,27080,3.47,3.8,Nov
+2026-02-20,Maharashtra,South,Female,Mobile App,Fashion,Lenovo,Card,6440,4.13,1.2,Feb
+2026-02-02,West Bengal,West,Male,Website,Fashion,HP,Cash on Delivery,43896,6.18,4.1,Feb
+2026-03-19,Delhi,South,Female,Website,Electronics,Lenovo,UPI,12877,3.8,4.1,Mar
+2025-12-21,Tamil Nadu,East,Male,Website,Fashion,Apple,UPI,44125,3.23,1.9,Dec
+2025-10-06,Delhi,West,Male,Mobile App,Fashion,Apple,UPI,36772,6.44,4.1,Oct
+2026-01-28,West Bengal,East,Male,Mobile App,Electronics,Lenovo,Net Banking,17408,2.96,3.7,Jan
+2026-03-10,Uttar Pradesh,North,Male,Website,Electronics,Dell,Cash on Delivery,32447,5.69,2.2,Mar
+2026-03-12,Gujarat,North,Female,Mobile App,Electronics,Lenovo,Cash on Delivery,9235,7.12,1.5,Mar
+2025-10-03,Uttar Pradesh,East,Female,Website,Fashion,Sony,UPI,37682,2.98,3.8,Oct
+2026-01-13,Gujarat,West,Female,Mobile App,Accessories,Dell,Card,6788,2.13,1.6,Jan
+2025-10-15,Delhi,West,Female,Website,Fashion,Sony,Cash on Delivery,33246,5.83,3.5,Oct
+2026-03-03,Karnataka,West,Female,Website,Accessories,Apple,UPI,29023,4.86,1.7,Mar
+2025-12-29,Maharashtra,West,Female,Website,Fashion,Samsung,Card,18523,2.96,3.5,Dec
+2026-03-29,Gujarat,North,Male,Website,Fashion,Apple,Net Banking,44857,2.67,1.5,Mar
+2026-01-29,Gujarat,East,Female,Website,Fashion,Samsung,Cash on Delivery,17182,3.92,1.0,Jan
+2025-10-12,Tamil Nadu,North,Male,Mobile App,Accessories,Nike,Card,27360,3.18,1.7,Oct
+2026-01-24,Delhi,West,Male,Mobile App,Accessories,Lenovo,Cash on Delivery,14142,7.1,4.9,Jan
+2026-01-26,West Bengal,North,Female,Mobile App,Electronics,HP,Card,15149,4.75,4.6,Jan
+2026-01-12,Delhi,South,Male,Website,Electronics,Samsung,UPI,49095,4.99,2.0,Jan
+2026-02-18,Gujarat,West,Female,Website,Electronics,Dell,Net Banking,42463,7.52,1.8,Feb
+2026-03-30,Gujarat,East,Female,Website,Fashion,Lenovo,Net Banking,18925,7.15,4.8,Mar
+2025-12-03,Karnataka,South,Female,Mobile App,Accessories,Lenovo,Cash on Delivery,35253,3.06,1.4,Dec
+2026-02-19,Delhi,West,Male,Website,Accessories,Lenovo,Net Banking,18623,3.22,3.7,Feb
+2026-02-27,Gujarat,South,Female,Mobile App,Electronics,Lenovo,UPI,1843,7.71,4.9,Feb
+2025-11-11,Gujarat,West,Female,Mobile App,Accessories,Sony,Cash on Delivery,13934,3.19,4.7,Nov
+2026-01-17,West Bengal,South,Female,Website,Fashion,Sony,UPI,14137,7.91,2.8,Jan
+2025-12-21,Tamil Nadu,East,Male,Website,Fashion,Sony,Cash on Delivery,9399,2.64,2.6,Dec
+2025-11-02,Uttar Pradesh,South,Male,Website,Fashion,Sony,UPI,43250,3.03,4.7,Nov
+2026-02-18,Uttar Pradesh,North,Female,Mobile App,Accessories,Samsung,Net Banking,34476,2.86,1.1,Feb
+2026-03-28,Karnataka,North,Male,Website,Electronics,Apple,UPI,18468,2.85,3.1,Mar
+2026-01-17,Uttar Pradesh,North,Male,Mobile App,Accessories,Boat,UPI,17393,7.99,1.5,Jan
+2025-11-10,Tamil Nadu,East,Male,Mobile App,Electronics,Sony,Card,36290,7.81,1.0,Nov
+2026-01-28,Maharashtra,South,Male,Website,Fashion,Dell,Card,40740,2.85,4.0,Jan
+2026-01-06,Gujarat,West,Female,Mobile App,Fashion,Lenovo,Cash on Delivery,3769,7.93,3.6,Jan
+2025-12-17,Maharashtra,West,Male,Website,Electronics,Dell,UPI,2738,7.27,3.0,Dec
+2026-02-17,Maharashtra,West,Male,Mobile App,Electronics,Lenovo,Cash on Delivery,23663,7.74,3.5,Feb
+2025-10-03,Maharashtra,West,Female,Website,Fashion,Samsung,Card,34612,2.5,2.8,Oct
+2026-02-27,Delhi,North,Male,Website,Electronics,Nike,UPI,30125,7.16,4.8,Feb
+2025-11-29,Tamil Nadu,South,Female,Mobile App,Electronics,Boat,Card,48444,3.78,2.7,Nov
+2026-03-24,Maharashtra,South,Male,Website,Accessories,Nike,UPI,24756,7.21,2.1,Mar
+2025-10-25,Tamil Nadu,North,Male,Mobile App,Fashion,HP,Card,20133,6.13,2.9,Oct
+2025-11-16,Delhi,East,Male,Mobile App,Electronics,Nike,UPI,17780,4.29,1.8,Nov
+2026-01-17,Maharashtra,North,Male,Website,Fashion,Dell,Net Banking,28771,3.2,1.5,Jan
+2025-10-26,West Bengal,North,Female,Website,Accessories,Samsung,Card,32368,3.16,4.8,Oct
+2025-12-25,West Bengal,West,Female,Mobile App,Fashion,Nike,Card,44219,4.62,4.4,Dec
+2025-12-30,Maharashtra,East,Male,Website,Accessories,Nike,Cash on Delivery,8391,5.12,1.3,Dec
+2025-10-23,Maharashtra,West,Male,Website,Fashion,Nike,Net Banking,26990,4.34,1.9,Oct
+2026-02-22,Gujarat,East,Male,Website,Electronics,Boat,Net Banking,22966,5.69,1.1,Feb
+2025-11-04,Karnataka,North,Female,Website,Accessories,Lenovo,Net Banking,17185,3.7,1.8,Nov
+2026-03-05,Tamil Nadu,South,Female,Mobile App,Fashion,HP,Net Banking,1661,3.69,1.8,Mar
+2026-01-25,Delhi,North,Male,Website,Accessories,Samsung,Cash on Delivery,15416,2.21,4.7,Jan
+2026-01-29,Delhi,West,Female,Mobile App,Accessories,Boat,Net Banking,43432,5.43,3.1,Jan
+2025-11-26,Maharashtra,North,Female,Mobile App,Fashion,Nike,Cash on Delivery,18480,2.37,2.3,Nov
+2025-12-15,Delhi,South,Male,Website,Electronics,Samsung,Cash on Delivery,14510,3.01,3.2,Dec
+2026-02-06,West Bengal,East,Female,Mobile App,Accessories,HP,Cash on Delivery,31357,7.69,2.7,Feb
+2026-01-05,Tamil Nadu,South,Female,Website,Electronics,Sony,UPI,37969,3.15,2.6,Jan
+2025-10-18,Delhi,West,Female,Website,Electronics,Nike,Cash on Delivery,12148,7.68,5.0,Oct
+2025-12-27,Karnataka,West,Male,Website,Electronics,Samsung,Card,40776,3.15,1.4,Dec
+2026-01-30,Karnataka,West,Male,Website,Accessories,HP,Cash on Delivery,28940,2.47,3.3,Jan
+2025-11-28,Tamil Nadu,East,Male,Mobile App,Fashion,Apple,Cash on Delivery,7291,4.85,3.3,Nov
+2025-10-11,Maharashtra,East,Female,Website,Electronics,HP,Cash on Delivery,42693,6.12,4.1,Oct
+2026-01-24,Gujarat,West,Female,Mobile App,Fashion,HP,Net Banking,49436,2.34,2.1,Jan
+2026-01-28,Maharashtra,South,Male,Website,Electronics,Apple,Cash on Delivery,48219,7.26,2.2,Jan
+2025-11-09,Uttar Pradesh,West,Female,Website,Fashion,Dell,UPI,12144,6.15,1.9,Nov
+2026-03-17,Uttar Pradesh,South,Male,Website,Electronics,Lenovo,Net Banking,36467,5.64,3.2,Mar
+2025-11-11,Karnataka,East,Male,Website,Fashion,Apple,Card,20901,4.18,4.2,Nov
+2026-01-05,Delhi,South,Male,Mobile App,Electronics,Sony,UPI,22387,5.0,4.9,Jan
+2025-12-20,Gujarat,East,Female,Mobile App,Electronics,Apple,Cash on Delivery,29777,3.96,2.9,Dec
+2025-10-26,West Bengal,East,Male,Mobile App,Fashion,Lenovo,Net Banking,39274,2.38,2.3,Oct
+2025-11-07,Uttar Pradesh,West,Female,Website,Electronics,Nike,Card,40288,7.75,4.0,Nov
+2026-01-28,Gujarat,East,Male,Mobile App,Accessories,Samsung,Cash on Delivery,25395,2.11,1.6,Jan
+2025-11-25,Delhi,North,Female,Mobile App,Fashion,Dell,Net Banking,45710,5.81,1.3,Nov
+2026-02-23,Karnataka,East,Male,Mobile App,Fashion,Boat,Net Banking,46513,4.98,4.4,Feb
+2025-10-09,Tamil Nadu,East,Male,Mobile App,Electronics,Sony,Card,39209,7.5,3.9,Oct
+2025-12-24,Uttar Pradesh,East,Male,Website,Fashion,Nike,Card,3511,3.14,3.0,Dec
+2026-01-11,Tamil Nadu,East,Male,Mobile App,Electronics,HP,Net Banking,38391,4.32,1.4,Jan
+2026-02-11,Maharashtra,West,Female,Mobile App,Accessories,HP,Cash on Delivery,28934,4.47,2.4,Feb
+2025-12-07,West Bengal,East,Female,Mobile App,Electronics,Samsung,Card,20837,7.63,1.1,Dec
+2026-01-04,Tamil Nadu,East,Male,Website,Fashion,Boat,Card,37680,5.08,1.7,Jan
+2026-01-28,Gujarat,East,Female,Mobile App,Electronics,HP,Net Banking,26146,6.25,3.3,Jan
+2026-01-07,Tamil Nadu,West,Male,Mobile App,Fashion,Dell,UPI,32567,2.05,1.9,Jan
+2026-02-08,Delhi,West,Male,Mobile App,Electronics,Dell,Cash on Delivery,32431,4.92,2.6,Feb
+2026-02-18,Tamil Nadu,East,Male,Website,Accessories,Dell,Net Banking,24439,4.87,2.3,Feb
+2025-12-08,Delhi,North,Male,Website,Accessories,Samsung,UPI,13679,6.82,4.1,Dec
+2026-01-03,Uttar Pradesh,East,Male,Website,Fashion,Boat,Card,39762,4.29,3.5,Jan
+2026-01-08,Delhi,South,Male,Website,Accessories,HP,Net Banking,48588,6.85,2.4,Jan
+2025-10-23,Tamil Nadu,North,Female,Website,Electronics,HP,UPI,8616,3.33,3.5,Oct
+2026-03-15,Gujarat,South,Female,Website,Accessories,HP,Card,18219,5.75,3.5,Mar
+2026-03-30,Karnataka,West,Female,Mobile App,Fashion,Apple,Net Banking,5934,6.69,4.7,Mar
+2025-11-26,Tamil Nadu,South,Male,Website,Electronics,Nike,UPI,24341,3.66,2.6,Nov
+2026-01-22,Tamil Nadu,North,Male,Mobile App,Fashion,Samsung,UPI,28833,4.7,4.2,Jan
+2025-10-01,Tamil Nadu,East,Male,Mobile App,Fashion,Boat,Card,44093,4.02,1.9,Oct
+2025-11-05,Delhi,West,Male,Mobile App,Accessories,Dell,UPI,12256,5.87,1.2,Nov
+2026-03-08,Delhi,West,Male,Website,Accessories,Apple,Cash on Delivery,13652,2.22,4.7,Mar
+2026-01-13,Karnataka,East,Male,Website,Accessories,HP,UPI,8222,3.44,1.5,Jan
+2025-10-15,West Bengal,South,Female,Website,Electronics,Sony,Card,25479,2.62,1.3,Oct
+2025-11-11,West Bengal,North,Female,Website,Electronics,Nike,Cash on Delivery,4724,5.98,4.6,Nov
+2026-02-24,Karnataka,South,Female,Website,Accessories,Boat,UPI,21989,3.53,4.6,Feb
+2026-02-03,Delhi,North,Female,Website,Fashion,Apple,Card,45040,3.65,4.9,Feb
+2025-12-29,Tamil Nadu,North,Female,Mobile App,Fashion,Dell,Net Banking,34847,3.24,2.0,Dec
+2026-03-12,Uttar Pradesh,North,Female,Mobile App,Electronics,Samsung,UPI,14487,2.13,3.7,Mar
+2025-11-12,Karnataka,South,Male,Mobile App,Electronics,Apple,UPI,1494,3.7,4.4,Nov
+2025-11-06,Maharashtra,South,Male,Mobile App,Electronics,Dell,UPI,13805,5.97,5.0,Nov
+2025-12-13,Gujarat,North,Male,Mobile App,Fashion,Samsung,Net Banking,21883,5.53,3.3,Dec
+2025-12-01,West Bengal,South,Male,Mobile App,Electronics,Apple,Cash on Delivery,20052,6.19,1.5,Dec
+2026-01-01,Karnataka,East,Male,Mobile App,Electronics,Boat,Net Banking,45495,6.55,2.6,Jan
+2025-11-24,Tamil Nadu,West,Female,Mobile App,Fashion,Boat,Cash on Delivery,26010,2.41,3.8,Nov
+2026-02-02,Karnataka,East,Female,Website,Electronics,Sony,Card,41204,7.1,4.3,Feb
+2025-11-12,West Bengal,West,Male,Mobile App,Accessories,Apple,UPI,21007,5.53,4.8,Nov
+2025-12-19,Delhi,North,Male,Mobile App,Fashion,Samsung,Net Banking,30714,3.48,3.4,Dec
+2026-02-17,Karnataka,East,Male,Website,Electronics,HP,Cash on Delivery,16899,4.28,2.9,Feb
+2025-10-09,Tamil Nadu,South,Male,Website,Electronics,Lenovo,UPI,34167,7.6,3.5,Oct
+2025-12-03,West Bengal,West,Male,Mobile App,Fashion,Dell,Card,30412,5.57,2.0,Dec
+2025-10-06,West Bengal,East,Male,Website,Fashion,Sony,UPI,48526,4.93,2.8,Oct
+2025-11-09,Gujarat,North,Male,Website,Accessories,Apple,UPI,46019,3.92,1.3,Nov
+2025-10-31,Karnataka,West,Male,Mobile App,Electronics,Apple,Card,49907,7.78,2.1,Oct
+2026-01-26,Karnataka,South,Male,Mobile App,Electronics,Apple,UPI,12431,5.8,2.5,Jan
+2026-02-05,Uttar Pradesh,East,Male,Mobile App,Accessories,Apple,Card,40561,4.71,3.0,Feb
+2025-10-16,West Bengal,East,Male,Mobile App,Fashion,Samsung,Net Banking,26431,4.13,5.0,Oct
+2025-11-07,Karnataka,North,Male,Mobile App,Electronics,HP,Net Banking,29337,2.94,4.8,Nov
+2026-02-06,Tamil Nadu,East,Female,Mobile App,Fashion,Nike,Cash on Delivery,23908,6.85,2.6,Feb
+2025-11-07,West Bengal,East,Male,Mobile App,Fashion,Samsung,Card,20155,5.52,2.1,Nov
+2025-12-28,Uttar Pradesh,East,Female,Website,Accessories,Boat,UPI,30830,3.96,1.8,Dec
+2025-11-09,Tamil Nadu,East,Male,Mobile App,Electronics,HP,Net Banking,36724,2.48,1.9,Nov
+2026-03-04,West Bengal,South,Male,Website,Electronics,Sony,Net Banking,47083,4.65,2.5,Mar
+2025-11-30,West Bengal,North,Female,Website,Accessories,Lenovo,Card,22864,2.62,3.6,Nov
+2026-01-15,Gujarat,North,Male,Website,Electronics,Lenovo,UPI,20814,6.77,3.8,Jan
+2026-03-16,Maharashtra,East,Female,Website,Accessories,Lenovo,Cash on Delivery,47941,4.22,3.3,Mar
+2025-11-15,Karnataka,South,Male,Website,Accessories,Sony,Cash on Delivery,19184,5.18,4.9,Nov
+2026-03-03,Maharashtra,West,Female,Mobile App,Accessories,Apple,UPI,49182,2.76,1.0,Mar
+2026-01-27,Tamil Nadu,North,Female,Website,Accessories,Apple,UPI,49929,7.68,4.8,Jan
+2026-01-28,Uttar Pradesh,West,Male,Mobile App,Fashion,Dell,Cash on Delivery,24154,6.89,2.4,Jan
+2026-02-25,Tamil Nadu,East,Female,Mobile App,Electronics,HP,Card,25375,3.36,3.8,Feb
+2026-03-02,Uttar Pradesh,East,Male,Website,Electronics,Boat,UPI,11046,3.02,1.4,Mar
+2026-01-06,West Bengal,East,Male,Mobile App,Fashion,Samsung,Cash on Delivery,18261,7.41,3.0,Jan
+2026-01-03,Karnataka,West,Female,Mobile App,Electronics,Lenovo,Card,47888,4.47,2.0,Jan
+2025-10-06,Gujarat,West,Male,Website,Fashion,Boat,UPI,20479,2.06,2.1,Oct
+2025-10-22,Tamil Nadu,South,Female,Website,Fashion,HP,Net Banking,21814,5.69,4.9,Oct
+2026-03-28,Tamil Nadu,East,Male,Website,Electronics,HP,Net Banking,12751,2.3,1.5,Mar
+2026-02-22,Tamil Nadu,East,Female,Website,Accessories,Nike,Cash on Delivery,41275,3.71,1.5,Feb
+2026-02-11,Delhi,East,Male,Website,Accessories,Sony,Card,20858,3.93,3.6,Feb
+2026-01-23,Tamil Nadu,North,Male,Website,Fashion,Boat,UPI,28670,3.12,3.2,Jan
+2025-11-05,West Bengal,East,Male,Mobile App,Electronics,HP,Net Banking,46305,5.69,2.2,Nov
+2025-11-30,Gujarat,North,Female,Website,Fashion,Lenovo,Card,12648,2.42,4.2,Nov
+2025-10-05,West Bengal,East,Male,Website,Accessories,Dell,Net Banking,33685,7.1,4.0,Oct
+2026-01-12,Karnataka,West,Male,Mobile App,Fashion,HP,Card,4240,3.54,4.0,Jan
+2026-03-09,Uttar Pradesh,North,Male,Website,Electronics,Samsung,Net Banking,13450,2.85,3.2,Mar
+2025-11-18,West Bengal,West,Male,Website,Electronics,Boat,Net Banking,25178,2.68,4.8,Nov
+2025-10-30,Tamil Nadu,South,Male,Mobile App,Accessories,Apple,UPI,31288,3.26,3.4,Oct
+2025-11-12,West Bengal,East,Male,Website,Electronics,Dell,Cash on Delivery,21688,2.89,3.0,Nov
+2026-01-23,Delhi,South,Female,Website,Accessories,Boat,Net Banking,39726,5.1,4.9,Jan
+2026-01-17,Karnataka,North,Female,Website,Fashion,Dell,UPI,16766,5.03,1.8,Jan
+2025-11-01,Uttar Pradesh,South,Female,Website,Fashion,Lenovo,Card,44644,7.0,2.0,Nov
+2026-03-16,Delhi,East,Male,Website,Accessories,Boat,Cash on Delivery,42706,3.3,3.2,Mar
+2025-12-01,Gujarat,South,Male,Mobile App,Electronics,Dell,Card,11809,7.99,4.3,Dec
+2026-03-30,Maharashtra,East,Male,Website,Fashion,Sony,Card,45169,5.76,3.9,Mar
+2026-01-02,Delhi,East,Female,Mobile App,Accessories,Lenovo,Net Banking,28366,6.27,3.7,Jan
+2026-01-25,Gujarat,North,Male,Mobile App,Accessories,Dell,UPI,44810,6.39,2.6,Jan
+2025-12-13,Tamil Nadu,North,Male,Website,Fashion,Apple,Net Banking,27552,5.72,3.2,Dec
+2025-11-29,Uttar Pradesh,South,Male,Website,Electronics,Dell,UPI,39547,4.3,3.3,Nov
+2026-03-15,Uttar Pradesh,South,Female,Mobile App,Electronics,Sony,Cash on Delivery,32558,3.39,4.7,Mar
+2025-10-08,Maharashtra,South,Male,Website,Electronics,Samsung,Cash on Delivery,37539,2.32,2.8,Oct
+2025-12-19,Delhi,South,Female,Mobile App,Electronics,Lenovo,UPI,32289,6.28,2.8,Dec
+2026-01-04,Karnataka,East,Female,Website,Electronics,Dell,Cash on Delivery,20006,6.72,2.8,Jan
+2025-10-07,Maharashtra,East,Male,Mobile App,Accessories,Apple,UPI,32497,5.67,2.1,Oct
+2026-02-26,Tamil Nadu,South,Male,Mobile App,Electronics,Lenovo,Card,32498,3.35,3.4,Feb
+2025-12-21,Karnataka,East,Female,Mobile App,Accessories,Dell,Cash on Delivery,16343,7.31,2.9,Dec
+2025-11-19,Uttar Pradesh,East,Female,Website,Accessories,Samsung,Card,45217,5.22,4.6,Nov
+2026-03-28,Uttar Pradesh,South,Female,Mobile App,Accessories,HP,UPI,13545,3.69,3.4,Mar
+2025-10-06,Uttar Pradesh,East,Female,Website,Electronics,Nike,Cash on Delivery,40278,5.92,2.8,Oct
+2026-03-14,West Bengal,West,Female,Website,Electronics,Samsung,Card,17573,7.83,4.9,Mar
+2025-12-02,Delhi,West,Male,Website,Accessories,Nike,Cash on Delivery,39241,5.13,1.4,Dec
+2025-11-17,Karnataka,West,Female,Website,Accessories,HP,Cash on Delivery,7934,7.26,2.5,Nov
+2025-10-31,Karnataka,North,Male,Website,Fashion,Dell,Net Banking,17608,2.48,1.8,Oct
+2025-12-29,Gujarat,South,Male,Website,Fashion,Sony,Cash on Delivery,45111,4.27,4.7,Dec
+2025-11-05,West Bengal,West,Male,Website,Accessories,HP,UPI,2409,3.51,4.1,Nov
+2026-02-28,Gujarat,West,Male,Website,Accessories,Sony,Card,45287,5.39,4.3,Feb
+2025-12-30,Uttar Pradesh,South,Male,Mobile App,Electronics,Lenovo,Net Banking,34772,4.34,2.9,Dec
+2026-01-04,Maharashtra,West,Male,Mobile App,Fashion,Sony,Cash on Delivery,49922,2.01,4.3,Jan
+2026-01-15,Tamil Nadu,North,Female,Mobile App,Accessories,Nike,UPI,27082,6.49,3.8,Jan
+2025-12-14,Gujarat,North,Male,Mobile App,Electronics,Dell,Net Banking,15633,4.75,4.0,Dec
+2025-10-19,Karnataka,South,Female,Website,Accessories,Nike,Card,44698,7.52,2.0,Oct
+2025-10-16,West Bengal,North,Female,Website,Accessories,HP,Cash on Delivery,19542,6.61,4.3,Oct
+2025-12-11,West Bengal,North,Female,Website,Fashion,Lenovo,Cash on Delivery,47477,5.99,4.7,Dec
+2026-02-01,West Bengal,North,Male,Mobile App,Electronics,Apple,Net Banking,43360,6.64,3.1,Feb
+2026-02-02,Maharashtra,South,Female,Mobile App,Electronics,Nike,UPI,28586,2.85,1.1,Feb
+2026-01-07,Karnataka,North,Male,Website,Fashion,Dell,Net Banking,48953,4.42,3.9,Jan
+2025-10-24,Karnataka,West,Female,Website,Accessories,Boat,Card,3216,3.47,4.1,Oct
+2026-01-18,Maharashtra,West,Female,Website,Fashion,Boat,Net Banking,19389,4.65,4.6,Jan
+2026-03-25,Tamil Nadu,North,Female,Mobile App,Fashion,Dell,Card,4195,6.94,1.0,Mar
+2025-11-13,Karnataka,North,Female,Website,Accessories,Sony,Cash on Delivery,15100,6.72,1.8,Nov
+2025-12-02,Delhi,East,Female,Website,Electronics,Nike,Card,13072,3.26,2.6,Dec
+2026-03-25,Maharashtra,South,Male,Mobile App,Accessories,Sony,Card,36007,3.23,1.5,Mar
+2026-01-19,West Bengal,West,Male,Website,Accessories,Nike,Cash on Delivery,18270,5.0,4.3,Jan
+2025-10-21,Uttar Pradesh,South,Female,Mobile App,Electronics,Lenovo,UPI,15245,7.65,2.5,Oct
+2025-12-14,West Bengal,East,Male,Website,Fashion,Nike,Card,38373,2.45,1.5,Dec
+2025-11-22,Uttar Pradesh,West,Female,Mobile App,Accessories,Lenovo,UPI,37995,2.75,4.6,Nov
+2026-02-14,Gujarat,South,Female,Website,Fashion,Nike,Cash on Delivery,48488,2.29,2.9,Feb
+2026-02-22,Maharashtra,South,Male,Website,Accessories,Nike,Card,6586,2.74,2.6,Feb
+2025-12-07,Karnataka,North,Female,Mobile App,Fashion,Boat,UPI,48682,4.76,1.8,Dec
+2025-11-02,Maharashtra,South,Female,Mobile App,Fashion,Apple,UPI,13809,2.51,1.6,Nov
+2026-01-24,Tamil Nadu,South,Male,Website,Electronics,Samsung,Card,43145,3.13,3.6,Jan
+2025-12-21,Karnataka,North,Female,Mobile App,Electronics,HP,Cash on Delivery,15948,7.69,3.6,Dec
+2026-02-26,Gujarat,North,Female,Website,Fashion,Boat,Card,39735,2.39,2.6,Feb
+2026-01-22,Karnataka,East,Male,Website,Fashion,Nike,Net Banking,40761,7.81,2.2,Jan
+2025-10-24,Karnataka,East,Female,Mobile App,Electronics,Dell,Card,41721,4.22,2.0,Oct
+2025-10-03,Tamil Nadu,West,Male,Website,Electronics,Lenovo,Card,2919,7.62,2.1,Oct
+2025-11-17,Tamil Nadu,South,Male,Website,Electronics,Apple,Net Banking,5327,6.8,3.5,Nov
+2026-02-15,Delhi,East,Female,Website,Fashion,Apple,Net Banking,10841,2.53,3.5,Feb
+2026-03-28,Delhi,North,Female,Website,Accessories,Lenovo,Cash on Delivery,43315,2.48,4.7,Mar
+2025-12-03,Gujarat,South,Male,Website,Fashion,Lenovo,Card,13598,4.52,3.4,Dec
+2026-03-30,Tamil Nadu,East,Male,Mobile App,Electronics,Samsung,Cash on Delivery,6358,4.86,1.5,Mar
+2026-01-31,Maharashtra,South,Female,Website,Accessories,Lenovo,UPI,29048,3.43,4.8,Jan
+2026-03-12,Tamil Nadu,South,Male,Website,Accessories,Lenovo,UPI,47271,4.92,3.4,Mar
+2026-03-20,West Bengal,East,Female,Website,Fashion,Dell,UPI,40135,2.09,3.6,Mar
+2026-03-12,Delhi,North,Male,Mobile App,Fashion,Lenovo,UPI,19145,3.14,1.1,Mar
+2026-02-08,Tamil Nadu,East,Male,Website,Accessories,Boat,Cash on Delivery,23410,6.01,3.7,Feb
+2026-01-07,Uttar Pradesh,North,Female,Website,Fashion,Lenovo,Cash on Delivery,6257,3.42,1.8,Jan
+2025-12-15,West Bengal,South,Female,Mobile App,Accessories,Apple,Net Banking,47447,2.96,3.2,Dec
+2025-10-09,Tamil Nadu,North,Female,Website,Accessories,Dell,Cash on Delivery,27829,5.24,3.7,Oct
+2025-12-13,Uttar Pradesh,North,Male,Website,Electronics,Samsung,Net Banking,44039,5.1,1.2,Dec
+2026-01-21,Tamil Nadu,North,Male,Website,Fashion,Boat,Cash on Delivery,42946,5.95,3.6,Jan
+2025-12-08,West Bengal,North,Female,Mobile App,Accessories,Boat,Net Banking,41180,5.86,4.7,Dec
+2026-01-03,Maharashtra,North,Male,Mobile App,Electronics,Apple,UPI,24993,7.11,2.6,Jan
+2025-11-12,West Bengal,North,Female,Mobile App,Accessories,HP,Net Banking,20025,6.54,3.2,Nov
+2025-10-20,West Bengal,West,Male,Mobile App,Electronics,Samsung,Net Banking,25224,6.86,1.2,Oct
+2026-03-07,Karnataka,East,Female,Website,Accessories,Apple,Net Banking,39005,6.87,3.3,Mar
+2025-10-10,West Bengal,West,Female,Website,Fashion,Lenovo,Net Banking,30565,4.57,3.6,Oct
+2025-10-20,Karnataka,North,Female,Website,Electronics,Lenovo,Card,39768,2.75,4.0,Oct
+2026-03-16,West Bengal,East,Male,Website,Fashion,Boat,Net Banking,5459,5.38,3.1,Mar
+2026-02-11,West Bengal,West,Male,Mobile App,Fashion,Samsung,Net Banking,12728,3.66,1.7,Feb
+2025-10-20,Gujarat,West,Female,Mobile App,Accessories,Boat,Net Banking,20699,4.18,1.7,Oct
+2026-02-27,Tamil Nadu,North,Female,Website,Accessories,Samsung,UPI,22358,4.27,1.3,Feb
+2026-01-27,Gujarat,East,Male,Website,Fashion,Boat,Net Banking,4928,6.8,2.7,Jan
+2026-01-23,West Bengal,East,Male,Mobile App,Accessories,Samsung,Card,12321,5.69,2.0,Jan
+2026-03-19,Tamil Nadu,West,Male,Website,Accessories,Sony,UPI,37913,7.18,3.9,Mar
+2026-01-28,Uttar Pradesh,North,Female,Website,Fashion,HP,Net Banking,4006,6.37,3.9,Jan
+2025-12-13,Delhi,West,Male,Website,Electronics,Sony,Cash on Delivery,5800,3.0,3.7,Dec
+2025-10-01,West Bengal,West,Male,Mobile App,Fashion,Apple,Net Banking,15189,4.48,4.7,Oct
+2026-02-04,Delhi,East,Female,Website,Fashion,Samsung,Card,30282,4.64,1.1,Feb
+2025-11-21,Delhi,East,Male,Website,Electronics,Nike,Card,38243,5.54,1.0,Nov
+2025-12-28,West Bengal,West,Female,Mobile App,Accessories,Boat,Card,42639,3.52,4.7,Dec
+2025-10-15,West Bengal,South,Male,Website,Accessories,HP,Card,18009,6.99,4.7,Oct
+2026-01-01,Tamil Nadu,South,Male,Website,Accessories,Sony,Net Banking,42009,4.67,4.9,Jan
+2025-11-18,Delhi,South,Female,Mobile App,Fashion,Nike,Card,18891,5.02,3.6,Nov
+2026-01-27,West Bengal,East,Female,Website,Fashion,Nike,UPI,24715,7.11,3.6,Jan
+2026-02-12,Tamil Nadu,South,Male,Mobile App,Electronics,Boat,UPI,24288,7.11,1.9,Feb
+2025-12-04,Maharashtra,West,Male,Mobile App,Accessories,Samsung,Net Banking,16419,7.72,3.3,Dec
+2025-10-22,West Bengal,South,Male,Mobile App,Accessories,Samsung,Net Banking,34373,7.17,3.7,Oct
+2025-12-14,Karnataka,East,Female,Website,Accessories,Dell,Net Banking,14405,4.08,4.2,Dec
+2025-11-21,Uttar Pradesh,West,Female,Mobile App,Fashion,Boat,UPI,37031,6.89,2.0,Nov
+2026-02-12,Gujarat,South,Male,Mobile App,Electronics,Dell,UPI,19428,2.26,4.0,Feb
+2026-02-28,Maharashtra,South,Male,Website,Fashion,Boat,UPI,3719,3.09,2.9,Feb
+2025-10-20,West Bengal,North,Female,Mobile App,Accessories,Lenovo,UPI,13604,3.64,2.1,Oct
+2026-03-11,Maharashtra,North,Male,Website,Fashion,HP,Card,9943,3.29,4.9,Mar
+2026-02-24,Karnataka,West,Male,Mobile App,Electronics,Samsung,Net Banking,39345,7.93,2.1,Feb
+2026-03-06,Karnataka,East,Male,Website,Fashion,Samsung,Card,27978,2.96,1.8,Mar
+2025-10-13,Maharashtra,North,Female,Mobile App,Electronics,Samsung,UPI,25205,6.64,2.5,Oct
+2025-11-30,West Bengal,North,Female,Mobile App,Electronics,Dell,Card,35413,5.54,1.7,Nov
+2026-02-02,Uttar Pradesh,North,Female,Website,Electronics,Dell,UPI,23430,4.97,3.6,Feb
+2025-12-16,Karnataka,East,Female,Mobile App,Electronics,Sony,Net Banking,17216,7.33,1.2,Dec
+2026-02-10,Uttar Pradesh,West,Female,Mobile App,Fashion,Boat,Net Banking,47091,7.7,1.4,Feb
+2026-02-22,Uttar Pradesh,South,Male,Mobile App,Fashion,Dell,UPI,19269,3.51,4.0,Feb
+2025-11-09,Uttar Pradesh,South,Female,Website,Accessories,Sony,Cash on Delivery,7744,5.38,4.7,Nov
+2026-01-02,Karnataka,East,Male,Website,Accessories,Nike,Net Banking,34784,4.25,2.9,Jan
+2025-12-03,Tamil Nadu,South,Female,Website,Accessories,Apple,Cash on Delivery,43951,6.87,3.1,Dec
+2026-02-22,Delhi,West,Male,Website,Fashion,Dell,UPI,39004,6.62,4.5,Feb
+2025-11-28,Gujarat,West,Female,Website,Electronics,Boat,Cash on Delivery,1470,5.21,3.7,Nov
+2026-03-19,Tamil Nadu,South,Male,Website,Electronics,HP,Net Banking,10754,3.42,3.7,Mar
+2025-11-17,Tamil Nadu,South,Female,Website,Electronics,HP,UPI,8318,2.08,2.7,Nov
+2026-01-12,West Bengal,East,Male,Mobile App,Electronics,Apple,Card,47250,3.55,4.2,Jan
+2026-03-11,Gujarat,North,Female,Mobile App,Accessories,Nike,UPI,33742,6.73,3.0,Mar
+2025-11-21,Maharashtra,West,Female,Mobile App,Electronics,Sony,Card,33230,3.48,4.7,Nov
+2025-12-29,Delhi,South,Female,Mobile App,Electronics,Dell,Card,6952,5.9,1.7,Dec
+2025-12-29,Tamil Nadu,South,Female,Mobile App,Fashion,HP,UPI,21768,4.76,4.8,Dec
+2025-11-25,Gujarat,West,Male,Website,Accessories,Boat,Cash on Delivery,43364,4.39,1.5,Nov
+2025-11-10,Maharashtra,West,Male,Mobile App,Fashion,Boat,Card,42552,3.45,2.2,Nov
+2026-03-20,Karnataka,East,Female,Website,Fashion,Boat,Cash on Delivery,39681,3.09,1.4,Mar
+2026-03-19,Tamil Nadu,South,Female,Mobile App,Electronics,Samsung,Cash on Delivery,40156,3.7,4.8,Mar
+2026-03-18,Karnataka,West,Male,Mobile App,Electronics,HP,Net Banking,8830,6.19,1.2,Mar
+2025-10-12,West Bengal,East,Female,Mobile App,Electronics,HP,Cash on Delivery,4539,4.04,1.0,Oct
+2026-02-04,Uttar Pradesh,West,Male,Mobile App,Fashion,Apple,Cash on Delivery,39320,6.62,2.1,Feb
+2025-10-06,Delhi,East,Male,Website,Electronics,Dell,Cash on Delivery,42706,3.81,2.8,Oct
+2026-01-09,Delhi,West,Male,Website,Accessories,Lenovo,Card,26932,5.05,3.9,Jan
+2025-12-27,Delhi,East,Male,Mobile App,Electronics,Apple,Net Banking,8702,4.99,1.9,Dec
+2026-03-08,Uttar Pradesh,West,Male,Mobile App,Accessories,Dell,Cash on Delivery,1944,2.99,1.8,Mar
+2026-03-26,West Bengal,South,Female,Mobile App,Electronics,HP,Cash on Delivery,1441,6.97,3.6,Mar
+2025-10-05,Gujarat,East,Male,Website,Electronics,Nike,Cash on Delivery,23066,7.19,2.8,Oct
+2026-02-16,Uttar Pradesh,East,Female,Mobile App,Electronics,Nike,Card,41583,4.29,1.4,Feb
+2025-12-20,Tamil Nadu,North,Male,Mobile App,Fashion,Boat,UPI,4469,4.43,3.5,Dec
+2026-03-01,Delhi,East,Male,Website,Fashion,Samsung,Net Banking,3605,3.54,1.8,Mar
+2025-10-02,Karnataka,East,Male,Mobile App,Accessories,Dell,Cash on Delivery,37339,3.23,1.4,Oct
+2026-01-14,Delhi,South,Female,Mobile App,Fashion,Dell,Cash on Delivery,8647,5.48,3.1,Jan
+2025-10-23,Tamil Nadu,North,Female,Website,Fashion,Nike,UPI,47623,2.69,2.8,Oct
+2025-11-08,Karnataka,North,Female,Website,Accessories,Lenovo,Cash on Delivery,18005,6.36,2.4,Nov
+2025-12-26,Gujarat,East,Female,Website,Accessories,Nike,Cash on Delivery,28300,5.32,3.2,Dec
+2026-03-25,Karnataka,East,Female,Mobile App,Accessories,Nike,UPI,22545,2.42,4.9,Mar
+2026-03-25,West Bengal,West,Female,Mobile App,Fashion,Apple,Net Banking,42137,3.29,4.1,Mar
+2025-10-20,Maharashtra,South,Male,Mobile App,Fashion,Sony,UPI,27465,2.16,1.9,Oct
+2026-01-16,Delhi,South,Female,Mobile App,Electronics,Lenovo,Net Banking,25316,6.78,4.3,Jan
+2026-02-18,Delhi,North,Male,Mobile App,Electronics,Dell,Net Banking,12242,3.56,1.9,Feb
+2025-10-28,Tamil Nadu,South,Male,Mobile App,Fashion,Apple,Cash on Delivery,38788,4.0,4.2,Oct
+2025-10-10,Karnataka,West,Female,Mobile App,Accessories,Sony,Net Banking,42676,6.21,3.4,Oct
+2026-01-14,Maharashtra,North,Female,Mobile App,Fashion,HP,Cash on Delivery,28087,5.2,3.2,Jan
+2026-01-21,Gujarat,West,Male,Mobile App,Accessories,Apple,Cash on Delivery,10521,5.79,2.0,Jan
+2026-03-23,Gujarat,North,Male,Mobile App,Accessories,Sony,UPI,24649,4.01,1.2,Mar
+2026-01-24,Uttar Pradesh,North,Male,Website,Electronics,Dell,Card,20507,7.26,3.5,Jan
+2026-02-25,Tamil Nadu,West,Male,Mobile App,Electronics,Apple,Cash on Delivery,14536,3.08,3.2,Feb
+2026-02-20,Maharashtra,West,Female,Mobile App,Accessories,Apple,UPI,2906,3.9,1.3,Feb
+2025-12-05,Karnataka,East,Female,Website,Fashion,Dell,Cash on Delivery,6758,7.73,2.9,Dec
+2025-12-16,Karnataka,South,Male,Mobile App,Accessories,Samsung,Cash on Delivery,28221,3.67,2.0,Dec
+2026-02-13,Maharashtra,East,Female,Website,Fashion,Nike,Cash on Delivery,36066,3.76,2.8,Feb
+2026-01-21,Maharashtra,North,Female,Website,Accessories,Boat,UPI,29034,3.6,4.2,Jan
+2026-02-09,Gujarat,East,Male,Website,Fashion,Sony,Net Banking,19406,2.97,1.8,Feb
+2026-01-09,Gujarat,East,Male,Mobile App,Accessories,Lenovo,Cash on Delivery,21400,3.96,1.4,Jan
+2025-11-24,Delhi,West,Female,Mobile App,Fashion,Samsung,Cash on Delivery,48166,4.42,1.8,Nov
+2026-02-02,Maharashtra,South,Male,Website,Electronics,Nike,Cash on Delivery,34112,7.12,2.7,Feb
+2026-02-01,Tamil Nadu,East,Female,Website,Fashion,Lenovo,UPI,19948,7.2,4.0,Feb
+2025-10-10,West Bengal,South,Male,Website,Electronics,HP,Net Banking,49041,6.68,3.5,Oct
+2025-10-16,Delhi,North,Male,Mobile App,Electronics,Dell,Card,32545,2.48,2.2,Oct
+2025-11-22,Delhi,East,Male,Mobile App,Electronics,HP,UPI,2232,7.61,3.9,Nov
+2025-12-24,Maharashtra,North,Male,Website,Accessories,Apple,Cash on Delivery,32721,7.68,2.9,Dec
+2025-11-11,Delhi,West,Male,Website,Fashion,Dell,Cash on Delivery,34082,5.76,3.3,Nov
+2025-12-31,Tamil Nadu,North,Female,Website,Fashion,Nike,Cash on Delivery,4723,2.63,4.5,Dec
+2025-11-25,Maharashtra,South,Female,Mobile App,Fashion,Lenovo,Net Banking,48444,4.9,3.2,Nov
+2025-10-12,Gujarat,South,Male,Website,Accessories,Dell,Net Banking,1293,6.94,3.3,Oct
+2026-02-08,Delhi,North,Female,Website,Fashion,Nike,UPI,31349,6.09,4.1,Feb
+2026-02-25,Maharashtra,East,Female,Website,Electronics,Samsung,Net Banking,7255,2.41,4.8,Feb
+2025-11-25,Gujarat,West,Female,Mobile App,Accessories,Samsung,Card,4347,2.66,4.8,Nov
+2025-11-08,Tamil Nadu,East,Male,Website,Accessories,Apple,Cash on Delivery,8159,7.44,4.5,Nov
+2026-02-01,Maharashtra,East,Female,Mobile App,Fashion,Lenovo,Cash on Delivery,36539,4.11,4.8,Feb
+2026-01-27,Tamil Nadu,North,Female,Website,Accessories,HP,UPI,22778,7.12,1.3,Jan
+2025-11-05,Karnataka,South,Female,Website,Fashion,Lenovo,Net Banking,15014,5.07,4.9,Nov
+2025-12-18,Delhi,East,Female,Mobile App,Accessories,Sony,Card,19356,7.81,1.8,Dec
+2025-12-23,West Bengal,South,Male,Website,Fashion,Samsung,Card,40586,3.45,2.9,Dec
+2026-03-15,West Bengal,East,Male,Website,Fashion,Dell,Card,26009,3.99,3.9,Mar
+2025-10-13,West Bengal,North,Male,Mobile App,Fashion,Lenovo,UPI,46482,4.63,3.5,Oct
+2026-01-09,Tamil Nadu,East,Male,Mobile App,Electronics,Boat,Net Banking,19365,4.78,1.9,Jan
+2025-12-27,Tamil Nadu,East,Female,Mobile App,Fashion,Sony,Cash on Delivery,1506,4.49,4.9,Dec
+2026-03-24,Tamil Nadu,South,Male,Website,Fashion,Sony,Cash on Delivery,31603,3.96,4.5,Mar
+2025-12-21,West Bengal,East,Female,Mobile App,Accessories,Boat,Cash on Delivery,42764,4.82,4.7,Dec
+2025-10-19,Karnataka,West,Female,Website,Fashion,Dell,Card,7504,4.45,3.3,Oct
+2026-01-29,Maharashtra,West,Male,Website,Fashion,Apple,UPI,28293,7.34,1.2,Jan
+2025-11-07,Gujarat,East,Male,Mobile App,Fashion,Samsung,Net Banking,21539,4.37,4.1,Nov
+2026-03-09,Gujarat,South,Male,Mobile App,Accessories,Dell,Cash on Delivery,33675,3.26,2.6,Mar
+2026-02-05,Gujarat,North,Male,Website,Fashion,Dell,Card,31188,6.5,3.0,Feb
+2026-03-18,Delhi,North,Female,Website,Fashion,Nike,UPI,35852,5.46,1.4,Mar
+2025-12-22,Maharashtra,East,Female,Mobile App,Electronics,Boat,UPI,19679,3.07,2.4,Dec
+2025-12-18,Delhi,South,Female,Mobile App,Electronics,Dell,Net Banking,49243,7.97,4.1,Dec
+2026-03-13,Gujarat,South,Male,Website,Accessories,Apple,Net Banking,38733,6.17,3.6,Mar
+2026-03-24,West Bengal,South,Male,Mobile App,Accessories,Apple,Net Banking,38333,3.24,3.3,Mar
+2026-01-09,Delhi,East,Female,Website,Fashion,Nike,UPI,34413,7.26,2.3,Jan
+2026-02-17,Uttar Pradesh,South,Female,Mobile App,Accessories,Samsung,UPI,14921,7.0,2.2,Feb
+2026-03-04,West Bengal,West,Male,Website,Accessories,Samsung,UPI,28208,3.42,2.3,Mar
+2026-02-01,Maharashtra,East,Male,Website,Accessories,Boat,UPI,9259,2.05,4.0,Feb
+2025-10-13,Maharashtra,North,Male,Website,Accessories,Nike,UPI,24148,3.39,1.6,Oct
+2026-02-07,Karnataka,North,Female,Mobile App,Accessories,Samsung,Card,24589,3.19,2.7,Feb
+2025-10-23,Gujarat,North,Male,Mobile App,Accessories,Dell,UPI,16847,4.47,2.4,Oct
+2026-03-13,Maharashtra,West,Male,Mobile App,Fashion,Nike,UPI,33464,5.15,3.1,Mar
+2026-03-20,West Bengal,East,Male,Mobile App,Fashion,Boat,Card,14995,5.6,3.9,Mar
+2026-03-07,Uttar Pradesh,East,Female,Website,Electronics,Nike,UPI,8444,4.23,1.9,Mar
+2026-03-06,Tamil Nadu,East,Male,Mobile App,Accessories,Lenovo,Cash on Delivery,35319,3.27,1.7,Mar
+2026-02-20,Gujarat,North,Male,Website,Fashion,Dell,Cash on Delivery,36599,7.41,3.1,Feb
+2025-11-15,Delhi,North,Female,Mobile App,Accessories,Dell,Cash on Delivery,21775,7.78,2.0,Nov
+2025-12-24,West Bengal,West,Male,Website,Accessories,Samsung,Net Banking,20115,2.08,4.4,Dec
+2026-03-07,Karnataka,West,Male,Mobile App,Electronics,Lenovo,Cash on Delivery,41824,3.25,5.0,Mar
+2025-12-16,West Bengal,West,Male,Mobile App,Fashion,Lenovo,Net Banking,9039,5.91,3.5,Dec
+2025-11-02,Delhi,East,Female,Mobile App,Accessories,Dell,Cash on Delivery,9270,6.58,3.3,Nov
+2026-01-26,Karnataka,South,Female,Mobile App,Electronics,Nike,Net Banking,4327,6.54,1.6,Jan
+2025-10-30,Karnataka,North,Male,Website,Electronics,Apple,Cash on Delivery,43343,2.64,3.5,Oct
+2025-12-18,West Bengal,North,Male,Mobile App,Electronics,Sony,Cash on Delivery,13705,7.05,2.2,Dec
+2026-01-14,Maharashtra,West,Female,Website,Accessories,HP,UPI,6110,4.45,4.9,Jan
+2025-12-10,West Bengal,East,Male,Mobile App,Electronics,Lenovo,Net Banking,8465,3.76,4.8,Dec
+2025-12-11,Gujarat,West,Male,Mobile App,Electronics,Boat,UPI,42080,3.01,4.7,Dec
+2026-03-14,Tamil Nadu,East,Female,Mobile App,Electronics,Samsung,Net Banking,17366,2.84,1.1,Mar
+2025-12-12,Delhi,South,Male,Mobile App,Accessories,Nike,Cash on Delivery,17119,4.94,3.0,Dec
+2026-01-30,Maharashtra,South,Male,Website,Fashion,Dell,Cash on Delivery,10794,2.85,1.2,Jan
+2026-01-03,Maharashtra,West,Female,Mobile App,Fashion,Dell,Card,48337,3.62,3.4,Jan
+2026-03-17,Gujarat,North,Female,Website,Electronics,Boat,UPI,30510,4.44,1.1,Mar
+2025-12-28,Uttar Pradesh,South,Male,Website,Accessories,Apple,UPI,17252,4.88,2.0,Dec
+2026-02-15,Uttar Pradesh,West,Male,Mobile App,Electronics,Samsung,Cash on Delivery,4955,4.2,1.3,Feb
+2025-11-04,West Bengal,South,Female,Mobile App,Fashion,Dell,Cash on Delivery,23051,7.24,2.0,Nov
+2026-02-20,Tamil Nadu,North,Female,Mobile App,Electronics,HP,Card,48739,2.85,1.3,Feb
+2025-12-26,Uttar Pradesh,East,Male,Mobile App,Fashion,HP,UPI,19170,6.05,1.6,Dec
+2025-10-24,Gujarat,West,Male,Mobile App,Fashion,Dell,UPI,25675,4.85,1.4,Oct
+2025-11-21,Maharashtra,South,Female,Website,Electronics,Boat,Cash on Delivery,28472,5.62,1.4,Nov
+2025-11-16,Uttar Pradesh,East,Male,Mobile App,Accessories,Nike,Cash on Delivery,26414,7.37,2.0,Nov
+2026-01-24,Delhi,East,Female,Mobile App,Electronics,Nike,Card,28019,7.65,4.3,Jan
+2026-01-25,Gujarat,South,Female,Website,Accessories,Sony,Card,3156,4.63,4.7,Jan
+2026-01-31,West Bengal,South,Female,Website,Electronics,Boat,Card,35857,4.71,3.7,Jan
+2025-10-18,Gujarat,West,Female,Website,Accessories,Nike,Net Banking,2388,7.33,4.4,Oct
+2026-02-18,Maharashtra,South,Female,Website,Electronics,Samsung,Net Banking,20780,2.06,4.5,Feb
+2025-10-23,Delhi,South,Male,Website,Electronics,Nike,Card,39646,4.16,1.7,Oct
+2026-01-26,Maharashtra,South,Female,Mobile App,Fashion,Boat,Net Banking,27675,5.64,2.4,Jan
+2026-02-11,Gujarat,South,Male,Mobile App,Electronics,Apple,Net Banking,42389,2.26,2.1,Feb
+2026-01-08,Uttar Pradesh,North,Female,Mobile App,Electronics,HP,Cash on Delivery,5203,6.61,2.5,Jan
+2025-11-27,Maharashtra,North,Male,Website,Electronics,Samsung,UPI,16466,7.36,2.2,Nov
+2026-03-23,Karnataka,North,Female,Mobile App,Fashion,Samsung,Cash on Delivery,11295,4.35,3.8,Mar
+2025-11-29,Uttar Pradesh,South,Male,Website,Accessories,Apple,Card,46034,2.46,1.1,Nov
+2025-11-06,Delhi,South,Female,Website,Fashion,Samsung,UPI,21777,3.7,2.2,Nov
+2026-02-14,Delhi,South,Male,Mobile App,Accessories,HP,Card,40334,5.6,1.5,Feb
+2026-03-19,Delhi,East,Male,Mobile App,Fashion,Boat,Cash on Delivery,18712,7.13,3.7,Mar
+2026-01-04,Gujarat,West,Male,Website,Electronics,Lenovo,Card,37533,4.54,4.4,Jan
+2025-12-31,Gujarat,North,Female,Website,Electronics,Samsung,Card,38680,2.45,4.7,Dec
+2026-02-18,Gujarat,South,Male,Mobile App,Electronics,Sony,Cash on Delivery,32403,5.59,1.2,Feb
+2026-03-10,Karnataka,East,Female,Mobile App,Electronics,Apple,Card,22240,3.24,2.8,Mar
+2025-11-25,Karnataka,South,Female,Website,Electronics,Dell,Net Banking,7373,5.66,1.5,Nov
+2026-02-10,Uttar Pradesh,East,Female,Mobile App,Electronics,Boat,UPI,22082,6.39,2.0,Feb
+2026-01-05,Delhi,East,Male,Mobile App,Fashion,Boat,Net Banking,37466,3.87,3.7,Jan
